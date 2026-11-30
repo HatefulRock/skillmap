@@ -1,1681 +1,1681 @@
 dimension,key,label,postings,skill,share
-seniority,intern,intern,1459,Python,0.6203
-seniority,intern,intern,1459,AWS,0.1199
-seniority,intern,intern,1459,LLMs / GenAI (general),0.3276
-seniority,intern,intern,1459,Cloud (unspecified),0.1542
-seniority,intern,intern,1459,AI agents / agentic workflows,0.2145
-seniority,intern,intern,1459,CI/CD,0.0953
-seniority,intern,intern,1459,Observability / monitoring,0.0589
-seniority,intern,intern,1459,Machine learning fundamentals,0.3667
-seniority,intern,intern,1459,Distributed systems,0.1316
-seniority,intern,intern,1459,Java,0.2687
-seniority,intern,intern,1459,SQL,0.2077
-seniority,intern,intern,1459,Kubernetes,0.0452
-seniority,intern,intern,1459,Docker,0.0521
-seniority,intern,intern,1459,Financial services / banking domain,0.0816
-seniority,intern,intern,1459,Azure,0.0541
-seniority,intern,intern,1459,System design / architecture,0.074
-seniority,intern,intern,1459,GCP,0.0432
-seniority,intern,intern,1459,C++,0.3317
-seniority,intern,intern,1459,REST APIs,0.0507
-seniority,intern,intern,1459,Go,0.1583
-seniority,intern,intern,1459,Linux,0.1062
-seniority,intern,intern,1459,Frontend (general),0.0946
-seniority,intern,intern,1459,TypeScript,0.1186
-seniority,intern,intern,1459,Data pipelines / ETL,0.0966
-seniority,intern,intern,1459,"SRE (SLOs, on-call)",0.035
-seniority,intern,intern,1459,Full-stack,0.0685
-seniority,intern,intern,1459,Incident response / on-call,0.026
-seniority,intern,intern,1459,Data structures & algorithms,0.3036
-seniority,intern,intern,1459,React,0.0946
-seniority,intern,intern,1459,OOP / design patterns,0.0727
-seniority,intern,intern,1459,JavaScript,0.1323
-seniority,intern,intern,1459,DevOps,0.0411
-seniority,intern,intern,1459,Git,0.1254
-seniority,intern,intern,1459,Infrastructure as code,0.0096
-seniority,intern,intern,1459,Unit / integration testing,0.0679
-seniority,intern,intern,1459,Query optimization / performance tuning,0.0596
-seniority,intern,intern,1459,Terraform,0.0096
-seniority,intern,intern,1459,AI-assisted development,0.0775
-seniority,intern,intern,1459,LLM evaluation,0.0727
-seniority,intern,intern,1459,Microservices,0.0247
-seniority,junior,junior,2130,Python,0.4502
-seniority,junior,junior,2130,AWS,0.1906
-seniority,junior,junior,2130,LLMs / GenAI (general),0.2009
-seniority,junior,junior,2130,Cloud (unspecified),0.1803
-seniority,junior,junior,2130,AI agents / agentic workflows,0.1329
-seniority,junior,junior,2130,CI/CD,0.1592
-seniority,junior,junior,2130,Observability / monitoring,0.146
-seniority,junior,junior,2130,Machine learning fundamentals,0.2113
-seniority,junior,junior,2130,Distributed systems,0.1437
-seniority,junior,junior,2130,Java,0.2577
-seniority,junior,junior,2130,SQL,0.1728
-seniority,junior,junior,2130,Kubernetes,0.1277
-seniority,junior,junior,2130,Docker,0.146
-seniority,junior,junior,2130,Financial services / banking domain,0.0601
-seniority,junior,junior,2130,Azure,0.1094
-seniority,junior,junior,2130,System design / architecture,0.1192
-seniority,junior,junior,2130,GCP,0.1089
-seniority,junior,junior,2130,C++,0.1962
-seniority,junior,junior,2130,REST APIs,0.0897
-seniority,junior,junior,2130,Go,0.1685
-seniority,junior,junior,2130,Linux,0.1103
-seniority,junior,junior,2130,Frontend (general),0.1268
-seniority,junior,junior,2130,TypeScript,0.1432
-seniority,junior,junior,2130,Data pipelines / ETL,0.0972
-seniority,junior,junior,2130,"SRE (SLOs, on-call)",0.0437
-seniority,junior,junior,2130,Full-stack,0.131
-seniority,junior,junior,2130,Incident response / on-call,0.0624
-seniority,junior,junior,2130,Data structures & algorithms,0.169
-seniority,junior,junior,2130,React,0.0826
-seniority,junior,junior,2130,OOP / design patterns,0.1042
-seniority,junior,junior,2130,JavaScript,0.154
-seniority,junior,junior,2130,DevOps,0.0535
-seniority,junior,junior,2130,Git,0.1455
-seniority,junior,junior,2130,Infrastructure as code,0.0808
-seniority,junior,junior,2130,Unit / integration testing,0.1
-seniority,junior,junior,2130,Query optimization / performance tuning,0.0484
-seniority,junior,junior,2130,Terraform,0.0347
-seniority,junior,junior,2130,AI-assisted development,0.0498
-seniority,junior,junior,2130,LLM evaluation,0.0606
-seniority,junior,junior,2130,Microservices,0.0878
-seniority,mid,mid,7860,Python,0.3564
-seniority,mid,mid,7860,AWS,0.2262
-seniority,mid,mid,7860,LLMs / GenAI (general),0.221
-seniority,mid,mid,7860,Cloud (unspecified),0.1883
-seniority,mid,mid,7860,AI agents / agentic workflows,0.1677
-seniority,mid,mid,7860,CI/CD,0.1804
-seniority,mid,mid,7860,Observability / monitoring,0.148
-seniority,mid,mid,7860,Machine learning fundamentals,0.1431
-seniority,mid,mid,7860,Distributed systems,0.124
-seniority,mid,mid,7860,Java,0.162
-seniority,mid,mid,7860,SQL,0.193
-seniority,mid,mid,7860,Kubernetes,0.1176
-seniority,mid,mid,7860,Docker,0.1352
-seniority,mid,mid,7860,Financial services / banking domain,0.1483
-seniority,mid,mid,7860,Azure,0.1342
-seniority,mid,mid,7860,System design / architecture,0.1066
-seniority,mid,mid,7860,GCP,0.101
-seniority,mid,mid,7860,C++,0.1033
-seniority,mid,mid,7860,REST APIs,0.149
-seniority,mid,mid,7860,Go,0.0751
-seniority,mid,mid,7860,Linux,0.1087
-seniority,mid,mid,7860,Frontend (general),0.1005
-seniority,mid,mid,7860,TypeScript,0.1057
-seniority,mid,mid,7860,Data pipelines / ETL,0.1003
-seniority,mid,mid,7860,"SRE (SLOs, on-call)",0.0756
-seniority,mid,mid,7860,Full-stack,0.1024
-seniority,mid,mid,7860,Incident response / on-call,0.0872
-seniority,mid,mid,7860,Data structures & algorithms,0.0724
-seniority,mid,mid,7860,React,0.0989
-seniority,mid,mid,7860,OOP / design patterns,0.0889
-seniority,mid,mid,7860,JavaScript,0.1135
-seniority,mid,mid,7860,DevOps,0.0922
-seniority,mid,mid,7860,Git,0.1164
-seniority,mid,mid,7860,Infrastructure as code,0.0548
-seniority,mid,mid,7860,Unit / integration testing,0.0901
-seniority,mid,mid,7860,Query optimization / performance tuning,0.0592
-seniority,mid,mid,7860,Terraform,0.0573
-seniority,mid,mid,7860,AI-assisted development,0.0597
-seniority,mid,mid,7860,LLM evaluation,0.0711
-seniority,mid,mid,7860,Microservices,0.0571
-seniority,senior,senior,14835,Python,0.4294
-seniority,senior,senior,14835,AWS,0.3132
-seniority,senior,senior,14835,LLMs / GenAI (general),0.2392
-seniority,senior,senior,14835,Cloud (unspecified),0.2984
-seniority,senior,senior,14835,AI agents / agentic workflows,0.2369
-seniority,senior,senior,14835,CI/CD,0.2634
-seniority,senior,senior,14835,Observability / monitoring,0.2404
-seniority,senior,senior,14835,Machine learning fundamentals,0.1739
-seniority,senior,senior,14835,Distributed systems,0.2
-seniority,senior,senior,14835,Java,0.1817
-seniority,senior,senior,14835,SQL,0.202
-seniority,senior,senior,14835,Kubernetes,0.2031
-seniority,senior,senior,14835,Docker,0.1932
-seniority,senior,senior,14835,Financial services / banking domain,0.1303
-seniority,senior,senior,14835,Azure,0.1796
-seniority,senior,senior,14835,System design / architecture,0.1302
-seniority,senior,senior,14835,GCP,0.1656
-seniority,senior,senior,14835,C++,0.1174
-seniority,senior,senior,14835,REST APIs,0.1625
-seniority,senior,senior,14835,Go,0.1404
-seniority,senior,senior,14835,Linux,0.1309
-seniority,senior,senior,14835,Frontend (general),0.1207
-seniority,senior,senior,14835,TypeScript,0.1438
-seniority,senior,senior,14835,Data pipelines / ETL,0.1249
-seniority,senior,senior,14835,"SRE (SLOs, on-call)",0.1291
-seniority,senior,senior,14835,Full-stack,0.1176
-seniority,senior,senior,14835,Incident response / on-call,0.1161
-seniority,senior,senior,14835,Data structures & algorithms,0.0838
-seniority,senior,senior,14835,React,0.1138
-seniority,senior,senior,14835,OOP / design patterns,0.086
-seniority,senior,senior,14835,JavaScript,0.1066
-seniority,senior,senior,14835,DevOps,0.1174
-seniority,senior,senior,14835,Git,0.1048
-seniority,senior,senior,14835,Infrastructure as code,0.1044
-seniority,senior,senior,14835,Unit / integration testing,0.1028
-seniority,senior,senior,14835,Query optimization / performance tuning,0.1027
-seniority,senior,senior,14835,Terraform,0.1039
-seniority,senior,senior,14835,AI-assisted development,0.0928
-seniority,senior,senior,14835,LLM evaluation,0.0593
-seniority,senior,senior,14835,Microservices,0.0944
-seniority,staff,staff,7381,Python,0.402
-seniority,staff,staff,7381,AWS,0.3008
-seniority,staff,staff,7381,LLMs / GenAI (general),0.2916
-seniority,staff,staff,7381,Cloud (unspecified),0.3191
-seniority,staff,staff,7381,AI agents / agentic workflows,0.2941
-seniority,staff,staff,7381,CI/CD,0.2589
-seniority,staff,staff,7381,Observability / monitoring,0.2981
-seniority,staff,staff,7381,Machine learning fundamentals,0.2039
-seniority,staff,staff,7381,Distributed systems,0.2845
-seniority,staff,staff,7381,Java,0.202
-seniority,staff,staff,7381,SQL,0.1439
-seniority,staff,staff,7381,Kubernetes,0.2222
-seniority,staff,staff,7381,Docker,0.1912
-seniority,staff,staff,7381,Financial services / banking domain,0.1638
-seniority,staff,staff,7381,Azure,0.1719
-seniority,staff,staff,7381,System design / architecture,0.1748
-seniority,staff,staff,7381,GCP,0.157
-seniority,staff,staff,7381,C++,0.1225
-seniority,staff,staff,7381,REST APIs,0.1222
-seniority,staff,staff,7381,Go,0.1578
-seniority,staff,staff,7381,Linux,0.1017
-seniority,staff,staff,7381,Frontend (general),0.1463
-seniority,staff,staff,7381,TypeScript,0.1172
-seniority,staff,staff,7381,Data pipelines / ETL,0.1185
-seniority,staff,staff,7381,"SRE (SLOs, on-call)",0.145
-seniority,staff,staff,7381,Full-stack,0.0988
-seniority,staff,staff,7381,Incident response / on-call,0.1202
-seniority,staff,staff,7381,Data structures & algorithms,0.1022
-seniority,staff,staff,7381,React,0.1017
-seniority,staff,staff,7381,OOP / design patterns,0.1045
-seniority,staff,staff,7381,JavaScript,0.0814
-seniority,staff,staff,7381,DevOps,0.0912
-seniority,staff,staff,7381,Git,0.0672
-seniority,staff,staff,7381,Infrastructure as code,0.1154
-seniority,staff,staff,7381,Unit / integration testing,0.0931
-seniority,staff,staff,7381,Query optimization / performance tuning,0.1173
-seniority,staff,staff,7381,Terraform,0.1065
-seniority,staff,staff,7381,AI-assisted development,0.1126
-seniority,staff,staff,7381,LLM evaluation,0.0996
-seniority,staff,staff,7381,Microservices,0.0999
-seniority,manager,manager,3244,Python,0.1868
-seniority,manager,manager,3244,AWS,0.1825
-seniority,manager,manager,3244,LLMs / GenAI (general),0.3024
-seniority,manager,manager,3244,Cloud (unspecified),0.2244
-seniority,manager,manager,3244,AI agents / agentic workflows,0.2759
-seniority,manager,manager,3244,CI/CD,0.1396
-seniority,manager,manager,3244,Observability / monitoring,0.2062
-seniority,manager,manager,3244,Machine learning fundamentals,0.1714
-seniority,manager,manager,3244,Distributed systems,0.2195
-seniority,manager,manager,3244,Java,0.09
-seniority,manager,manager,3244,SQL,0.094
-seniority,manager,manager,3244,Kubernetes,0.127
-seniority,manager,manager,3244,Docker,0.0906
-seniority,manager,manager,3244,Financial services / banking domain,0.2568
-seniority,manager,manager,3244,Azure,0.0993
-seniority,manager,manager,3244,System design / architecture,0.0983
-seniority,manager,manager,3244,GCP,0.1017
-seniority,manager,manager,3244,C++,0.0472
-seniority,manager,manager,3244,REST APIs,0.0573
-seniority,manager,manager,3244,Go,0.0755
-seniority,manager,manager,3244,Linux,0.0601
-seniority,manager,manager,3244,Frontend (general),0.0669
-seniority,manager,manager,3244,TypeScript,0.0632
-seniority,manager,manager,3244,Data pipelines / ETL,0.0838
-seniority,manager,manager,3244,"SRE (SLOs, on-call)",0.1285
-seniority,manager,manager,3244,Full-stack,0.0798
-seniority,manager,manager,3244,Incident response / on-call,0.1313
-seniority,manager,manager,3244,Data structures & algorithms,0.0398
-seniority,manager,manager,3244,React,0.0635
-seniority,manager,manager,3244,OOP / design patterns,0.024
-seniority,manager,manager,3244,JavaScript,0.0281
-seniority,manager,manager,3244,DevOps,0.0654
-seniority,manager,manager,3244,Git,0.0268
-seniority,manager,manager,3244,Infrastructure as code,0.0518
-seniority,manager,manager,3244,Unit / integration testing,0.0432
-seniority,manager,manager,3244,Query optimization / performance tuning,0.0536
-seniority,manager,manager,3244,Terraform,0.0487
-seniority,manager,manager,3244,AI-assisted development,0.0727
-seniority,manager,manager,3244,LLM evaluation,0.1248
-seniority,manager,manager,3244,Microservices,0.0555
-seniority,unspecified,unspecified,13702,Python,0.3163
-seniority,unspecified,unspecified,13702,AWS,0.1779
-seniority,unspecified,unspecified,13702,LLMs / GenAI (general),0.2033
-seniority,unspecified,unspecified,13702,Cloud (unspecified),0.1761
-seniority,unspecified,unspecified,13702,AI agents / agentic workflows,0.1927
-seniority,unspecified,unspecified,13702,CI/CD,0.1139
-seniority,unspecified,unspecified,13702,Observability / monitoring,0.1209
-seniority,unspecified,unspecified,13702,Machine learning fundamentals,0.1738
-seniority,unspecified,unspecified,13702,Distributed systems,0.1269
-seniority,unspecified,unspecified,13702,Java,0.1283
-seniority,unspecified,unspecified,13702,SQL,0.1084
-seniority,unspecified,unspecified,13702,Kubernetes,0.0937
-seniority,unspecified,unspecified,13702,Docker,0.0952
-seniority,unspecified,unspecified,13702,Financial services / banking domain,0.099
-seniority,unspecified,unspecified,13702,Azure,0.0762
-seniority,unspecified,unspecified,13702,System design / architecture,0.1108
-seniority,unspecified,unspecified,13702,GCP,0.0878
-seniority,unspecified,unspecified,13702,C++,0.1255
-seniority,unspecified,unspecified,13702,REST APIs,0.0666
-seniority,unspecified,unspecified,13702,Go,0.0802
-seniority,unspecified,unspecified,13702,Linux,0.1182
-seniority,unspecified,unspecified,13702,Frontend (general),0.1063
-seniority,unspecified,unspecified,13702,TypeScript,0.0825
-seniority,unspecified,unspecified,13702,Data pipelines / ETL,0.0847
-seniority,unspecified,unspecified,13702,"SRE (SLOs, on-call)",0.0817
-seniority,unspecified,unspecified,13702,Full-stack,0.0724
-seniority,unspecified,unspecified,13702,Incident response / on-call,0.0597
-seniority,unspecified,unspecified,13702,Data structures & algorithms,0.0809
-seniority,unspecified,unspecified,13702,React,0.062
-seniority,unspecified,unspecified,13702,OOP / design patterns,0.1009
-seniority,unspecified,unspecified,13702,JavaScript,0.0577
-seniority,unspecified,unspecified,13702,DevOps,0.0558
-seniority,unspecified,unspecified,13702,Git,0.0501
-seniority,unspecified,unspecified,13702,Infrastructure as code,0.0619
-seniority,unspecified,unspecified,13702,Unit / integration testing,0.044
-seniority,unspecified,unspecified,13702,Query optimization / performance tuning,0.0503
-seniority,unspecified,unspecified,13702,Terraform,0.0604
-seniority,unspecified,unspecified,13702,AI-assisted development,0.0435
-seniority,unspecified,unspecified,13702,LLM evaluation,0.0511
-seniority,unspecified,unspecified,13702,Microservices,0.0367
-role_family,fde,Forward deployed / solutions,4673,Python,0.3661
-role_family,fde,Forward deployed / solutions,4673,AWS,0.3418
-role_family,fde,Forward deployed / solutions,4673,LLMs / GenAI (general),0.2897
-role_family,fde,Forward deployed / solutions,4673,Cloud (unspecified),0.3548
-role_family,fde,Forward deployed / solutions,4673,AI agents / agentic workflows,0.2955
-role_family,fde,Forward deployed / solutions,4673,CI/CD,0.1263
-role_family,fde,Forward deployed / solutions,4673,Observability / monitoring,0.1267
-role_family,fde,Forward deployed / solutions,4673,Machine learning fundamentals,0.1046
-role_family,fde,Forward deployed / solutions,4673,Distributed systems,0.0989
-role_family,fde,Forward deployed / solutions,4673,Java,0.1123
-role_family,fde,Forward deployed / solutions,4673,SQL,0.1605
-role_family,fde,Forward deployed / solutions,4673,Kubernetes,0.131
-role_family,fde,Forward deployed / solutions,4673,Docker,0.1265
-role_family,fde,Forward deployed / solutions,4673,Financial services / banking domain,0.137
-role_family,fde,Forward deployed / solutions,4673,Azure,0.2296
-role_family,fde,Forward deployed / solutions,4673,System design / architecture,0.0952
-role_family,fde,Forward deployed / solutions,4673,GCP,0.1975
-role_family,fde,Forward deployed / solutions,4673,C++,0.0492
-role_family,fde,Forward deployed / solutions,4673,REST APIs,0.1254
-role_family,fde,Forward deployed / solutions,4673,Go,0.0867
-role_family,fde,Forward deployed / solutions,4673,Linux,0.0822
-role_family,fde,Forward deployed / solutions,4673,Frontend (general),0.0518
-role_family,fde,Forward deployed / solutions,4673,TypeScript,0.1136
-role_family,fde,Forward deployed / solutions,4673,Data pipelines / ETL,0.1145
-role_family,fde,Forward deployed / solutions,4673,"SRE (SLOs, on-call)",0.0426
-role_family,fde,Forward deployed / solutions,4673,Full-stack,0.0533
-role_family,fde,Forward deployed / solutions,4673,Incident response / on-call,0.0413
-role_family,fde,Forward deployed / solutions,4673,Data structures & algorithms,0.0242
-role_family,fde,Forward deployed / solutions,4673,React,0.0531
-role_family,fde,Forward deployed / solutions,4673,OOP / design patterns,0.0441
-role_family,fde,Forward deployed / solutions,4673,JavaScript,0.128
-role_family,fde,Forward deployed / solutions,4673,DevOps,0.0931
-role_family,fde,Forward deployed / solutions,4673,Git,0.037
-role_family,fde,Forward deployed / solutions,4673,Infrastructure as code,0.0561
-role_family,fde,Forward deployed / solutions,4673,Unit / integration testing,0.0231
-role_family,fde,Forward deployed / solutions,4673,Query optimization / performance tuning,0.0276
-role_family,fde,Forward deployed / solutions,4673,Terraform,0.0522
-role_family,fde,Forward deployed / solutions,4673,AI-assisted development,0.0479
-role_family,fde,Forward deployed / solutions,4673,LLM evaluation,0.0655
-role_family,fde,Forward deployed / solutions,4673,Microservices,0.0419
-role_family,ai_ml,AI/ML engineering,11218,Python,0.4922
-role_family,ai_ml,AI/ML engineering,11218,AWS,0.1778
-role_family,ai_ml,AI/ML engineering,11218,LLMs / GenAI (general),0.5321
-role_family,ai_ml,AI/ML engineering,11218,Cloud (unspecified),0.1971
-role_family,ai_ml,AI/ML engineering,11218,AI agents / agentic workflows,0.3808
-role_family,ai_ml,AI/ML engineering,11218,CI/CD,0.1332
-role_family,ai_ml,AI/ML engineering,11218,Observability / monitoring,0.1712
-role_family,ai_ml,AI/ML engineering,11218,Machine learning fundamentals,0.4644
-role_family,ai_ml,AI/ML engineering,11218,Distributed systems,0.1437
-role_family,ai_ml,AI/ML engineering,11218,Java,0.1069
-role_family,ai_ml,AI/ML engineering,11218,SQL,0.1634
-role_family,ai_ml,AI/ML engineering,11218,Kubernetes,0.1001
-role_family,ai_ml,AI/ML engineering,11218,Docker,0.1104
-role_family,ai_ml,AI/ML engineering,11218,Financial services / banking domain,0.17
-role_family,ai_ml,AI/ML engineering,11218,Azure,0.1086
-role_family,ai_ml,AI/ML engineering,11218,System design / architecture,0.0817
-role_family,ai_ml,AI/ML engineering,11218,GCP,0.1255
-role_family,ai_ml,AI/ML engineering,11218,C++,0.1106
-role_family,ai_ml,AI/ML engineering,11218,REST APIs,0.082
-role_family,ai_ml,AI/ML engineering,11218,Go,0.0669
-role_family,ai_ml,AI/ML engineering,11218,Linux,0.0764
-role_family,ai_ml,AI/ML engineering,11218,Frontend (general),0.0794
-role_family,ai_ml,AI/ML engineering,11218,TypeScript,0.0759
-role_family,ai_ml,AI/ML engineering,11218,Data pipelines / ETL,0.1479
-role_family,ai_ml,AI/ML engineering,11218,"SRE (SLOs, on-call)",0.0445
-role_family,ai_ml,AI/ML engineering,11218,Full-stack,0.0784
-role_family,ai_ml,AI/ML engineering,11218,Incident response / on-call,0.042
-role_family,ai_ml,AI/ML engineering,11218,Data structures & algorithms,0.142
-role_family,ai_ml,AI/ML engineering,11218,React,0.046
-role_family,ai_ml,AI/ML engineering,11218,OOP / design patterns,0.0361
-role_family,ai_ml,AI/ML engineering,11218,JavaScript,0.0519
-role_family,ai_ml,AI/ML engineering,11218,DevOps,0.048
-role_family,ai_ml,AI/ML engineering,11218,Git,0.0622
-role_family,ai_ml,AI/ML engineering,11218,Infrastructure as code,0.07
-role_family,ai_ml,AI/ML engineering,11218,Unit / integration testing,0.0523
-role_family,ai_ml,AI/ML engineering,11218,Query optimization / performance tuning,0.0601
-role_family,ai_ml,AI/ML engineering,11218,Terraform,0.0657
-role_family,ai_ml,AI/ML engineering,11218,AI-assisted development,0.0776
-role_family,ai_ml,AI/ML engineering,11218,LLM evaluation,0.2146
-role_family,ai_ml,AI/ML engineering,11218,Microservices,0.0417
-role_family,data,Data engineering & science,2200,Python,0.64
-role_family,data,Data engineering & science,2200,AWS,0.3286
-role_family,data,Data engineering & science,2200,LLMs / GenAI (general),0.1873
-role_family,data,Data engineering & science,2200,Cloud (unspecified),0.2255
-role_family,data,Data engineering & science,2200,AI agents / agentic workflows,0.1586
-role_family,data,Data engineering & science,2200,CI/CD,0.2182
-role_family,data,Data engineering & science,2200,Observability / monitoring,0.2036
-role_family,data,Data engineering & science,2200,Machine learning fundamentals,0.2386
-role_family,data,Data engineering & science,2200,Distributed systems,0.1059
-role_family,data,Data engineering & science,2200,Java,0.1464
-role_family,data,Data engineering & science,2200,SQL,0.6695
-role_family,data,Data engineering & science,2200,Kubernetes,0.1082
-role_family,data,Data engineering & science,2200,Docker,0.0991
-role_family,data,Data engineering & science,2200,Financial services / banking domain,0.1823
-role_family,data,Data engineering & science,2200,Azure,0.185
-role_family,data,Data engineering & science,2200,System design / architecture,0.0705
-role_family,data,Data engineering & science,2200,GCP,0.1686
-role_family,data,Data engineering & science,2200,C++,0.0286
-role_family,data,Data engineering & science,2200,REST APIs,0.0527
-role_family,data,Data engineering & science,2200,Go,0.0509
-role_family,data,Data engineering & science,2200,Linux,0.0391
-role_family,data,Data engineering & science,2200,Frontend (general),0.0191
-role_family,data,Data engineering & science,2200,TypeScript,0.0164
-role_family,data,Data engineering & science,2200,Data pipelines / ETL,0.5518
-role_family,data,Data engineering & science,2200,"SRE (SLOs, on-call)",0.075
-role_family,data,Data engineering & science,2200,Full-stack,0.0364
-role_family,data,Data engineering & science,2200,Incident response / on-call,0.0691
-role_family,data,Data engineering & science,2200,Data structures & algorithms,0.0868
-role_family,data,Data engineering & science,2200,React,0.0141
-role_family,data,Data engineering & science,2200,OOP / design patterns,0.0473
-role_family,data,Data engineering & science,2200,JavaScript,0.0123
-role_family,data,Data engineering & science,2200,DevOps,0.0845
-role_family,data,Data engineering & science,2200,Git,0.1573
-role_family,data,Data engineering & science,2200,Infrastructure as code,0.0955
-role_family,data,Data engineering & science,2200,Unit / integration testing,0.0905
-role_family,data,Data engineering & science,2200,Query optimization / performance tuning,0.1577
-role_family,data,Data engineering & science,2200,Terraform,0.0895
-role_family,data,Data engineering & science,2200,AI-assisted development,0.0627
-role_family,data,Data engineering & science,2200,LLM evaluation,0.0345
-role_family,data,Data engineering & science,2200,Microservices,0.03
-role_family,backend,Backend / Python,12721,Python,0.3456
-role_family,backend,Backend / Python,12721,AWS,0.3056
-role_family,backend,Backend / Python,12721,LLMs / GenAI (general),0.1659
-role_family,backend,Backend / Python,12721,Cloud (unspecified),0.2756
-role_family,backend,Backend / Python,12721,AI agents / agentic workflows,0.182
-role_family,backend,Backend / Python,12721,CI/CD,0.2693
-role_family,backend,Backend / Python,12721,Observability / monitoring,0.2541
-role_family,backend,Backend / Python,12721,Machine learning fundamentals,0.116
-role_family,backend,Backend / Python,12721,Distributed systems,0.3218
-role_family,backend,Backend / Python,12721,Java,0.3466
-role_family,backend,Backend / Python,12721,SQL,0.1708
-role_family,backend,Backend / Python,12721,Kubernetes,0.2109
-role_family,backend,Backend / Python,12721,Docker,0.2083
-role_family,backend,Backend / Python,12721,Financial services / banking domain,0.1261
-role_family,backend,Backend / Python,12721,Azure,0.1384
-role_family,backend,Backend / Python,12721,System design / architecture,0.2416
-role_family,backend,Backend / Python,12721,GCP,0.124
-role_family,backend,Backend / Python,12721,C++,0.2138
-role_family,backend,Backend / Python,12721,REST APIs,0.2124
-role_family,backend,Backend / Python,12721,Go,0.1926
-role_family,backend,Backend / Python,12721,Linux,0.1145
-role_family,backend,Backend / Python,12721,Frontend (general),0.1968
-role_family,backend,Backend / Python,12721,TypeScript,0.2036
-role_family,backend,Backend / Python,12721,Data pipelines / ETL,0.0875
-role_family,backend,Backend / Python,12721,"SRE (SLOs, on-call)",0.1313
-role_family,backend,Backend / Python,12721,Full-stack,0.2166
-role_family,backend,Backend / Python,12721,Incident response / on-call,0.0738
-role_family,backend,Backend / Python,12721,Data structures & algorithms,0.1331
-role_family,backend,Backend / Python,12721,React,0.1859
-role_family,backend,Backend / Python,12721,OOP / design patterns,0.1934
-role_family,backend,Backend / Python,12721,JavaScript,0.1556
-role_family,backend,Backend / Python,12721,DevOps,0.0913
-role_family,backend,Backend / Python,12721,Git,0.1248
-role_family,backend,Backend / Python,12721,Infrastructure as code,0.0649
-role_family,backend,Backend / Python,12721,Unit / integration testing,0.1415
-role_family,backend,Backend / Python,12721,Query optimization / performance tuning,0.1237
-role_family,backend,Backend / Python,12721,Terraform,0.0613
-role_family,backend,Backend / Python,12721,AI-assisted development,0.115
-role_family,backend,Backend / Python,12721,LLM evaluation,0.0314
-role_family,backend,Backend / Python,12721,Microservices,0.152
-role_family,frontend,Frontend & mobile,1984,Python,0.0842
-role_family,frontend,Frontend & mobile,1984,AWS,0.0943
-role_family,frontend,Frontend & mobile,1984,LLMs / GenAI (general),0.0983
-role_family,frontend,Frontend & mobile,1984,Cloud (unspecified),0.0635
-role_family,frontend,Frontend & mobile,1984,AI agents / agentic workflows,0.2445
-role_family,frontend,Frontend & mobile,1984,CI/CD,0.2167
-role_family,frontend,Frontend & mobile,1984,Observability / monitoring,0.0978
-role_family,frontend,Frontend & mobile,1984,Machine learning fundamentals,0.0373
-role_family,frontend,Frontend & mobile,1984,Distributed systems,0.0454
-role_family,frontend,Frontend & mobile,1984,Java,0.1265
-role_family,frontend,Frontend & mobile,1984,SQL,0.063
-role_family,frontend,Frontend & mobile,1984,Kubernetes,0.0509
-role_family,frontend,Frontend & mobile,1984,Docker,0.063
-role_family,frontend,Frontend & mobile,1984,Financial services / banking domain,0.1245
-role_family,frontend,Frontend & mobile,1984,Azure,0.0408
-role_family,frontend,Frontend & mobile,1984,System design / architecture,0.1104
-role_family,frontend,Frontend & mobile,1984,GCP,0.0343
-role_family,frontend,Frontend & mobile,1984,C++,0.0428
-role_family,frontend,Frontend & mobile,1984,REST APIs,0.2061
-role_family,frontend,Frontend & mobile,1984,Go,0.0333
-role_family,frontend,Frontend & mobile,1984,Linux,0.0277
-role_family,frontend,Frontend & mobile,1984,Frontend (general),0.5842
-role_family,frontend,Frontend & mobile,1984,TypeScript,0.2576
-role_family,frontend,Frontend & mobile,1984,Data pipelines / ETL,0.0071
-role_family,frontend,Frontend & mobile,1984,"SRE (SLOs, on-call)",0.0307
-role_family,frontend,Frontend & mobile,1984,Full-stack,0.1316
-role_family,frontend,Frontend & mobile,1984,Incident response / on-call,0.0237
-role_family,frontend,Frontend & mobile,1984,Data structures & algorithms,0.0454
-role_family,frontend,Frontend & mobile,1984,React,0.3145
-role_family,frontend,Frontend & mobile,1984,OOP / design patterns,0.3543
-role_family,frontend,Frontend & mobile,1984,JavaScript,0.2193
-role_family,frontend,Frontend & mobile,1984,DevOps,0.061
-role_family,frontend,Frontend & mobile,1984,Git,0.1074
-role_family,frontend,Frontend & mobile,1984,Infrastructure as code,0.0086
-role_family,frontend,Frontend & mobile,1984,Unit / integration testing,0.13
-role_family,frontend,Frontend & mobile,1984,Query optimization / performance tuning,0.1109
-role_family,frontend,Frontend & mobile,1984,Terraform,0.0176
-role_family,frontend,Frontend & mobile,1984,AI-assisted development,0.1099
-role_family,frontend,Frontend & mobile,1984,LLM evaluation,0.0121
-role_family,frontend,Frontend & mobile,1984,Microservices,0.0469
-role_family,infra,"Infra, DevOps & security",6774,Python,0.3701
-role_family,infra,"Infra, DevOps & security",6774,AWS,0.364
-role_family,infra,"Infra, DevOps & security",6774,LLMs / GenAI (general),0.1289
-role_family,infra,"Infra, DevOps & security",6774,Cloud (unspecified),0.3778
-role_family,infra,"Infra, DevOps & security",6774,AI agents / agentic workflows,0.1557
-role_family,infra,"Infra, DevOps & security",6774,CI/CD,0.2862
-role_family,infra,"Infra, DevOps & security",6774,Observability / monitoring,0.289
-role_family,infra,"Infra, DevOps & security",6774,Machine learning fundamentals,0.0704
-role_family,infra,"Infra, DevOps & security",6774,Distributed systems,0.1959
-role_family,infra,"Infra, DevOps & security",6774,Java,0.1159
-role_family,infra,"Infra, DevOps & security",6774,SQL,0.0704
-role_family,infra,"Infra, DevOps & security",6774,Kubernetes,0.2944
-role_family,infra,"Infra, DevOps & security",6774,Docker,0.2433
-role_family,infra,"Infra, DevOps & security",6774,Financial services / banking domain,0.1199
-role_family,infra,"Infra, DevOps & security",6774,Azure,0.187
-role_family,infra,"Infra, DevOps & security",6774,System design / architecture,0.0844
-role_family,infra,"Infra, DevOps & security",6774,GCP,0.177
-role_family,infra,"Infra, DevOps & security",6774,C++,0.093
-role_family,infra,"Infra, DevOps & security",6774,REST APIs,0.0502
-role_family,infra,"Infra, DevOps & security",6774,Go,0.1932
-role_family,infra,"Infra, DevOps & security",6774,Linux,0.2143
-role_family,infra,"Infra, DevOps & security",6774,Frontend (general),0.0317
-role_family,infra,"Infra, DevOps & security",6774,TypeScript,0.0667
-role_family,infra,"Infra, DevOps & security",6774,Data pipelines / ETL,0.0412
-role_family,infra,"Infra, DevOps & security",6774,"SRE (SLOs, on-call)",0.2573
-role_family,infra,"Infra, DevOps & security",6774,Full-stack,0.0291
-role_family,infra,"Infra, DevOps & security",6774,Incident response / on-call,0.2849
-role_family,infra,"Infra, DevOps & security",6774,Data structures & algorithms,0.0393
-role_family,infra,"Infra, DevOps & security",6774,React,0.0314
-role_family,infra,"Infra, DevOps & security",6774,OOP / design patterns,0.0416
-role_family,infra,"Infra, DevOps & security",6774,JavaScript,0.0427
-role_family,infra,"Infra, DevOps & security",6774,DevOps,0.1912
-role_family,infra,"Infra, DevOps & security",6774,Git,0.0778
-role_family,infra,"Infra, DevOps & security",6774,Infrastructure as code,0.2276
-role_family,infra,"Infra, DevOps & security",6774,Unit / integration testing,0.0453
-role_family,infra,"Infra, DevOps & security",6774,Query optimization / performance tuning,0.0607
-role_family,infra,"Infra, DevOps & security",6774,Terraform,0.2169
-role_family,infra,"Infra, DevOps & security",6774,AI-assisted development,0.0536
-role_family,infra,"Infra, DevOps & security",6774,LLM evaluation,0.0127
-role_family,infra,"Infra, DevOps & security",6774,Microservices,0.0531
-role_family,quant,Quant & trading tech,581,Python,0.7504
-role_family,quant,Quant & trading tech,581,AWS,0.0809
-role_family,quant,Quant & trading tech,581,LLMs / GenAI (general),0.0792
-role_family,quant,Quant & trading tech,581,Cloud (unspecified),0.0671
-role_family,quant,Quant & trading tech,581,AI agents / agentic workflows,0.0602
-role_family,quant,Quant & trading tech,581,CI/CD,0.1015
-role_family,quant,Quant & trading tech,581,Observability / monitoring,0.1067
-role_family,quant,Quant & trading tech,581,Machine learning fundamentals,0.3511
-role_family,quant,Quant & trading tech,581,Distributed systems,0.0878
-role_family,quant,Quant & trading tech,581,Java,0.1618
-role_family,quant,Quant & trading tech,581,SQL,0.2203
-role_family,quant,Quant & trading tech,581,Kubernetes,0.0551
-role_family,quant,Quant & trading tech,581,Docker,0.0637
-role_family,quant,Quant & trading tech,581,Financial services / banking domain,0.2117
-role_family,quant,Quant & trading tech,581,Azure,0.0155
-role_family,quant,Quant & trading tech,581,System design / architecture,0.0706
-role_family,quant,Quant & trading tech,581,GCP,0.0207
-role_family,quant,Quant & trading tech,581,C++,0.4596
-role_family,quant,Quant & trading tech,581,REST APIs,0.0327
-role_family,quant,Quant & trading tech,581,Go,0.0293
-role_family,quant,Quant & trading tech,581,Linux,0.2169
-role_family,quant,Quant & trading tech,581,Frontend (general),0.0396
-role_family,quant,Quant & trading tech,581,TypeScript,0.012
-role_family,quant,Quant & trading tech,581,Data pipelines / ETL,0.1033
-role_family,quant,Quant & trading tech,581,"SRE (SLOs, on-call)",0.0344
-role_family,quant,Quant & trading tech,581,Full-stack,0.0258
-role_family,quant,Quant & trading tech,581,Incident response / on-call,0.0241
-role_family,quant,Quant & trading tech,581,Data structures & algorithms,0.2048
-role_family,quant,Quant & trading tech,581,React,0.0465
-role_family,quant,Quant & trading tech,581,OOP / design patterns,0.0706
-role_family,quant,Quant & trading tech,581,JavaScript,0.0172
-role_family,quant,Quant & trading tech,581,DevOps,0.0327
-role_family,quant,Quant & trading tech,581,Git,0.0826
-role_family,quant,Quant & trading tech,581,Infrastructure as code,0.0207
-role_family,quant,Quant & trading tech,581,Unit / integration testing,0.0534
-role_family,quant,Quant & trading tech,581,Query optimization / performance tuning,0.0843
-role_family,quant,Quant & trading tech,581,Terraform,0.012
-role_family,quant,Quant & trading tech,581,AI-assisted development,0.0379
-role_family,quant,Quant & trading tech,581,LLM evaluation,0.0103
-role_family,quant,Quant & trading tech,581,Microservices,0.0138
-role_family,trading_biz,"Trading desk, ops & product",347,Python,0.2507
-role_family,trading_biz,"Trading desk, ops & product",347,AWS,0.0144
-role_family,trading_biz,"Trading desk, ops & product",347,LLMs / GenAI (general),0.0231
-role_family,trading_biz,"Trading desk, ops & product",347,Cloud (unspecified),0.0115
-role_family,trading_biz,"Trading desk, ops & product",347,AI agents / agentic workflows,0.0202
-role_family,trading_biz,"Trading desk, ops & product",347,CI/CD,0.0144
-role_family,trading_biz,"Trading desk, ops & product",347,Observability / monitoring,0.0865
-role_family,trading_biz,"Trading desk, ops & product",347,Machine learning fundamentals,0.0259
-role_family,trading_biz,"Trading desk, ops & product",347,Distributed systems,0.0403
-role_family,trading_biz,"Trading desk, ops & product",347,Java,0.0202
-role_family,trading_biz,"Trading desk, ops & product",347,SQL,0.1614
-role_family,trading_biz,"Trading desk, ops & product",347,Kubernetes,0.0086
-role_family,trading_biz,"Trading desk, ops & product",347,Docker,0.0144
-role_family,trading_biz,"Trading desk, ops & product",347,Financial services / banking domain,0.5562
-role_family,trading_biz,"Trading desk, ops & product",347,Azure,0.0
-role_family,trading_biz,"Trading desk, ops & product",347,System design / architecture,0.0202
-role_family,trading_biz,"Trading desk, ops & product",347,GCP,0.0058
-role_family,trading_biz,"Trading desk, ops & product",347,C++,0.0375
-role_family,trading_biz,"Trading desk, ops & product",347,REST APIs,0.0202
-role_family,trading_biz,"Trading desk, ops & product",347,Go,0.0029
-role_family,trading_biz,"Trading desk, ops & product",347,Linux,0.0375
-role_family,trading_biz,"Trading desk, ops & product",347,Frontend (general),0.0202
-role_family,trading_biz,"Trading desk, ops & product",347,TypeScript,0.0
-role_family,trading_biz,"Trading desk, ops & product",347,Data pipelines / ETL,0.0144
-role_family,trading_biz,"Trading desk, ops & product",347,"SRE (SLOs, on-call)",0.0202
-role_family,trading_biz,"Trading desk, ops & product",347,Full-stack,0.0086
-role_family,trading_biz,"Trading desk, ops & product",347,Incident response / on-call,0.0346
-role_family,trading_biz,"Trading desk, ops & product",347,Data structures & algorithms,0.0259
-role_family,trading_biz,"Trading desk, ops & product",347,React,0.0173
-role_family,trading_biz,"Trading desk, ops & product",347,OOP / design patterns,0.0029
-role_family,trading_biz,"Trading desk, ops & product",347,JavaScript,0.0
-role_family,trading_biz,"Trading desk, ops & product",347,DevOps,0.0115
-role_family,trading_biz,"Trading desk, ops & product",347,Git,0.0115
-role_family,trading_biz,"Trading desk, ops & product",347,Infrastructure as code,0.0
-role_family,trading_biz,"Trading desk, ops & product",347,Unit / integration testing,0.0375
-role_family,trading_biz,"Trading desk, ops & product",347,Query optimization / performance tuning,0.0086
-role_family,trading_biz,"Trading desk, ops & product",347,Terraform,0.0
-role_family,trading_biz,"Trading desk, ops & product",347,AI-assisted development,0.0029
-role_family,trading_biz,"Trading desk, ops & product",347,LLM evaluation,0.0
-role_family,trading_biz,"Trading desk, ops & product",347,Microservices,0.0058
-role_family,other_eng,Other engineering,10113,Python,0.2677
-role_family,other_eng,Other engineering,10113,AWS,0.1331
-role_family,other_eng,Other engineering,10113,LLMs / GenAI (general),0.1129
-role_family,other_eng,Other engineering,10113,Cloud (unspecified),0.1397
-role_family,other_eng,Other engineering,10113,AI agents / agentic workflows,0.1222
-role_family,other_eng,Other engineering,10113,CI/CD,0.129
-role_family,other_eng,Other engineering,10113,Observability / monitoring,0.1201
-role_family,other_eng,Other engineering,10113,Machine learning fundamentals,0.0663
-role_family,other_eng,Other engineering,10113,Distributed systems,0.1096
-role_family,other_eng,Other engineering,10113,Java,0.0849
-role_family,other_eng,Other engineering,10113,SQL,0.1011
-role_family,other_eng,Other engineering,10113,Kubernetes,0.0816
-role_family,other_eng,Other engineering,10113,Docker,0.0804
-role_family,other_eng,Other engineering,10113,Financial services / banking domain,0.0808
-role_family,other_eng,Other engineering,10113,Azure,0.0841
-role_family,other_eng,Other engineering,10113,System design / architecture,0.082
-role_family,other_eng,Other engineering,10113,GCP,0.0668
-role_family,other_eng,Other engineering,10113,C++,0.0971
-role_family,other_eng,Other engineering,10113,REST APIs,0.074
-role_family,other_eng,Other engineering,10113,Go,0.0655
-role_family,other_eng,Other engineering,10113,Linux,0.1307
-role_family,other_eng,Other engineering,10113,Frontend (general),0.0654
-role_family,other_eng,Other engineering,10113,TypeScript,0.0656
-role_family,other_eng,Other engineering,10113,Data pipelines / ETL,0.0413
-role_family,other_eng,Other engineering,10113,"SRE (SLOs, on-call)",0.0885
-role_family,other_eng,Other engineering,10113,Full-stack,0.0464
-role_family,other_eng,Other engineering,10113,Incident response / on-call,0.094
-role_family,other_eng,Other engineering,10113,Data structures & algorithms,0.0527
-role_family,other_eng,Other engineering,10113,React,0.055
-role_family,other_eng,Other engineering,10113,OOP / design patterns,0.0328
-role_family,other_eng,Other engineering,10113,JavaScript,0.055
-role_family,other_eng,Other engineering,10113,DevOps,0.0523
-role_family,other_eng,Other engineering,10113,Git,0.0629
-role_family,other_eng,Other engineering,10113,Infrastructure as code,0.0376
-role_family,other_eng,Other engineering,10113,Unit / integration testing,0.0664
-role_family,other_eng,Other engineering,10113,Query optimization / performance tuning,0.0495
-role_family,other_eng,Other engineering,10113,Terraform,0.0378
-role_family,other_eng,Other engineering,10113,AI-assisted development,0.0422
-role_family,other_eng,Other engineering,10113,LLM evaluation,0.0206
-role_family,other_eng,Other engineering,10113,Microservices,0.0363
-region,North America,North America,23507,Python,0.3944
-region,North America,North America,23507,AWS,0.2524
-region,North America,North America,23507,LLMs / GenAI (general),0.2614
-region,North America,North America,23507,Cloud (unspecified),0.2475
-region,North America,North America,23507,AI agents / agentic workflows,0.2471
-region,North America,North America,23507,CI/CD,0.1782
-region,North America,North America,23507,Observability / monitoring,0.2037
-region,North America,North America,23507,Machine learning fundamentals,0.2157
-region,North America,North America,23507,Distributed systems,0.1967
-region,North America,North America,23507,Java,0.1711
-region,North America,North America,23507,SQL,0.1377
-region,North America,North America,23507,Kubernetes,0.1395
-region,North America,North America,23507,Docker,0.1286
-region,North America,North America,23507,Financial services / banking domain,0.1128
-region,North America,North America,23507,Azure,0.1217
-region,North America,North America,23507,System design / architecture,0.1503
-region,North America,North America,23507,GCP,0.1131
-region,North America,North America,23507,C++,0.1561
-region,North America,North America,23507,REST APIs,0.0995
-region,North America,North America,23507,Go,0.1297
-region,North America,North America,23507,Linux,0.0963
-region,North America,North America,23507,Frontend (general),0.0991
-region,North America,North America,23507,TypeScript,0.1112
-region,North America,North America,23507,Data pipelines / ETL,0.1085
-region,North America,North America,23507,"SRE (SLOs, on-call)",0.1161
-region,North America,North America,23507,Full-stack,0.1
-region,North America,North America,23507,Incident response / on-call,0.0968
-region,North America,North America,23507,Data structures & algorithms,0.11
-region,North America,North America,23507,React,0.0875
-region,North America,North America,23507,OOP / design patterns,0.103
-region,North America,North America,23507,JavaScript,0.0811
-region,North America,North America,23507,DevOps,0.062
-region,North America,North America,23507,Git,0.0696
-region,North America,North America,23507,Infrastructure as code,0.0746
-region,North America,North America,23507,Unit / integration testing,0.0747
-region,North America,North America,23507,Query optimization / performance tuning,0.0804
-region,North America,North America,23507,Terraform,0.063
-region,North America,North America,23507,AI-assisted development,0.0783
-region,North America,North America,23507,LLM evaluation,0.0781
-region,North America,North America,23507,Microservices,0.0634
-region,Europe,Europe,8281,Python,0.3942
-region,Europe,Europe,8281,AWS,0.241
-region,Europe,Europe,8281,LLMs / GenAI (general),0.2619
-region,Europe,Europe,8281,Cloud (unspecified),0.2361
-region,Europe,Europe,8281,AI agents / agentic workflows,0.2358
-region,Europe,Europe,8281,CI/CD,0.2236
-region,Europe,Europe,8281,Observability / monitoring,0.2149
-region,Europe,Europe,8281,Machine learning fundamentals,0.1596
-region,Europe,Europe,8281,Distributed systems,0.1933
-region,Europe,Europe,8281,Java,0.1582
-region,Europe,Europe,8281,SQL,0.1697
-region,Europe,Europe,8281,Kubernetes,0.1714
-region,Europe,Europe,8281,Docker,0.1599
-region,Europe,Europe,8281,Financial services / banking domain,0.1706
-region,Europe,Europe,8281,Azure,0.1423
-region,Europe,Europe,8281,System design / architecture,0.0976
-region,Europe,Europe,8281,GCP,0.1372
-region,Europe,Europe,8281,C++,0.0985
-region,Europe,Europe,8281,REST APIs,0.1209
-region,Europe,Europe,8281,Go,0.1046
-region,Europe,Europe,8281,Linux,0.1094
-region,Europe,Europe,8281,Frontend (general),0.133
-region,Europe,Europe,8281,TypeScript,0.1334
-region,Europe,Europe,8281,Data pipelines / ETL,0.0952
-region,Europe,Europe,8281,"SRE (SLOs, on-call)",0.106
-region,Europe,Europe,8281,Full-stack,0.0982
-region,Europe,Europe,8281,Incident response / on-call,0.078
-region,Europe,Europe,8281,Data structures & algorithms,0.0838
-region,Europe,Europe,8281,React,0.0955
-region,Europe,Europe,8281,OOP / design patterns,0.0696
-region,Europe,Europe,8281,JavaScript,0.081
-region,Europe,Europe,8281,DevOps,0.0978
-region,Europe,Europe,8281,Git,0.0868
-region,Europe,Europe,8281,Infrastructure as code,0.0917
-region,Europe,Europe,8281,Unit / integration testing,0.0752
-region,Europe,Europe,8281,Query optimization / performance tuning,0.0694
-region,Europe,Europe,8281,Terraform,0.0875
-region,Europe,Europe,8281,AI-assisted development,0.0839
-region,Europe,Europe,8281,LLM evaluation,0.0795
-region,Europe,Europe,8281,Microservices,0.0671
-region,Southeast Asia,Southeast Asia,6934,Python,0.2208
-region,Southeast Asia,Southeast Asia,6934,AWS,0.1288
-region,Southeast Asia,Southeast Asia,6934,LLMs / GenAI (general),0.1422
-region,Southeast Asia,Southeast Asia,6934,Cloud (unspecified),0.1243
-region,Southeast Asia,Southeast Asia,6934,AI agents / agentic workflows,0.0891
-region,Southeast Asia,Southeast Asia,6934,CI/CD,0.1063
-region,Southeast Asia,Southeast Asia,6934,Observability / monitoring,0.0989
-region,Southeast Asia,Southeast Asia,6934,Machine learning fundamentals,0.1063
-region,Southeast Asia,Southeast Asia,6934,Distributed systems,0.0826
-region,Southeast Asia,Southeast Asia,6934,Java,0.1563
-region,Southeast Asia,Southeast Asia,6934,SQL,0.1421
-region,Southeast Asia,Southeast Asia,6934,Kubernetes,0.0965
-region,Southeast Asia,Southeast Asia,6934,Docker,0.1085
-region,Southeast Asia,Southeast Asia,6934,Financial services / banking domain,0.1281
-region,Southeast Asia,Southeast Asia,6934,Azure,0.0888
-region,Southeast Asia,Southeast Asia,6934,System design / architecture,0.0606
-region,Southeast Asia,Southeast Asia,6934,GCP,0.0646
-region,Southeast Asia,Southeast Asia,6934,C++,0.0819
-region,Southeast Asia,Southeast Asia,6934,REST APIs,0.0939
-region,Southeast Asia,Southeast Asia,6934,Go,0.0531
-region,Southeast Asia,Southeast Asia,6934,Linux,0.0939
-region,Southeast Asia,Southeast Asia,6934,Frontend (general),0.0529
-region,Southeast Asia,Southeast Asia,6934,TypeScript,0.0469
-region,Southeast Asia,Southeast Asia,6934,Data pipelines / ETL,0.071
-region,Southeast Asia,Southeast Asia,6934,"SRE (SLOs, on-call)",0.029
-region,Southeast Asia,Southeast Asia,6934,Full-stack,0.0823
-region,Southeast Asia,Southeast Asia,6934,Incident response / on-call,0.0929
-region,Southeast Asia,Southeast Asia,6934,Data structures & algorithms,0.0561
-region,Southeast Asia,Southeast Asia,6934,React,0.0544
-region,Southeast Asia,Southeast Asia,6934,OOP / design patterns,0.0376
-region,Southeast Asia,Southeast Asia,6934,JavaScript,0.0839
-region,Southeast Asia,Southeast Asia,6934,DevOps,0.0809
-region,Southeast Asia,Southeast Asia,6934,Git,0.064
-region,Southeast Asia,Southeast Asia,6934,Infrastructure as code,0.0319
-region,Southeast Asia,Southeast Asia,6934,Unit / integration testing,0.043
-region,Southeast Asia,Southeast Asia,6934,Query optimization / performance tuning,0.0492
-region,Southeast Asia,Southeast Asia,6934,Terraform,0.0407
-region,Southeast Asia,Southeast Asia,6934,AI-assisted development,0.0182
-region,Southeast Asia,Southeast Asia,6934,LLM evaluation,0.0496
-region,Southeast Asia,Southeast Asia,6934,Microservices,0.0447
-region,South Asia,South Asia,2865,Python,0.4297
-region,South Asia,South Asia,2865,AWS,0.3508
-region,South Asia,South Asia,2865,LLMs / GenAI (general),0.2848
-region,South Asia,South Asia,2865,Cloud (unspecified),0.3442
-region,South Asia,South Asia,2865,AI agents / agentic workflows,0.2565
-region,South Asia,South Asia,2865,CI/CD,0.3257
-region,South Asia,South Asia,2865,Observability / monitoring,0.2454
-region,South Asia,South Asia,2865,Machine learning fundamentals,0.2077
-region,South Asia,South Asia,2865,Distributed systems,0.2499
-region,South Asia,South Asia,2865,Java,0.3019
-region,South Asia,South Asia,2865,SQL,0.2729
-region,South Asia,South Asia,2865,Kubernetes,0.2154
-region,South Asia,South Asia,2865,Docker,0.23
-region,South Asia,South Asia,2865,Financial services / banking domain,0.1724
-region,South Asia,South Asia,2865,Azure,0.2251
-region,South Asia,South Asia,2865,System design / architecture,0.2161
-region,South Asia,South Asia,2865,GCP,0.1836
-region,South Asia,South Asia,2865,C++,0.0942
-region,South Asia,South Asia,2865,REST APIs,0.2143
-region,South Asia,South Asia,2865,Go,0.1131
-region,South Asia,South Asia,2865,Linux,0.1421
-region,South Asia,South Asia,2865,Frontend (general),0.1204
-region,South Asia,South Asia,2865,TypeScript,0.1016
-region,South Asia,South Asia,2865,Data pipelines / ETL,0.1326
-region,South Asia,South Asia,2865,"SRE (SLOs, on-call)",0.1431
-region,South Asia,South Asia,2865,Full-stack,0.1099
-region,South Asia,South Asia,2865,Incident response / on-call,0.125
-region,South Asia,South Asia,2865,Data structures & algorithms,0.112
-region,South Asia,South Asia,2865,React,0.1187
-region,South Asia,South Asia,2865,OOP / design patterns,0.1654
-region,South Asia,South Asia,2865,JavaScript,0.1208
-region,South Asia,South Asia,2865,DevOps,0.1476
-region,South Asia,South Asia,2865,Git,0.1431
-region,South Asia,South Asia,2865,Infrastructure as code,0.1012
-region,South Asia,South Asia,2865,Unit / integration testing,0.1724
-region,South Asia,South Asia,2865,Query optimization / performance tuning,0.1358
-region,South Asia,South Asia,2865,Terraform,0.1019
-region,South Asia,South Asia,2865,AI-assisted development,0.1061
-region,South Asia,South Asia,2865,LLM evaluation,0.0621
-region,South Asia,South Asia,2865,Microservices,0.1557
-region,Unknown,Unknown,2492,Python,0.3969
-region,Unknown,Unknown,2492,AWS,0.2657
-region,Unknown,Unknown,2492,LLMs / GenAI (general),0.1681
-region,Unknown,Unknown,2492,Cloud (unspecified),0.2785
-region,Unknown,Unknown,2492,AI agents / agentic workflows,0.1625
-region,Unknown,Unknown,2492,CI/CD,0.2384
-region,Unknown,Unknown,2492,Observability / monitoring,0.1802
-region,Unknown,Unknown,2492,Machine learning fundamentals,0.1019
-region,Unknown,Unknown,2492,Distributed systems,0.1834
-region,Unknown,Unknown,2492,Java,0.1244
-region,Unknown,Unknown,2492,SQL,0.1449
-region,Unknown,Unknown,2492,Kubernetes,0.2199
-region,Unknown,Unknown,2492,Docker,0.2123
-region,Unknown,Unknown,2492,Financial services / banking domain,0.0618
-region,Unknown,Unknown,2492,Azure,0.1565
-region,Unknown,Unknown,2492,System design / architecture,0.1047
-region,Unknown,Unknown,2492,GCP,0.1248
-region,Unknown,Unknown,2492,C++,0.1292
-region,Unknown,Unknown,2492,REST APIs,0.1256
-region,Unknown,Unknown,2492,Go,0.1585
-region,Unknown,Unknown,2492,Linux,0.2199
-region,Unknown,Unknown,2492,Frontend (general),0.0835
-region,Unknown,Unknown,2492,TypeScript,0.1352
-region,Unknown,Unknown,2492,Data pipelines / ETL,0.0835
-region,Unknown,Unknown,2492,"SRE (SLOs, on-call)",0.1079
-region,Unknown,Unknown,2492,Full-stack,0.073
-region,Unknown,Unknown,2492,Incident response / on-call,0.0983
-region,Unknown,Unknown,2492,Data structures & algorithms,0.059
-region,Unknown,Unknown,2492,React,0.0839
-region,Unknown,Unknown,2492,OOP / design patterns,0.0546
-region,Unknown,Unknown,2492,JavaScript,0.1284
-region,Unknown,Unknown,2492,DevOps,0.1212
-region,Unknown,Unknown,2492,Git,0.1148
-region,Unknown,Unknown,2492,Infrastructure as code,0.114
-region,Unknown,Unknown,2492,Unit / integration testing,0.065
-region,Unknown,Unknown,2492,Query optimization / performance tuning,0.0742
-region,Unknown,Unknown,2492,Terraform,0.1176
-region,Unknown,Unknown,2492,AI-assisted development,0.0706
-region,Unknown,Unknown,2492,LLM evaluation,0.0297
-region,Unknown,Unknown,2492,Microservices,0.0654
-region,East Asia,East Asia,2089,Python,0.3365
-region,East Asia,East Asia,2089,AWS,0.2082
-region,East Asia,East Asia,2089,LLMs / GenAI (general),0.2331
-region,East Asia,East Asia,2089,Cloud (unspecified),0.1915
-region,East Asia,East Asia,2089,AI agents / agentic workflows,0.1747
-region,East Asia,East Asia,2089,CI/CD,0.1613
-region,East Asia,East Asia,2089,Observability / monitoring,0.1699
-region,East Asia,East Asia,2089,Machine learning fundamentals,0.1427
-region,East Asia,East Asia,2089,Distributed systems,0.1642
-region,East Asia,East Asia,2089,Java,0.1221
-region,East Asia,East Asia,2089,SQL,0.1541
-region,East Asia,East Asia,2089,Kubernetes,0.1345
-region,East Asia,East Asia,2089,Docker,0.1494
-region,East Asia,East Asia,2089,Financial services / banking domain,0.192
-region,East Asia,East Asia,2089,Azure,0.1192
-region,East Asia,East Asia,2089,System design / architecture,0.1039
-region,East Asia,East Asia,2089,GCP,0.1235
-region,East Asia,East Asia,2089,C++,0.1302
-region,East Asia,East Asia,2089,REST APIs,0.0819
-region,East Asia,East Asia,2089,Go,0.102
-region,East Asia,East Asia,2089,Linux,0.1517
-region,East Asia,East Asia,2089,Frontend (general),0.1125
-region,East Asia,East Asia,2089,TypeScript,0.0996
-region,East Asia,East Asia,2089,Data pipelines / ETL,0.0809
-region,East Asia,East Asia,2089,"SRE (SLOs, on-call)",0.1135
-region,East Asia,East Asia,2089,Full-stack,0.0737
-region,East Asia,East Asia,2089,Incident response / on-call,0.0809
-region,East Asia,East Asia,2089,Data structures & algorithms,0.1
-region,East Asia,East Asia,2089,React,0.0905
-region,East Asia,East Asia,2089,OOP / design patterns,0.0479
-region,East Asia,East Asia,2089,JavaScript,0.0627
-region,East Asia,East Asia,2089,DevOps,0.089
-region,East Asia,East Asia,2089,Git,0.0613
-region,East Asia,East Asia,2089,Infrastructure as code,0.0565
-region,East Asia,East Asia,2089,Unit / integration testing,0.0632
-region,East Asia,East Asia,2089,Query optimization / performance tuning,0.0823
-region,East Asia,East Asia,2089,Terraform,0.0766
-region,East Asia,East Asia,2089,AI-assisted development,0.0637
-region,East Asia,East Asia,2089,LLM evaluation,0.0689
-region,East Asia,East Asia,2089,Microservices,0.0608
-region,Remote,Remote,1916,Python,0.4238
-region,Remote,Remote,1916,AWS,0.2082
-region,Remote,Remote,1916,LLMs / GenAI (general),0.1649
-region,Remote,Remote,1916,Cloud (unspecified),0.3058
-region,Remote,Remote,1916,AI agents / agentic workflows,0.3069
-region,Remote,Remote,1916,CI/CD,0.1597
-region,Remote,Remote,1916,Observability / monitoring,0.1608
-region,Remote,Remote,1916,Machine learning fundamentals,0.2385
-region,Remote,Remote,1916,Distributed systems,0.1138
-region,Remote,Remote,1916,Java,0.0783
-region,Remote,Remote,1916,SQL,0.1592
-region,Remote,Remote,1916,Kubernetes,0.154
-region,Remote,Remote,1916,Docker,0.1284
-region,Remote,Remote,1916,Financial services / banking domain,0.1305
-region,Remote,Remote,1916,Azure,0.1117
-region,Remote,Remote,1916,System design / architecture,0.0605
-region,Remote,Remote,1916,GCP,0.2375
-region,Remote,Remote,1916,C++,0.0386
-region,Remote,Remote,1916,REST APIs,0.1159
-region,Remote,Remote,1916,Go,0.1054
-region,Remote,Remote,1916,Linux,0.1973
-region,Remote,Remote,1916,Frontend (general),0.3586
-region,Remote,Remote,1916,TypeScript,0.1435
-region,Remote,Remote,1916,Data pipelines / ETL,0.2098
-region,Remote,Remote,1916,"SRE (SLOs, on-call)",0.1242
-region,Remote,Remote,1916,Full-stack,0.0903
-region,Remote,Remote,1916,Incident response / on-call,0.072
-region,Remote,Remote,1916,Data structures & algorithms,0.0407
-region,Remote,Remote,1916,React,0.1023
-region,Remote,Remote,1916,OOP / design patterns,0.1754
-region,Remote,Remote,1916,JavaScript,0.096
-region,Remote,Remote,1916,DevOps,0.0746
-region,Remote,Remote,1916,Git,0.084
-region,Remote,Remote,1916,Infrastructure as code,0.2062
-region,Remote,Remote,1916,Unit / integration testing,0.0626
-region,Remote,Remote,1916,Query optimization / performance tuning,0.0642
-region,Remote,Remote,1916,Terraform,0.2072
-region,Remote,Remote,1916,AI-assisted development,0.0809
-region,Remote,Remote,1916,LLM evaluation,0.0574
-region,Remote,Remote,1916,Microservices,0.0475
-region,Latin America,Latin America,1459,Python,0.4962
-region,Latin America,Latin America,1459,AWS,0.4277
-region,Latin America,Latin America,1459,LLMs / GenAI (general),0.3448
-region,Latin America,Latin America,1459,Cloud (unspecified),0.2783
-region,Latin America,Latin America,1459,AI agents / agentic workflows,0.2886
-region,Latin America,Latin America,1459,CI/CD,0.3927
-region,Latin America,Latin America,1459,Observability / monitoring,0.2865
-region,Latin America,Latin America,1459,Machine learning fundamentals,0.1542
-region,Latin America,Latin America,1459,Distributed systems,0.1809
-region,Latin America,Latin America,1459,Java,0.1953
-region,Latin America,Latin America,1459,SQL,0.3386
-region,Latin America,Latin America,1459,Kubernetes,0.2159
-region,Latin America,Latin America,1459,Docker,0.2234
-region,Latin America,Latin America,1459,Financial services / banking domain,0.2166
-region,Latin America,Latin America,1459,Azure,0.244
-region,Latin America,Latin America,1459,System design / architecture,0.1186
-region,Latin America,Latin America,1459,GCP,0.2029
-region,Latin America,Latin America,1459,C++,0.0404
-region,Latin America,Latin America,1459,REST APIs,0.2934
-region,Latin America,Latin America,1459,Go,0.1371
-region,Latin America,Latin America,1459,Linux,0.0768
-region,Latin America,Latin America,1459,Frontend (general),0.2461
-region,Latin America,Latin America,1459,TypeScript,0.2461
-region,Latin America,Latin America,1459,Data pipelines / ETL,0.1535
-region,Latin America,Latin America,1459,"SRE (SLOs, on-call)",0.122
-region,Latin America,Latin America,1459,Full-stack,0.1844
-region,Latin America,Latin America,1459,Incident response / on-call,0.0966
-region,Latin America,Latin America,1459,Data structures & algorithms,0.0473
-region,Latin America,Latin America,1459,React,0.2207
-region,Latin America,Latin America,1459,OOP / design patterns,0.1021
-region,Latin America,Latin America,1459,JavaScript,0.172
-region,Latin America,Latin America,1459,DevOps,0.196
-region,Latin America,Latin America,1459,Git,0.2419
-region,Latin America,Latin America,1459,Infrastructure as code,0.1042
-region,Latin America,Latin America,1459,Unit / integration testing,0.2159
-region,Latin America,Latin America,1459,Query optimization / performance tuning,0.0994
-region,Latin America,Latin America,1459,Terraform,0.1097
-region,Latin America,Latin America,1459,AI-assisted development,0.1453
-region,Latin America,Latin America,1459,LLM evaluation,0.0679
-region,Latin America,Latin America,1459,Microservices,0.1597
-region,Middle East,Middle East,513,Python,0.347
-region,Middle East,Middle East,513,AWS,0.2573
-region,Middle East,Middle East,513,LLMs / GenAI (general),0.2827
-region,Middle East,Middle East,513,Cloud (unspecified),0.232
-region,Middle East,Middle East,513,AI agents / agentic workflows,0.2086
-region,Middle East,Middle East,513,CI/CD,0.193
-region,Middle East,Middle East,513,Observability / monitoring,0.1189
-region,Middle East,Middle East,513,Machine learning fundamentals,0.193
-region,Middle East,Middle East,513,Distributed systems,0.1384
-region,Middle East,Middle East,513,Java,0.1267
-region,Middle East,Middle East,513,SQL,0.1209
-region,Middle East,Middle East,513,Kubernetes,0.1793
-region,Middle East,Middle East,513,Docker,0.1248
-region,Middle East,Middle East,513,Financial services / banking domain,0.1462
-region,Middle East,Middle East,513,Azure,0.115
-region,Middle East,Middle East,513,System design / architecture,0.0858
-region,Middle East,Middle East,513,GCP,0.1072
-region,Middle East,Middle East,513,C++,0.1481
-region,Middle East,Middle East,513,REST APIs,0.0955
-region,Middle East,Middle East,513,Go,0.1209
-region,Middle East,Middle East,513,Linux,0.1404
-region,Middle East,Middle East,513,Frontend (general),0.0916
-region,Middle East,Middle East,513,TypeScript,0.1111
-region,Middle East,Middle East,513,Data pipelines / ETL,0.0721
-region,Middle East,Middle East,513,"SRE (SLOs, on-call)",0.0663
-region,Middle East,Middle East,513,Full-stack,0.0897
-region,Middle East,Middle East,513,Incident response / on-call,0.0565
-region,Middle East,Middle East,513,Data structures & algorithms,0.0916
-region,Middle East,Middle East,513,React,0.1033
-region,Middle East,Middle East,513,OOP / design patterns,0.0682
-region,Middle East,Middle East,513,JavaScript,0.0604
-region,Middle East,Middle East,513,DevOps,0.1072
-region,Middle East,Middle East,513,Git,0.0877
-region,Middle East,Middle East,513,Infrastructure as code,0.0487
-region,Middle East,Middle East,513,Unit / integration testing,0.078
-region,Middle East,Middle East,513,Query optimization / performance tuning,0.076
-region,Middle East,Middle East,513,Terraform,0.0487
-region,Middle East,Middle East,513,AI-assisted development,0.0877
-region,Middle East,Middle East,513,LLM evaluation,0.0721
-region,Middle East,Middle East,513,Microservices,0.0838
-region,Oceania,Oceania,440,Python,0.4159
-region,Oceania,Oceania,440,AWS,0.3068
-region,Oceania,Oceania,440,LLMs / GenAI (general),0.2159
-region,Oceania,Oceania,440,Cloud (unspecified),0.35
-region,Oceania,Oceania,440,AI agents / agentic workflows,0.2364
-region,Oceania,Oceania,440,CI/CD,0.1568
-region,Oceania,Oceania,440,Observability / monitoring,0.1864
-region,Oceania,Oceania,440,Machine learning fundamentals,0.1295
-region,Oceania,Oceania,440,Distributed systems,0.2409
-region,Oceania,Oceania,440,Java,0.1795
-region,Oceania,Oceania,440,SQL,0.1068
-region,Oceania,Oceania,440,Kubernetes,0.1727
-region,Oceania,Oceania,440,Docker,0.15
-region,Oceania,Oceania,440,Financial services / banking domain,0.1773
-region,Oceania,Oceania,440,Azure,0.15
-region,Oceania,Oceania,440,System design / architecture,0.1136
-region,Oceania,Oceania,440,GCP,0.1614
-region,Oceania,Oceania,440,C++,0.2114
-region,Oceania,Oceania,440,REST APIs,0.0682
-region,Oceania,Oceania,440,Go,0.1955
-region,Oceania,Oceania,440,Linux,0.1886
-region,Oceania,Oceania,440,Frontend (general),0.0977
-region,Oceania,Oceania,440,TypeScript,0.1023
-region,Oceania,Oceania,440,Data pipelines / ETL,0.075
-region,Oceania,Oceania,440,"SRE (SLOs, on-call)",0.1614
-region,Oceania,Oceania,440,Full-stack,0.0477
-region,Oceania,Oceania,440,Incident response / on-call,0.1205
-region,Oceania,Oceania,440,Data structures & algorithms,0.1227
-region,Oceania,Oceania,440,React,0.0727
-region,Oceania,Oceania,440,OOP / design patterns,0.0659
-region,Oceania,Oceania,440,JavaScript,0.0773
-region,Oceania,Oceania,440,DevOps,0.0932
-region,Oceania,Oceania,440,Git,0.0455
-region,Oceania,Oceania,440,Infrastructure as code,0.0682
-region,Oceania,Oceania,440,Unit / integration testing,0.0409
-region,Oceania,Oceania,440,Query optimization / performance tuning,0.0841
-region,Oceania,Oceania,440,Terraform,0.0636
-region,Oceania,Oceania,440,AI-assisted development,0.0455
-region,Oceania,Oceania,440,LLM evaluation,0.0705
-region,Oceania,Oceania,440,Microservices,0.0545
-region,Africa,Africa,110,Python,0.4909
-region,Africa,Africa,110,AWS,0.3364
-region,Africa,Africa,110,LLMs / GenAI (general),0.2364
-region,Africa,Africa,110,Cloud (unspecified),0.2818
-region,Africa,Africa,110,AI agents / agentic workflows,0.2545
-region,Africa,Africa,110,CI/CD,0.3364
-region,Africa,Africa,110,Observability / monitoring,0.1636
-region,Africa,Africa,110,Machine learning fundamentals,0.1727
-region,Africa,Africa,110,Distributed systems,0.1455
-region,Africa,Africa,110,Java,0.2273
-region,Africa,Africa,110,SQL,0.3273
-region,Africa,Africa,110,Kubernetes,0.1727
-region,Africa,Africa,110,Docker,0.2273
-region,Africa,Africa,110,Financial services / banking domain,0.2091
-region,Africa,Africa,110,Azure,0.2909
-region,Africa,Africa,110,System design / architecture,0.1545
-region,Africa,Africa,110,GCP,0.2
-region,Africa,Africa,110,C++,0.0909
-region,Africa,Africa,110,REST APIs,0.2636
-region,Africa,Africa,110,Go,0.0636
-region,Africa,Africa,110,Linux,0.1182
-region,Africa,Africa,110,Frontend (general),0.1909
-region,Africa,Africa,110,TypeScript,0.2364
-region,Africa,Africa,110,Data pipelines / ETL,0.1273
-region,Africa,Africa,110,"SRE (SLOs, on-call)",0.1182
-region,Africa,Africa,110,Full-stack,0.1364
-region,Africa,Africa,110,Incident response / on-call,0.1
-region,Africa,Africa,110,Data structures & algorithms,0.1182
-region,Africa,Africa,110,React,0.1727
-region,Africa,Africa,110,OOP / design patterns,0.1455
-region,Africa,Africa,110,JavaScript,0.1636
-region,Africa,Africa,110,DevOps,0.2273
-region,Africa,Africa,110,Git,0.2818
-region,Africa,Africa,110,Infrastructure as code,0.0545
-region,Africa,Africa,110,Unit / integration testing,0.1636
-region,Africa,Africa,110,Query optimization / performance tuning,0.1091
-region,Africa,Africa,110,Terraform,0.0727
-region,Africa,Africa,110,AI-assisted development,0.1818
-region,Africa,Africa,110,LLM evaluation,0.0273
-region,Africa,Africa,110,Microservices,0.0727
-country,US,US,21962,Python,0.3908
-country,US,US,21962,AWS,0.246
-country,US,US,21962,LLMs / GenAI (general),0.2579
-country,US,US,21962,Cloud (unspecified),0.2455
-country,US,US,21962,AI agents / agentic workflows,0.2415
-country,US,US,21962,CI/CD,0.1708
-country,US,US,21962,Observability / monitoring,0.1992
-country,US,US,21962,Machine learning fundamentals,0.2149
-country,US,US,21962,Distributed systems,0.1931
-country,US,US,21962,Java,0.1692
-country,US,US,21962,SQL,0.1344
-country,US,US,21962,Kubernetes,0.134
-country,US,US,21962,Docker,0.1244
-country,US,US,21962,Financial services / banking domain,0.1113
-country,US,US,21962,Azure,0.1175
-country,US,US,21962,System design / architecture,0.1499
-country,US,US,21962,GCP,0.11
-country,US,US,21962,C++,0.1589
-country,US,US,21962,REST APIs,0.095
-country,US,US,21962,Go,0.1266
-country,US,US,21962,Linux,0.0963
-country,US,US,21962,Frontend (general),0.0955
-country,US,US,21962,TypeScript,0.1068
-country,US,US,21962,Data pipelines / ETL,0.1082
-country,US,US,21962,"SRE (SLOs, on-call)",0.1112
-country,US,US,21962,Full-stack,0.0962
-country,US,US,21962,Incident response / on-call,0.0959
-country,US,US,21962,Data structures & algorithms,0.11
-country,US,US,21962,React,0.0824
-country,US,US,21962,OOP / design patterns,0.1014
-country,US,US,21962,JavaScript,0.0788
-country,US,US,21962,DevOps,0.0599
-country,US,US,21962,Git,0.0678
-country,US,US,21962,Infrastructure as code,0.0735
-country,US,US,21962,Unit / integration testing,0.0719
-country,US,US,21962,Query optimization / performance tuning,0.0791
-country,US,US,21962,Terraform,0.0607
-country,US,US,21962,AI-assisted development,0.073
-country,US,US,21962,LLM evaluation,0.0773
-country,US,US,21962,Microservices,0.0613
-country,SG,SG,6166,Python,0.2082
-country,SG,SG,6166,AWS,0.1254
-country,SG,SG,6166,LLMs / GenAI (general),0.1218
-country,SG,SG,6166,Cloud (unspecified),0.1166
-country,SG,SG,6166,AI agents / agentic workflows,0.0874
-country,SG,SG,6166,CI/CD,0.0931
-country,SG,SG,6166,Observability / monitoring,0.0889
-country,SG,SG,6166,Machine learning fundamentals,0.1022
-country,SG,SG,6166,Distributed systems,0.0681
-country,SG,SG,6166,Java,0.1588
-country,SG,SG,6166,SQL,0.1366
-country,SG,SG,6166,Kubernetes,0.0933
-country,SG,SG,6166,Docker,0.1044
-country,SG,SG,6166,Financial services / banking domain,0.0924
-country,SG,SG,6166,Azure,0.0819
-country,SG,SG,6166,System design / architecture,0.0511
-country,SG,SG,6166,GCP,0.0628
-country,SG,SG,6166,C++,0.0822
-country,SG,SG,6166,REST APIs,0.0897
-country,SG,SG,6166,Go,0.0487
-country,SG,SG,6166,Linux,0.0921
-country,SG,SG,6166,Frontend (general),0.0449
-country,SG,SG,6166,TypeScript,0.0425
-country,SG,SG,6166,Data pipelines / ETL,0.0691
-country,SG,SG,6166,"SRE (SLOs, on-call)",0.0268
-country,SG,SG,6166,Full-stack,0.0814
-country,SG,SG,6166,Incident response / on-call,0.0916
-country,SG,SG,6166,Data structures & algorithms,0.0566
-country,SG,SG,6166,React,0.0527
-country,SG,SG,6166,OOP / design patterns,0.0334
-country,SG,SG,6166,JavaScript,0.0843
-country,SG,SG,6166,DevOps,0.0749
-country,SG,SG,6166,Git,0.0581
-country,SG,SG,6166,Infrastructure as code,0.0287
-country,SG,SG,6166,Unit / integration testing,0.0367
-country,SG,SG,6166,Query optimization / performance tuning,0.0427
-country,SG,SG,6166,Terraform,0.0381
-country,SG,SG,6166,AI-assisted development,0.0115
-country,SG,SG,6166,LLM evaluation,0.0362
-country,SG,SG,6166,Microservices,0.0389
-country,Unknown,Unknown,4408,Python,0.4086
-country,Unknown,Unknown,4408,AWS,0.2407
-country,Unknown,Unknown,4408,LLMs / GenAI (general),0.1667
-country,Unknown,Unknown,4408,Cloud (unspecified),0.2904
-country,Unknown,Unknown,4408,AI agents / agentic workflows,0.2253
-country,Unknown,Unknown,4408,CI/CD,0.2042
-country,Unknown,Unknown,4408,Observability / monitoring,0.1717
-country,Unknown,Unknown,4408,Machine learning fundamentals,0.1613
-country,Unknown,Unknown,4408,Distributed systems,0.1531
-country,Unknown,Unknown,4408,Java,0.1044
-country,Unknown,Unknown,4408,SQL,0.1511
-country,Unknown,Unknown,4408,Kubernetes,0.1912
-country,Unknown,Unknown,4408,Docker,0.1758
-country,Unknown,Unknown,4408,Financial services / banking domain,0.0917
-country,Unknown,Unknown,4408,Azure,0.137
-country,Unknown,Unknown,4408,System design / architecture,0.0855
-country,Unknown,Unknown,4408,GCP,0.1738
-country,Unknown,Unknown,4408,C++,0.0898
-country,Unknown,Unknown,4408,REST APIs,0.1214
-country,Unknown,Unknown,4408,Go,0.1354
-country,Unknown,Unknown,4408,Linux,0.2101
-country,Unknown,Unknown,4408,Frontend (general),0.203
-country,Unknown,Unknown,4408,TypeScript,0.1388
-country,Unknown,Unknown,4408,Data pipelines / ETL,0.1384
-country,Unknown,Unknown,4408,"SRE (SLOs, on-call)",0.115
-country,Unknown,Unknown,4408,Full-stack,0.0805
-country,Unknown,Unknown,4408,Incident response / on-call,0.0869
-country,Unknown,Unknown,4408,Data structures & algorithms,0.051
-country,Unknown,Unknown,4408,React,0.0919
-country,Unknown,Unknown,4408,OOP / design patterns,0.1071
-country,Unknown,Unknown,4408,JavaScript,0.1143
-country,Unknown,Unknown,4408,DevOps,0.101
-country,Unknown,Unknown,4408,Git,0.1014
-country,Unknown,Unknown,4408,Infrastructure as code,0.154
-country,Unknown,Unknown,4408,Unit / integration testing,0.064
-country,Unknown,Unknown,4408,Query optimization / performance tuning,0.0699
-country,Unknown,Unknown,4408,Terraform,0.1565
-country,Unknown,Unknown,4408,AI-assisted development,0.0751
-country,Unknown,Unknown,4408,LLM evaluation,0.0417
-country,Unknown,Unknown,4408,Microservices,0.0576
-country,IN,IN,2793,Python,0.4293
-country,IN,IN,2793,AWS,0.3559
-country,IN,IN,2793,LLMs / GenAI (general),0.2861
-country,IN,IN,2793,Cloud (unspecified),0.3498
-country,IN,IN,2793,AI agents / agentic workflows,0.2546
-country,IN,IN,2793,CI/CD,0.3255
-country,IN,IN,2793,Observability / monitoring,0.2485
-country,IN,IN,2793,Machine learning fundamentals,0.2112
-country,IN,IN,2793,Distributed systems,0.2521
-country,IN,IN,2793,Java,0.3061
-country,IN,IN,2793,SQL,0.2707
-country,IN,IN,2793,Kubernetes,0.2177
-country,IN,IN,2793,Docker,0.2291
-country,IN,IN,2793,Financial services / banking domain,0.1733
-country,IN,IN,2793,Azure,0.2248
-country,IN,IN,2793,System design / architecture,0.2202
-country,IN,IN,2793,GCP,0.1844
-country,IN,IN,2793,C++,0.0938
-country,IN,IN,2793,REST APIs,0.212
-country,IN,IN,2793,Go,0.1131
-country,IN,IN,2793,Linux,0.1411
-country,IN,IN,2793,Frontend (general),0.1178
-country,IN,IN,2793,TypeScript,0.0977
-country,IN,IN,2793,Data pipelines / ETL,0.1321
-country,IN,IN,2793,"SRE (SLOs, on-call)",0.1446
-country,IN,IN,2793,Full-stack,0.1081
-country,IN,IN,2793,Incident response / on-call,0.1264
-country,IN,IN,2793,Data structures & algorithms,0.1131
-country,IN,IN,2793,React,0.1185
-country,IN,IN,2793,OOP / design patterns,0.169
-country,IN,IN,2793,JavaScript,0.1178
-country,IN,IN,2793,DevOps,0.1472
-country,IN,IN,2793,Git,0.1407
-country,IN,IN,2793,Infrastructure as code,0.1031
-country,IN,IN,2793,Unit / integration testing,0.1715
-country,IN,IN,2793,Query optimization / performance tuning,0.1353
-country,IN,IN,2793,Terraform,0.1028
-country,IN,IN,2793,AI-assisted development,0.1031
-country,IN,IN,2793,LLM evaluation,0.0616
-country,IN,IN,2793,Microservices,0.1579
-country,GB,GB,2595,Python,0.4385
-country,GB,GB,2595,AWS,0.232
-country,GB,GB,2595,LLMs / GenAI (general),0.2486
-country,GB,GB,2595,Cloud (unspecified),0.2466
-country,GB,GB,2595,AI agents / agentic workflows,0.2613
-country,GB,GB,2595,CI/CD,0.1958
-country,GB,GB,2595,Observability / monitoring,0.215
-country,GB,GB,2595,Machine learning fundamentals,0.2019
-country,GB,GB,2595,Distributed systems,0.1869
-country,GB,GB,2595,Java,0.1349
-country,GB,GB,2595,SQL,0.1572
-country,GB,GB,2595,Kubernetes,0.1592
-country,GB,GB,2595,Docker,0.1514
-country,GB,GB,2595,Financial services / banking domain,0.2054
-country,GB,GB,2595,Azure,0.1102
-country,GB,GB,2595,System design / architecture,0.1071
-country,GB,GB,2595,GCP,0.1225
-country,GB,GB,2595,C++,0.1279
-country,GB,GB,2595,REST APIs,0.0879
-country,GB,GB,2595,Go,0.1037
-country,GB,GB,2595,Linux,0.0994
-country,GB,GB,2595,Frontend (general),0.1152
-country,GB,GB,2595,TypeScript,0.1264
-country,GB,GB,2595,Data pipelines / ETL,0.094
-country,GB,GB,2595,"SRE (SLOs, on-call)",0.1129
-country,GB,GB,2595,Full-stack,0.0852
-country,GB,GB,2595,Incident response / on-call,0.0967
-country,GB,GB,2595,Data structures & algorithms,0.1013
-country,GB,GB,2595,React,0.0933
-country,GB,GB,2595,OOP / design patterns,0.0647
-country,GB,GB,2595,JavaScript,0.0678
-country,GB,GB,2595,DevOps,0.0778
-country,GB,GB,2595,Git,0.0728
-country,GB,GB,2595,Infrastructure as code,0.0855
-country,GB,GB,2595,Unit / integration testing,0.0678
-country,GB,GB,2595,Query optimization / performance tuning,0.0574
-country,GB,GB,2595,Terraform,0.0782
-country,GB,GB,2595,AI-assisted development,0.0832
-country,GB,GB,2595,LLM evaluation,0.0848
-country,GB,GB,2595,Microservices,0.0578
-country,CA,CA,1545,Python,0.4453
-country,CA,CA,1545,AWS,0.343
-country,CA,CA,1545,LLMs / GenAI (general),0.312
-country,CA,CA,1545,Cloud (unspecified),0.2764
-country,CA,CA,1545,AI agents / agentic workflows,0.3269
-country,CA,CA,1545,CI/CD,0.2841
-country,CA,CA,1545,Observability / monitoring,0.2686
-country,CA,CA,1545,Machine learning fundamentals,0.2265
-country,CA,CA,1545,Distributed systems,0.2485
-country,CA,CA,1545,Java,0.1974
-country,CA,CA,1545,SQL,0.1851
-country,CA,CA,1545,Kubernetes,0.2181
-country,CA,CA,1545,Docker,0.1871
-country,CA,CA,1545,Financial services / banking domain,0.1333
-country,CA,CA,1545,Azure,0.1812
-country,CA,CA,1545,System design / architecture,0.1553
-country,CA,CA,1545,GCP,0.1566
-country,CA,CA,1545,C++,0.1172
-country,CA,CA,1545,REST APIs,0.1625
-country,CA,CA,1545,Go,0.1735
-country,CA,CA,1545,Linux,0.0964
-country,CA,CA,1545,Frontend (general),0.1502
-country,CA,CA,1545,TypeScript,0.1728
-country,CA,CA,1545,Data pipelines / ETL,0.1126
-country,CA,CA,1545,"SRE (SLOs, on-call)",0.1858
-country,CA,CA,1545,Full-stack,0.154
-country,CA,CA,1545,Incident response / on-call,0.1087
-country,CA,CA,1545,Data structures & algorithms,0.11
-country,CA,CA,1545,React,0.1605
-country,CA,CA,1545,OOP / design patterns,0.1256
-country,CA,CA,1545,JavaScript,0.1146
-country,CA,CA,1545,DevOps,0.0926
-country,CA,CA,1545,Git,0.0951
-country,CA,CA,1545,Infrastructure as code,0.09
-country,CA,CA,1545,Unit / integration testing,0.1139
-country,CA,CA,1545,Query optimization / performance tuning,0.0984
-country,CA,CA,1545,Terraform,0.0958
-country,CA,CA,1545,AI-assisted development,0.154
-country,CA,CA,1545,LLM evaluation,0.0893
-country,CA,CA,1545,Microservices,0.0939
-country,DE,DE,1397,Python,0.3379
-country,DE,DE,1397,AWS,0.1969
-country,DE,DE,1397,LLMs / GenAI (general),0.2591
-country,DE,DE,1397,Cloud (unspecified),0.1646
-country,DE,DE,1397,AI agents / agentic workflows,0.2147
-country,DE,DE,1397,CI/CD,0.1761
-country,DE,DE,1397,Observability / monitoring,0.1589
-country,DE,DE,1397,Machine learning fundamentals,0.1195
-country,DE,DE,1397,Distributed systems,0.1661
-country,DE,DE,1397,Java,0.121
-country,DE,DE,1397,SQL,0.1467
-country,DE,DE,1397,Kubernetes,0.1324
-country,DE,DE,1397,Docker,0.1482
-country,DE,DE,1397,Financial services / banking domain,0.1152
-country,DE,DE,1397,Azure,0.1267
-country,DE,DE,1397,System design / architecture,0.0809
-country,DE,DE,1397,GCP,0.1024
-country,DE,DE,1397,C++,0.0859
-country,DE,DE,1397,REST APIs,0.1138
-country,DE,DE,1397,Go,0.0866
-country,DE,DE,1397,Linux,0.1038
-country,DE,DE,1397,Frontend (general),0.1482
-country,DE,DE,1397,TypeScript,0.151
-country,DE,DE,1397,Data pipelines / ETL,0.0744
-country,DE,DE,1397,"SRE (SLOs, on-call)",0.0651
-country,DE,DE,1397,Full-stack,0.1095
-country,DE,DE,1397,Incident response / on-call,0.0565
-country,DE,DE,1397,Data structures & algorithms,0.0651
-country,DE,DE,1397,React,0.1052
-country,DE,DE,1397,OOP / design patterns,0.0401
-country,DE,DE,1397,JavaScript,0.0702
-country,DE,DE,1397,DevOps,0.0809
-country,DE,DE,1397,Git,0.0666
-country,DE,DE,1397,Infrastructure as code,0.0737
-country,DE,DE,1397,Unit / integration testing,0.0537
-country,DE,DE,1397,Query optimization / performance tuning,0.0544
-country,DE,DE,1397,Terraform,0.073
-country,DE,DE,1397,AI-assisted development,0.0637
-country,DE,DE,1397,LLM evaluation,0.0659
-country,DE,DE,1397,Microservices,0.0408
-country,JP,JP,707,Python,0.4003
-country,JP,JP,707,AWS,0.4059
-country,JP,JP,707,LLMs / GenAI (general),0.2673
-country,JP,JP,707,Cloud (unspecified),0.2716
-country,JP,JP,707,AI agents / agentic workflows,0.2504
-country,JP,JP,707,CI/CD,0.2518
-country,JP,JP,707,Observability / monitoring,0.239
-country,JP,JP,707,Machine learning fundamentals,0.1259
-country,JP,JP,707,Distributed systems,0.1627
-country,JP,JP,707,Java,0.116
-country,JP,JP,707,SQL,0.2037
-country,JP,JP,707,Kubernetes,0.2475
-country,JP,JP,707,Docker,0.2631
-country,JP,JP,707,Financial services / banking domain,0.1528
-country,JP,JP,707,Azure,0.215
-country,JP,JP,707,System design / architecture,0.1344
-country,JP,JP,707,GCP,0.2716
-country,JP,JP,707,C++,0.116
-country,JP,JP,707,REST APIs,0.1344
-country,JP,JP,707,Go,0.1994
-country,JP,JP,707,Linux,0.1612
-country,JP,JP,707,Frontend (general),0.2136
-country,JP,JP,707,TypeScript,0.2192
-country,JP,JP,707,Data pipelines / ETL,0.1146
-country,JP,JP,707,"SRE (SLOs, on-call)",0.1612
-country,JP,JP,707,Full-stack,0.1103
-country,JP,JP,707,Incident response / on-call,0.1146
-country,JP,JP,707,Data structures & algorithms,0.1231
-country,JP,JP,707,React,0.1796
-country,JP,JP,707,OOP / design patterns,0.0665
-country,JP,JP,707,JavaScript,0.0736
-country,JP,JP,707,DevOps,0.1344
-country,JP,JP,707,Git,0.0934
-country,JP,JP,707,Infrastructure as code,0.116
-country,JP,JP,707,Unit / integration testing,0.0651
-country,JP,JP,707,Query optimization / performance tuning,0.075
-country,JP,JP,707,Terraform,0.1754
-country,JP,JP,707,AI-assisted development,0.0835
-country,JP,JP,707,LLM evaluation,0.0736
-country,JP,JP,707,Microservices,0.0976
-country,CN,CN,666,Python,0.1772
-country,CN,CN,666,AWS,0.0931
-country,CN,CN,666,LLMs / GenAI (general),0.1922
-country,CN,CN,666,Cloud (unspecified),0.1306
-country,CN,CN,666,AI agents / agentic workflows,0.0901
-country,CN,CN,666,CI/CD,0.0826
-country,CN,CN,666,Observability / monitoring,0.0691
-country,CN,CN,666,Machine learning fundamentals,0.1502
-country,CN,CN,666,Distributed systems,0.1186
-country,CN,CN,666,Java,0.1141
-country,CN,CN,666,SQL,0.0841
-country,CN,CN,666,Kubernetes,0.0586
-country,CN,CN,666,Docker,0.0751
-country,CN,CN,666,Financial services / banking domain,0.0976
-country,CN,CN,666,Azure,0.0661
-country,CN,CN,666,System design / architecture,0.0751
-country,CN,CN,666,GCP,0.027
-country,CN,CN,666,C++,0.0826
-country,CN,CN,666,REST APIs,0.0495
-country,CN,CN,666,Go,0.0285
-country,CN,CN,666,Linux,0.0841
-country,CN,CN,666,Frontend (general),0.042
-country,CN,CN,666,TypeScript,0.0285
-country,CN,CN,666,Data pipelines / ETL,0.0375
-country,CN,CN,666,"SRE (SLOs, on-call)",0.1021
-country,CN,CN,666,Full-stack,0.0736
-country,CN,CN,666,Incident response / on-call,0.036
-country,CN,CN,666,Data structures & algorithms,0.0676
-country,CN,CN,666,React,0.0495
-country,CN,CN,666,OOP / design patterns,0.03
-country,CN,CN,666,JavaScript,0.0691
-country,CN,CN,666,DevOps,0.0646
-country,CN,CN,666,Git,0.0405
-country,CN,CN,666,Infrastructure as code,0.009
-country,CN,CN,666,Unit / integration testing,0.0556
-country,CN,CN,666,Query optimization / performance tuning,0.0616
-country,CN,CN,666,Terraform,0.009
-country,CN,CN,666,AI-assisted development,0.027
-country,CN,CN,666,LLM evaluation,0.036
-country,CN,CN,666,Microservices,0.0495
-country,FR,FR,558,Python,0.3871
-country,FR,FR,558,AWS,0.233
-country,FR,FR,558,LLMs / GenAI (general),0.3172
-country,FR,FR,558,Cloud (unspecified),0.1649
-country,FR,FR,558,AI agents / agentic workflows,0.2724
-country,FR,FR,558,CI/CD,0.1989
-country,FR,FR,558,Observability / monitoring,0.181
-country,FR,FR,558,Machine learning fundamentals,0.1667
-country,FR,FR,558,Distributed systems,0.0896
-country,FR,FR,558,Java,0.0806
-country,FR,FR,558,SQL,0.1774
-country,FR,FR,558,Kubernetes,0.1846
-country,FR,FR,558,Docker,0.1416
-country,FR,FR,558,Financial services / banking domain,0.0538
-country,FR,FR,558,Azure,0.1075
-country,FR,FR,558,System design / architecture,0.0591
-country,FR,FR,558,GCP,0.1398
-country,FR,FR,558,C++,0.0538
-country,FR,FR,558,REST APIs,0.0609
-country,FR,FR,558,Go,0.0968
-country,FR,FR,558,Linux,0.0932
-country,FR,FR,558,Frontend (general),0.1022
-country,FR,FR,558,TypeScript,0.129
-country,FR,FR,558,Data pipelines / ETL,0.0986
-country,FR,FR,558,"SRE (SLOs, on-call)",0.0824
-country,FR,FR,558,Full-stack,0.1057
-country,FR,FR,558,Incident response / on-call,0.0717
-country,FR,FR,558,Data structures & algorithms,0.0538
-country,FR,FR,558,React,0.0735
-country,FR,FR,558,OOP / design patterns,0.0394
-country,FR,FR,558,JavaScript,0.052
-country,FR,FR,558,DevOps,0.0878
-country,FR,FR,558,Git,0.0717
-country,FR,FR,558,Infrastructure as code,0.0842
-country,FR,FR,558,Unit / integration testing,0.0573
-country,FR,FR,558,Query optimization / performance tuning,0.0358
-country,FR,FR,558,Terraform,0.1165
-country,FR,FR,558,AI-assisted development,0.0681
-country,FR,FR,558,LLM evaluation,0.0556
-country,FR,FR,558,Microservices,0.0412
-sector,ai,AI labs & AI-first,7634,Python,0.4576
-sector,ai,AI labs & AI-first,7634,AWS,0.1945
-sector,ai,AI labs & AI-first,7634,LLMs / GenAI (general),0.3187
-sector,ai,AI labs & AI-first,7634,Cloud (unspecified),0.2417
-sector,ai,AI labs & AI-first,7634,AI agents / agentic workflows,0.3365
-sector,ai,AI labs & AI-first,7634,CI/CD,0.1461
-sector,ai,AI labs & AI-first,7634,Observability / monitoring,0.1898
-sector,ai,AI labs & AI-first,7634,Machine learning fundamentals,0.2264
-sector,ai,AI labs & AI-first,7634,Distributed systems,0.197
-sector,ai,AI labs & AI-first,7634,Java,0.0589
-sector,ai,AI labs & AI-first,7634,SQL,0.1141
-sector,ai,AI labs & AI-first,7634,Kubernetes,0.159
-sector,ai,AI labs & AI-first,7634,Docker,0.1281
-sector,ai,AI labs & AI-first,7634,Financial services / banking domain,0.0994
-sector,ai,AI labs & AI-first,7634,Azure,0.1213
-sector,ai,AI labs & AI-first,7634,System design / architecture,0.0921
-sector,ai,AI labs & AI-first,7634,GCP,0.1717
-sector,ai,AI labs & AI-first,7634,C++,0.121
-sector,ai,AI labs & AI-first,7634,REST APIs,0.085
-sector,ai,AI labs & AI-first,7634,Go,0.12
-sector,ai,AI labs & AI-first,7634,Linux,0.1285
-sector,ai,AI labs & AI-first,7634,Frontend (general),0.1895
-sector,ai,AI labs & AI-first,7634,TypeScript,0.1408
-sector,ai,AI labs & AI-first,7634,Data pipelines / ETL,0.1417
-sector,ai,AI labs & AI-first,7634,"SRE (SLOs, on-call)",0.0955
-sector,ai,AI labs & AI-first,7634,Full-stack,0.1158
-sector,ai,AI labs & AI-first,7634,Incident response / on-call,0.0848
-sector,ai,AI labs & AI-first,7634,Data structures & algorithms,0.0764
-sector,ai,AI labs & AI-first,7634,React,0.0896
-sector,ai,AI labs & AI-first,7634,OOP / design patterns,0.0868
-sector,ai,AI labs & AI-first,7634,JavaScript,0.0768
-sector,ai,AI labs & AI-first,7634,DevOps,0.04
-sector,ai,AI labs & AI-first,7634,Git,0.0506
-sector,ai,AI labs & AI-first,7634,Infrastructure as code,0.1009
-sector,ai,AI labs & AI-first,7634,Unit / integration testing,0.0445
-sector,ai,AI labs & AI-first,7634,Query optimization / performance tuning,0.0735
-sector,ai,AI labs & AI-first,7634,Terraform,0.1014
-sector,ai,AI labs & AI-first,7634,AI-assisted development,0.0681
-sector,ai,AI labs & AI-first,7634,LLM evaluation,0.1233
-sector,ai,AI labs & AI-first,7634,Microservices,0.0263
-sector,crypto,Crypto & Web3,1092,Python,0.3663
-sector,crypto,Crypto & Web3,1092,AWS,0.2051
-sector,crypto,Crypto & Web3,1092,LLMs / GenAI (general),0.2756
-sector,crypto,Crypto & Web3,1092,Cloud (unspecified),0.1786
-sector,crypto,Crypto & Web3,1092,AI agents / agentic workflows,0.2179
-sector,crypto,Crypto & Web3,1092,CI/CD,0.2152
-sector,crypto,Crypto & Web3,1092,Observability / monitoring,0.2271
-sector,crypto,Crypto & Web3,1092,Machine learning fundamentals,0.1236
-sector,crypto,Crypto & Web3,1092,Distributed systems,0.2289
-sector,crypto,Crypto & Web3,1092,Java,0.1722
-sector,crypto,Crypto & Web3,1092,SQL,0.1886
-sector,crypto,Crypto & Web3,1092,Kubernetes,0.163
-sector,crypto,Crypto & Web3,1092,Docker,0.1145
-sector,crypto,Crypto & Web3,1092,Financial services / banking domain,0.4011
-sector,crypto,Crypto & Web3,1092,Azure,0.0559
-sector,crypto,Crypto & Web3,1092,System design / architecture,0.1264
-sector,crypto,Crypto & Web3,1092,GCP,0.0971
-sector,crypto,Crypto & Web3,1092,C++,0.1099
-sector,crypto,Crypto & Web3,1092,REST APIs,0.1401
-sector,crypto,Crypto & Web3,1092,Go,0.1804
-sector,crypto,Crypto & Web3,1092,Linux,0.1236
-sector,crypto,Crypto & Web3,1092,Frontend (general),0.1071
-sector,crypto,Crypto & Web3,1092,TypeScript,0.1502
-sector,crypto,Crypto & Web3,1092,Data pipelines / ETL,0.1126
-sector,crypto,Crypto & Web3,1092,"SRE (SLOs, on-call)",0.1795
-sector,crypto,Crypto & Web3,1092,Full-stack,0.0788
-sector,crypto,Crypto & Web3,1092,Incident response / on-call,0.1502
-sector,crypto,Crypto & Web3,1092,Data structures & algorithms,0.0907
-sector,crypto,Crypto & Web3,1092,React,0.1126
-sector,crypto,Crypto & Web3,1092,OOP / design patterns,0.0513
-sector,crypto,Crypto & Web3,1092,JavaScript,0.0897
-sector,crypto,Crypto & Web3,1092,DevOps,0.0897
-sector,crypto,Crypto & Web3,1092,Git,0.0614
-sector,crypto,Crypto & Web3,1092,Infrastructure as code,0.0788
-sector,crypto,Crypto & Web3,1092,Unit / integration testing,0.0897
-sector,crypto,Crypto & Web3,1092,Query optimization / performance tuning,0.1621
-sector,crypto,Crypto & Web3,1092,Terraform,0.0861
-sector,crypto,Crypto & Web3,1092,AI-assisted development,0.1255
-sector,crypto,Crypto & Web3,1092,LLM evaluation,0.0586
-sector,crypto,Crypto & Web3,1092,Microservices,0.0962
-sector,fintech,Fintech & finance,8040,Python,0.4402
-sector,fintech,Fintech & finance,8040,AWS,0.2775
-sector,fintech,Fintech & finance,8040,LLMs / GenAI (general),0.2514
-sector,fintech,Fintech & finance,8040,Cloud (unspecified),0.2575
-sector,fintech,Fintech & finance,8040,AI agents / agentic workflows,0.1857
-sector,fintech,Fintech & finance,8040,CI/CD,0.2756
-sector,fintech,Fintech & finance,8040,Observability / monitoring,0.2587
-sector,fintech,Fintech & finance,8040,Machine learning fundamentals,0.1632
-sector,fintech,Fintech & finance,8040,Distributed systems,0.2306
-sector,fintech,Fintech & finance,8040,Java,0.2419
-sector,fintech,Fintech & finance,8040,SQL,0.2494
-sector,fintech,Fintech & finance,8040,Kubernetes,0.1998
-sector,fintech,Fintech & finance,8040,Docker,0.1883
-sector,fintech,Fintech & finance,8040,Financial services / banking domain,0.5354
-sector,fintech,Fintech & finance,8040,Azure,0.1454
-sector,fintech,Fintech & finance,8040,System design / architecture,0.1562
-sector,fintech,Fintech & finance,8040,GCP,0.1259
-sector,fintech,Fintech & finance,8040,C++,0.0683
-sector,fintech,Fintech & finance,8040,REST APIs,0.1723
-sector,fintech,Fintech & finance,8040,Go,0.1076
-sector,fintech,Fintech & finance,8040,Linux,0.1114
-sector,fintech,Fintech & finance,8040,Frontend (general),0.1412
-sector,fintech,Fintech & finance,8040,TypeScript,0.1141
-sector,fintech,Fintech & finance,8040,Data pipelines / ETL,0.1139
-sector,fintech,Fintech & finance,8040,"SRE (SLOs, on-call)",0.1091
-sector,fintech,Fintech & finance,8040,Full-stack,0.1279
-sector,fintech,Fintech & finance,8040,Incident response / on-call,0.1098
-sector,fintech,Fintech & finance,8040,Data structures & algorithms,0.0862
-sector,fintech,Fintech & finance,8040,React,0.1234
-sector,fintech,Fintech & finance,8040,OOP / design patterns,0.101
-sector,fintech,Fintech & finance,8040,JavaScript,0.1011
-sector,fintech,Fintech & finance,8040,DevOps,0.1241
-sector,fintech,Fintech & finance,8040,Git,0.1356
-sector,fintech,Fintech & finance,8040,Infrastructure as code,0.0988
-sector,fintech,Fintech & finance,8040,Unit / integration testing,0.1614
-sector,fintech,Fintech & finance,8040,Query optimization / performance tuning,0.0996
-sector,fintech,Fintech & finance,8040,Terraform,0.0797
-sector,fintech,Fintech & finance,8040,AI-assisted development,0.0909
-sector,fintech,Fintech & finance,8040,LLM evaluation,0.0889
-sector,fintech,Fintech & finance,8040,Microservices,0.1358
-sector,tech,Other tech,17675,Python,0.3314
-sector,tech,Other tech,17675,AWS,0.2402
-sector,tech,Other tech,17675,LLMs / GenAI (general),0.2346
-sector,tech,Other tech,17675,Cloud (unspecified),0.2374
-sector,tech,Other tech,17675,AI agents / agentic workflows,0.2192
-sector,tech,Other tech,17675,CI/CD,0.1336
-sector,tech,Other tech,17675,Observability / monitoring,0.1744
-sector,tech,Other tech,17675,Machine learning fundamentals,0.2099
-sector,tech,Other tech,17675,Distributed systems,0.2079
-sector,tech,Other tech,17675,Java,0.2076
-sector,tech,Other tech,17675,SQL,0.1051
-sector,tech,Other tech,17675,Kubernetes,0.1105
-sector,tech,Other tech,17675,Docker,0.0976
-sector,tech,Other tech,17675,Financial services / banking domain,0.0266
-sector,tech,Other tech,17675,Azure,0.1018
-sector,tech,Other tech,17675,System design / architecture,0.1543
-sector,tech,Other tech,17675,GCP,0.0939
-sector,tech,Other tech,17675,C++,0.1931
-sector,tech,Other tech,17675,REST APIs,0.0612
-sector,tech,Other tech,17675,Go,0.1433
-sector,tech,Other tech,17675,Linux,0.1036
-sector,tech,Other tech,17675,Frontend (general),0.0699
-sector,tech,Other tech,17675,TypeScript,0.0837
-sector,tech,Other tech,17675,Data pipelines / ETL,0.0783
-sector,tech,Other tech,17675,"SRE (SLOs, on-call)",0.1273
-sector,tech,Other tech,17675,Full-stack,0.0684
-sector,tech,Other tech,17675,Incident response / on-call,0.0885
-sector,tech,Other tech,17675,Data structures & algorithms,0.1271
-sector,tech,Other tech,17675,React,0.063
-sector,tech,Other tech,17675,OOP / design patterns,0.1193
-sector,tech,Other tech,17675,JavaScript,0.0682
-sector,tech,Other tech,17675,DevOps,0.0561
-sector,tech,Other tech,17675,Git,0.041
-sector,tech,Other tech,17675,Infrastructure as code,0.0531
-sector,tech,Other tech,17675,Unit / integration testing,0.0416
-sector,tech,Other tech,17675,Query optimization / performance tuning,0.0695
-sector,tech,Other tech,17675,Terraform,0.0475
-sector,tech,Other tech,17675,AI-assisted development,0.0604
-sector,tech,Other tech,17675,LLM evaluation,0.0508
-sector,tech,Other tech,17675,Microservices,0.0514
-sector,other,Everything else,16170,Python,0.3496
-sector,other,Everything else,16170,AWS,0.2516
-sector,other,Everything else,16170,LLMs / GenAI (general),0.1984
-sector,other,Everything else,16170,Cloud (unspecified),0.2292
-sector,other,Everything else,16170,AI agents / agentic workflows,0.1831
-sector,other,Everything else,16170,CI/CD,0.235
-sector,other,Everything else,16170,Observability / monitoring,0.1726
-sector,other,Everything else,16170,Machine learning fundamentals,0.139
-sector,other,Everything else,16170,Distributed systems,0.1057
-sector,other,Everything else,16170,Java,0.1359
-sector,other,Everything else,16170,SQL,0.1916
-sector,other,Everything else,16170,Kubernetes,0.1645
-sector,other,Everything else,16170,Docker,0.1845
-sector,other,Everything else,16170,Financial services / banking domain,0.0477
-sector,other,Everything else,16170,Azure,0.1677
-sector,other,Everything else,16170,System design / architecture,0.0886
-sector,other,Everything else,16170,GCP,0.1328
-sector,other,Everything else,16170,C++,0.0758
-sector,other,Everything else,16170,REST APIs,0.1594
-sector,other,Everything else,16170,Go,0.078
-sector,other,Everything else,16170,Linux,0.118
-sector,other,Everything else,16170,Frontend (general),0.1119
-sector,other,Everything else,16170,TypeScript,0.1241
-sector,other,Everything else,16170,Data pipelines / ETL,0.1108
-sector,other,Everything else,16170,"SRE (SLOs, on-call)",0.0746
-sector,other,Everything else,16170,Full-stack,0.1053
-sector,other,Everything else,16170,Incident response / on-call,0.0897
-sector,other,Everything else,16170,Data structures & algorithms,0.0609
-sector,other,Everything else,16170,React,0.1035
-sector,other,Everything else,16170,OOP / design patterns,0.0553
-sector,other,Everything else,16170,JavaScript,0.1097
-sector,other,Everything else,16170,DevOps,0.1173
-sector,other,Everything else,16170,Git,0.1215
-sector,other,Everything else,16170,Infrastructure as code,0.0894
-sector,other,Everything else,16170,Unit / integration testing,0.093
-sector,other,Everything else,16170,Query optimization / performance tuning,0.0705
-sector,other,Everything else,16170,Terraform,0.0929
-sector,other,Everything else,16170,AI-assisted development,0.0786
-sector,other,Everything else,16170,LLM evaluation,0.0553
-sector,other,Everything else,16170,Microservices,0.0733
+seniority,intern,intern,1581,Python,0.6116
+seniority,intern,intern,1581,AWS,0.1221
+seniority,intern,intern,1581,Cloud (unspecified),0.1537
+seniority,intern,intern,1581,LLMs / GenAI (general),0.3276
+seniority,intern,intern,1581,AI agents / agentic workflows,0.2188
+seniority,intern,intern,1581,CI/CD,0.0949
+seniority,intern,intern,1581,Observability / monitoring,0.0582
+seniority,intern,intern,1581,Machine learning fundamentals,0.3624
+seniority,intern,intern,1581,Distributed systems,0.1259
+seniority,intern,intern,1581,Java,0.2549
+seniority,intern,intern,1581,SQL,0.2049
+seniority,intern,intern,1581,Kubernetes,0.0462
+seniority,intern,intern,1581,Docker,0.055
+seniority,intern,intern,1581,Azure,0.0601
+seniority,intern,intern,1581,Financial services / banking domain,0.0797
+seniority,intern,intern,1581,System design / architecture,0.0727
+seniority,intern,intern,1581,GCP,0.0443
+seniority,intern,intern,1581,REST APIs,0.0512
+seniority,intern,intern,1581,C++,0.3182
+seniority,intern,intern,1581,Frontend (general),0.0949
+seniority,intern,intern,1581,Linux,0.1088
+seniority,intern,intern,1581,TypeScript,0.1176
+seniority,intern,intern,1581,Go,0.1505
+seniority,intern,intern,1581,Data pipelines / ETL,0.0999
+seniority,intern,intern,1581,"SRE (SLOs, on-call)",0.0354
+seniority,intern,intern,1581,Full-stack,0.0702
+seniority,intern,intern,1581,Incident response / on-call,0.0253
+seniority,intern,intern,1581,React,0.0955
+seniority,intern,intern,1581,JavaScript,0.1335
+seniority,intern,intern,1581,DevOps,0.043
+seniority,intern,intern,1581,Data structures & algorithms,0.2916
+seniority,intern,intern,1581,Git,0.1265
+seniority,intern,intern,1581,OOP / design patterns,0.0715
+seniority,intern,intern,1581,Unit / integration testing,0.0651
+seniority,intern,intern,1581,Infrastructure as code,0.0108
+seniority,intern,intern,1581,Query optimization / performance tuning,0.0582
+seniority,intern,intern,1581,Terraform,0.0101
+seniority,intern,intern,1581,AI-assisted development,0.0746
+seniority,intern,intern,1581,Microservices,0.024
+seniority,intern,intern,1581,LLM evaluation,0.0784
+seniority,junior,junior,2497,Python,0.4353
+seniority,junior,junior,2497,AWS,0.1878
+seniority,junior,junior,2497,Cloud (unspecified),0.1758
+seniority,junior,junior,2497,LLMs / GenAI (general),0.189
+seniority,junior,junior,2497,AI agents / agentic workflows,0.1398
+seniority,junior,junior,2497,CI/CD,0.157
+seniority,junior,junior,2497,Observability / monitoring,0.1438
+seniority,junior,junior,2497,Machine learning fundamentals,0.195
+seniority,junior,junior,2497,Distributed systems,0.1322
+seniority,junior,junior,2497,Java,0.2423
+seniority,junior,junior,2497,SQL,0.1806
+seniority,junior,junior,2497,Kubernetes,0.1254
+seniority,junior,junior,2497,Docker,0.1414
+seniority,junior,junior,2497,Azure,0.1129
+seniority,junior,junior,2497,Financial services / banking domain,0.0593
+seniority,junior,junior,2497,System design / architecture,0.1097
+seniority,junior,junior,2497,GCP,0.1049
+seniority,junior,junior,2497,REST APIs,0.0913
+seniority,junior,junior,2497,C++,0.181
+seniority,junior,junior,2497,Frontend (general),0.1201
+seniority,junior,junior,2497,Linux,0.1069
+seniority,junior,junior,2497,TypeScript,0.1358
+seniority,junior,junior,2497,Go,0.153
+seniority,junior,junior,2497,Data pipelines / ETL,0.0973
+seniority,junior,junior,2497,"SRE (SLOs, on-call)",0.0408
+seniority,junior,junior,2497,Full-stack,0.1237
+seniority,junior,junior,2497,Incident response / on-call,0.0581
+seniority,junior,junior,2497,React,0.0761
+seniority,junior,junior,2497,JavaScript,0.1506
+seniority,junior,junior,2497,DevOps,0.0545
+seniority,junior,junior,2497,Data structures & algorithms,0.1566
+seniority,junior,junior,2497,Git,0.1486
+seniority,junior,junior,2497,OOP / design patterns,0.1005
+seniority,junior,junior,2497,Unit / integration testing,0.0993
+seniority,junior,junior,2497,Infrastructure as code,0.0769
+seniority,junior,junior,2497,Query optimization / performance tuning,0.0461
+seniority,junior,junior,2497,Terraform,0.0328
+seniority,junior,junior,2497,AI-assisted development,0.0489
+seniority,junior,junior,2497,Microservices,0.0849
+seniority,junior,junior,2497,LLM evaluation,0.0577
+seniority,mid,mid,9669,Python,0.3506
+seniority,mid,mid,9669,AWS,0.2164
+seniority,mid,mid,9669,Cloud (unspecified),0.1805
+seniority,mid,mid,9669,LLMs / GenAI (general),0.2071
+seniority,mid,mid,9669,AI agents / agentic workflows,0.161
+seniority,mid,mid,9669,CI/CD,0.178
+seniority,mid,mid,9669,Observability / monitoring,0.1401
+seniority,mid,mid,9669,Machine learning fundamentals,0.1379
+seniority,mid,mid,9669,Distributed systems,0.1194
+seniority,mid,mid,9669,Java,0.1592
+seniority,mid,mid,9669,SQL,0.1971
+seniority,mid,mid,9669,Kubernetes,0.1142
+seniority,mid,mid,9669,Docker,0.1327
+seniority,mid,mid,9669,Azure,0.1342
+seniority,mid,mid,9669,Financial services / banking domain,0.1472
+seniority,mid,mid,9669,System design / architecture,0.1
+seniority,mid,mid,9669,GCP,0.0992
+seniority,mid,mid,9669,REST APIs,0.1552
+seniority,mid,mid,9669,C++,0.0942
+seniority,mid,mid,9669,Frontend (general),0.0975
+seniority,mid,mid,9669,Linux,0.1043
+seniority,mid,mid,9669,TypeScript,0.1036
+seniority,mid,mid,9669,Go,0.0707
+seniority,mid,mid,9669,Data pipelines / ETL,0.102
+seniority,mid,mid,9669,"SRE (SLOs, on-call)",0.0728
+seniority,mid,mid,9669,Full-stack,0.0989
+seniority,mid,mid,9669,Incident response / on-call,0.0845
+seniority,mid,mid,9669,React,0.0949
+seniority,mid,mid,9669,JavaScript,0.1118
+seniority,mid,mid,9669,DevOps,0.094
+seniority,mid,mid,9669,Data structures & algorithms,0.0729
+seniority,mid,mid,9669,Git,0.1171
+seniority,mid,mid,9669,OOP / design patterns,0.0846
+seniority,mid,mid,9669,Unit / integration testing,0.0901
+seniority,mid,mid,9669,Infrastructure as code,0.0546
+seniority,mid,mid,9669,Query optimization / performance tuning,0.0587
+seniority,mid,mid,9669,Terraform,0.0573
+seniority,mid,mid,9669,AI-assisted development,0.0582
+seniority,mid,mid,9669,Microservices,0.0541
+seniority,mid,mid,9669,LLM evaluation,0.0685
+seniority,senior,senior,17325,Python,0.4312
+seniority,senior,senior,17325,AWS,0.3134
+seniority,senior,senior,17325,Cloud (unspecified),0.2977
+seniority,senior,senior,17325,LLMs / GenAI (general),0.2374
+seniority,senior,senior,17325,AI agents / agentic workflows,0.2329
+seniority,senior,senior,17325,CI/CD,0.2689
+seniority,senior,senior,17325,Observability / monitoring,0.2395
+seniority,senior,senior,17325,Machine learning fundamentals,0.1687
+seniority,senior,senior,17325,Distributed systems,0.1952
+seniority,senior,senior,17325,Java,0.1811
+seniority,senior,senior,17325,SQL,0.2113
+seniority,senior,senior,17325,Kubernetes,0.2048
+seniority,senior,senior,17325,Docker,0.1991
+seniority,senior,senior,17325,Azure,0.1852
+seniority,senior,senior,17325,Financial services / banking domain,0.1297
+seniority,senior,senior,17325,System design / architecture,0.1299
+seniority,senior,senior,17325,GCP,0.1628
+seniority,senior,senior,17325,REST APIs,0.1683
+seniority,senior,senior,17325,C++,0.1134
+seniority,senior,senior,17325,Frontend (general),0.1238
+seniority,senior,senior,17325,Linux,0.1337
+seniority,senior,senior,17325,TypeScript,0.1461
+seniority,senior,senior,17325,Go,0.1356
+seniority,senior,senior,17325,Data pipelines / ETL,0.1263
+seniority,senior,senior,17325,"SRE (SLOs, on-call)",0.1253
+seniority,senior,senior,17325,Full-stack,0.1193
+seniority,senior,senior,17325,Incident response / on-call,0.1154
+seniority,senior,senior,17325,React,0.1159
+seniority,senior,senior,17325,JavaScript,0.1059
+seniority,senior,senior,17325,DevOps,0.1225
+seniority,senior,senior,17325,Data structures & algorithms,0.0824
+seniority,senior,senior,17325,Git,0.1122
+seniority,senior,senior,17325,OOP / design patterns,0.0875
+seniority,senior,senior,17325,Unit / integration testing,0.1093
+seniority,senior,senior,17325,Infrastructure as code,0.1062
+seniority,senior,senior,17325,Query optimization / performance tuning,0.1059
+seniority,senior,senior,17325,Terraform,0.1045
+seniority,senior,senior,17325,AI-assisted development,0.0962
+seniority,senior,senior,17325,Microservices,0.0961
+seniority,senior,senior,17325,LLM evaluation,0.06
+seniority,staff,staff,8294,Python,0.4028
+seniority,staff,staff,8294,AWS,0.2993
+seniority,staff,staff,8294,Cloud (unspecified),0.3306
+seniority,staff,staff,8294,LLMs / GenAI (general),0.2894
+seniority,staff,staff,8294,AI agents / agentic workflows,0.2918
+seniority,staff,staff,8294,CI/CD,0.2633
+seniority,staff,staff,8294,Observability / monitoring,0.3025
+seniority,staff,staff,8294,Machine learning fundamentals,0.201
+seniority,staff,staff,8294,Distributed systems,0.2821
+seniority,staff,staff,8294,Java,0.2028
+seniority,staff,staff,8294,SQL,0.1497
+seniority,staff,staff,8294,Kubernetes,0.2184
+seniority,staff,staff,8294,Docker,0.1881
+seniority,staff,staff,8294,Azure,0.1742
+seniority,staff,staff,8294,Financial services / banking domain,0.1616
+seniority,staff,staff,8294,System design / architecture,0.1807
+seniority,staff,staff,8294,GCP,0.1564
+seniority,staff,staff,8294,REST APIs,0.126
+seniority,staff,staff,8294,C++,0.1194
+seniority,staff,staff,8294,Frontend (general),0.1478
+seniority,staff,staff,8294,Linux,0.102
+seniority,staff,staff,8294,TypeScript,0.1168
+seniority,staff,staff,8294,Go,0.152
+seniority,staff,staff,8294,Data pipelines / ETL,0.1195
+seniority,staff,staff,8294,"SRE (SLOs, on-call)",0.1431
+seniority,staff,staff,8294,Full-stack,0.0977
+seniority,staff,staff,8294,Incident response / on-call,0.1201
+seniority,staff,staff,8294,React,0.1003
+seniority,staff,staff,8294,JavaScript,0.0827
+seniority,staff,staff,8294,DevOps,0.0933
+seniority,staff,staff,8294,Data structures & algorithms,0.0991
+seniority,staff,staff,8294,Git,0.0699
+seniority,staff,staff,8294,OOP / design patterns,0.1026
+seniority,staff,staff,8294,Unit / integration testing,0.0949
+seniority,staff,staff,8294,Infrastructure as code,0.1143
+seniority,staff,staff,8294,Query optimization / performance tuning,0.1161
+seniority,staff,staff,8294,Terraform,0.1048
+seniority,staff,staff,8294,AI-assisted development,0.1147
+seniority,staff,staff,8294,Microservices,0.1022
+seniority,staff,staff,8294,LLM evaluation,0.0967
+seniority,manager,manager,3623,Python,0.186
+seniority,manager,manager,3623,AWS,0.1822
+seniority,manager,manager,3623,Cloud (unspecified),0.2346
+seniority,manager,manager,3623,LLMs / GenAI (general),0.2942
+seniority,manager,manager,3623,AI agents / agentic workflows,0.2763
+seniority,manager,manager,3623,CI/CD,0.141
+seniority,manager,manager,3623,Observability / monitoring,0.2145
+seniority,manager,manager,3623,Machine learning fundamentals,0.167
+seniority,manager,manager,3623,Distributed systems,0.2197
+seniority,manager,manager,3623,Java,0.0914
+seniority,manager,manager,3623,SQL,0.0908
+seniority,manager,manager,3623,Kubernetes,0.1237
+seniority,manager,manager,3623,Docker,0.0908
+seniority,manager,manager,3623,Azure,0.0994
+seniority,manager,manager,3623,Financial services / banking domain,0.2526
+seniority,manager,manager,3623,System design / architecture,0.1093
+seniority,manager,manager,3623,GCP,0.0999
+seniority,manager,manager,3623,REST APIs,0.0607
+seniority,manager,manager,3623,C++,0.0469
+seniority,manager,manager,3623,Frontend (general),0.0806
+seniority,manager,manager,3623,Linux,0.0582
+seniority,manager,manager,3623,TypeScript,0.0638
+seniority,manager,manager,3623,Go,0.0734
+seniority,manager,manager,3623,Data pipelines / ETL,0.0825
+seniority,manager,manager,3623,"SRE (SLOs, on-call)",0.1272
+seniority,manager,manager,3623,Full-stack,0.0864
+seniority,manager,manager,3623,Incident response / on-call,0.1322
+seniority,manager,manager,3623,React,0.0638
+seniority,manager,manager,3623,JavaScript,0.0298
+seniority,manager,manager,3623,DevOps,0.0646
+seniority,manager,manager,3623,Data structures & algorithms,0.0384
+seniority,manager,manager,3623,Git,0.0268
+seniority,manager,manager,3623,OOP / design patterns,0.024
+seniority,manager,manager,3623,Unit / integration testing,0.0431
+seniority,manager,manager,3623,Infrastructure as code,0.0489
+seniority,manager,manager,3623,Query optimization / performance tuning,0.0511
+seniority,manager,manager,3623,Terraform,0.0475
+seniority,manager,manager,3623,AI-assisted development,0.0726
+seniority,manager,manager,3623,Microservices,0.0571
+seniority,manager,manager,3623,LLM evaluation,0.119
+seniority,unspecified,unspecified,14880,Python,0.3202
+seniority,unspecified,unspecified,14880,AWS,0.1793
+seniority,unspecified,unspecified,14880,Cloud (unspecified),0.1784
+seniority,unspecified,unspecified,14880,LLMs / GenAI (general),0.2033
+seniority,unspecified,unspecified,14880,AI agents / agentic workflows,0.1933
+seniority,unspecified,unspecified,14880,CI/CD,0.1187
+seniority,unspecified,unspecified,14880,Observability / monitoring,0.123
+seniority,unspecified,unspecified,14880,Machine learning fundamentals,0.1696
+seniority,unspecified,unspecified,14880,Distributed systems,0.1252
+seniority,unspecified,unspecified,14880,Java,0.1282
+seniority,unspecified,unspecified,14880,SQL,0.1126
+seniority,unspecified,unspecified,14880,Kubernetes,0.0956
+seniority,unspecified,unspecified,14880,Docker,0.1007
+seniority,unspecified,unspecified,14880,Azure,0.0802
+seniority,unspecified,unspecified,14880,Financial services / banking domain,0.0995
+seniority,unspecified,unspecified,14880,System design / architecture,0.1095
+seniority,unspecified,unspecified,14880,GCP,0.0874
+seniority,unspecified,unspecified,14880,REST APIs,0.0685
+seniority,unspecified,unspecified,14880,C++,0.1231
+seniority,unspecified,unspecified,14880,Frontend (general),0.1056
+seniority,unspecified,unspecified,14880,Linux,0.1179
+seniority,unspecified,unspecified,14880,TypeScript,0.0858
+seniority,unspecified,unspecified,14880,Go,0.0794
+seniority,unspecified,unspecified,14880,Data pipelines / ETL,0.085
+seniority,unspecified,unspecified,14880,"SRE (SLOs, on-call)",0.0817
+seniority,unspecified,unspecified,14880,Full-stack,0.0739
+seniority,unspecified,unspecified,14880,Incident response / on-call,0.0601
+seniority,unspecified,unspecified,14880,React,0.0642
+seniority,unspecified,unspecified,14880,JavaScript,0.0595
+seniority,unspecified,unspecified,14880,DevOps,0.0593
+seniority,unspecified,unspecified,14880,Data structures & algorithms,0.0786
+seniority,unspecified,unspecified,14880,Git,0.0534
+seniority,unspecified,unspecified,14880,OOP / design patterns,0.0993
+seniority,unspecified,unspecified,14880,Unit / integration testing,0.0466
+seniority,unspecified,unspecified,14880,Infrastructure as code,0.0617
+seniority,unspecified,unspecified,14880,Query optimization / performance tuning,0.0505
+seniority,unspecified,unspecified,14880,Terraform,0.0613
+seniority,unspecified,unspecified,14880,AI-assisted development,0.0455
+seniority,unspecified,unspecified,14880,Microservices,0.037
+seniority,unspecified,unspecified,14880,LLM evaluation,0.0504
+role_family,fde,Forward deployed / solutions,5314,Python,0.3638
+role_family,fde,Forward deployed / solutions,5314,AWS,0.3327
+role_family,fde,Forward deployed / solutions,5314,Cloud (unspecified),0.3476
+role_family,fde,Forward deployed / solutions,5314,LLMs / GenAI (general),0.2887
+role_family,fde,Forward deployed / solutions,5314,AI agents / agentic workflows,0.2953
+role_family,fde,Forward deployed / solutions,5314,CI/CD,0.1259
+role_family,fde,Forward deployed / solutions,5314,Observability / monitoring,0.1278
+role_family,fde,Forward deployed / solutions,5314,Machine learning fundamentals,0.1033
+role_family,fde,Forward deployed / solutions,5314,Distributed systems,0.0994
+role_family,fde,Forward deployed / solutions,5314,Java,0.1135
+role_family,fde,Forward deployed / solutions,5314,SQL,0.1601
+role_family,fde,Forward deployed / solutions,5314,Kubernetes,0.1323
+role_family,fde,Forward deployed / solutions,5314,Docker,0.1283
+role_family,fde,Forward deployed / solutions,5314,Azure,0.229
+role_family,fde,Forward deployed / solutions,5314,Financial services / banking domain,0.1312
+role_family,fde,Forward deployed / solutions,5314,System design / architecture,0.0937
+role_family,fde,Forward deployed / solutions,5314,GCP,0.1923
+role_family,fde,Forward deployed / solutions,5314,REST APIs,0.1289
+role_family,fde,Forward deployed / solutions,5314,C++,0.0474
+role_family,fde,Forward deployed / solutions,5314,Frontend (general),0.0482
+role_family,fde,Forward deployed / solutions,5314,Linux,0.0836
+role_family,fde,Forward deployed / solutions,5314,TypeScript,0.1137
+role_family,fde,Forward deployed / solutions,5314,Go,0.0832
+role_family,fde,Forward deployed / solutions,5314,Data pipelines / ETL,0.1154
+role_family,fde,Forward deployed / solutions,5314,"SRE (SLOs, on-call)",0.0399
+role_family,fde,Forward deployed / solutions,5314,Full-stack,0.0534
+role_family,fde,Forward deployed / solutions,5314,Incident response / on-call,0.0401
+role_family,fde,Forward deployed / solutions,5314,React,0.0533
+role_family,fde,Forward deployed / solutions,5314,JavaScript,0.1259
+role_family,fde,Forward deployed / solutions,5314,DevOps,0.0952
+role_family,fde,Forward deployed / solutions,5314,Data structures & algorithms,0.0224
+role_family,fde,Forward deployed / solutions,5314,Git,0.0378
+role_family,fde,Forward deployed / solutions,5314,OOP / design patterns,0.0444
+role_family,fde,Forward deployed / solutions,5314,Unit / integration testing,0.0235
+role_family,fde,Forward deployed / solutions,5314,Infrastructure as code,0.0555
+role_family,fde,Forward deployed / solutions,5314,Query optimization / performance tuning,0.029
+role_family,fde,Forward deployed / solutions,5314,Terraform,0.0525
+role_family,fde,Forward deployed / solutions,5314,AI-assisted development,0.0486
+role_family,fde,Forward deployed / solutions,5314,Microservices,0.0435
+role_family,fde,Forward deployed / solutions,5314,LLM evaluation,0.0661
+role_family,ai_ml,AI/ML engineering,12871,Python,0.489
+role_family,ai_ml,AI/ML engineering,12871,AWS,0.1813
+role_family,ai_ml,AI/ML engineering,12871,Cloud (unspecified),0.1992
+role_family,ai_ml,AI/ML engineering,12871,LLMs / GenAI (general),0.5218
+role_family,ai_ml,AI/ML engineering,12871,AI agents / agentic workflows,0.3812
+role_family,ai_ml,AI/ML engineering,12871,CI/CD,0.1375
+role_family,ai_ml,AI/ML engineering,12871,Observability / monitoring,0.1719
+role_family,ai_ml,AI/ML engineering,12871,Machine learning fundamentals,0.4471
+role_family,ai_ml,AI/ML engineering,12871,Distributed systems,0.1395
+role_family,ai_ml,AI/ML engineering,12871,Java,0.1053
+role_family,ai_ml,AI/ML engineering,12871,SQL,0.1685
+role_family,ai_ml,AI/ML engineering,12871,Kubernetes,0.1004
+role_family,ai_ml,AI/ML engineering,12871,Docker,0.1139
+role_family,ai_ml,AI/ML engineering,12871,Azure,0.1146
+role_family,ai_ml,AI/ML engineering,12871,Financial services / banking domain,0.1722
+role_family,ai_ml,AI/ML engineering,12871,System design / architecture,0.084
+role_family,ai_ml,AI/ML engineering,12871,GCP,0.1235
+role_family,ai_ml,AI/ML engineering,12871,REST APIs,0.089
+role_family,ai_ml,AI/ML engineering,12871,C++,0.1047
+role_family,ai_ml,AI/ML engineering,12871,Frontend (general),0.0795
+role_family,ai_ml,AI/ML engineering,12871,Linux,0.073
+role_family,ai_ml,AI/ML engineering,12871,TypeScript,0.079
+role_family,ai_ml,AI/ML engineering,12871,Go,0.065
+role_family,ai_ml,AI/ML engineering,12871,Data pipelines / ETL,0.1433
+role_family,ai_ml,AI/ML engineering,12871,"SRE (SLOs, on-call)",0.0448
+role_family,ai_ml,AI/ML engineering,12871,Full-stack,0.0798
+role_family,ai_ml,AI/ML engineering,12871,Incident response / on-call,0.0413
+role_family,ai_ml,AI/ML engineering,12871,React,0.0472
+role_family,ai_ml,AI/ML engineering,12871,JavaScript,0.0536
+role_family,ai_ml,AI/ML engineering,12871,DevOps,0.051
+role_family,ai_ml,AI/ML engineering,12871,Data structures & algorithms,0.1381
+role_family,ai_ml,AI/ML engineering,12871,Git,0.0652
+role_family,ai_ml,AI/ML engineering,12871,OOP / design patterns,0.0374
+role_family,ai_ml,AI/ML engineering,12871,Unit / integration testing,0.0559
+role_family,ai_ml,AI/ML engineering,12871,Infrastructure as code,0.0665
+role_family,ai_ml,AI/ML engineering,12871,Query optimization / performance tuning,0.0583
+role_family,ai_ml,AI/ML engineering,12871,Terraform,0.0625
+role_family,ai_ml,AI/ML engineering,12871,AI-assisted development,0.0797
+role_family,ai_ml,AI/ML engineering,12871,Microservices,0.0423
+role_family,ai_ml,AI/ML engineering,12871,LLM evaluation,0.2115
+role_family,data,Data engineering & science,2707,Python,0.6468
+role_family,data,Data engineering & science,2707,AWS,0.3299
+role_family,data,Data engineering & science,2707,Cloud (unspecified),0.2313
+role_family,data,Data engineering & science,2707,LLMs / GenAI (general),0.1832
+role_family,data,Data engineering & science,2707,AI agents / agentic workflows,0.1507
+role_family,data,Data engineering & science,2707,CI/CD,0.2383
+role_family,data,Data engineering & science,2707,Observability / monitoring,0.2091
+role_family,data,Data engineering & science,2707,Machine learning fundamentals,0.2187
+role_family,data,Data engineering & science,2707,Distributed systems,0.0979
+role_family,data,Data engineering & science,2707,Java,0.1426
+role_family,data,Data engineering & science,2707,SQL,0.6923
+role_family,data,Data engineering & science,2707,Kubernetes,0.1034
+role_family,data,Data engineering & science,2707,Docker,0.0994
+role_family,data,Data engineering & science,2707,Azure,0.2076
+role_family,data,Data engineering & science,2707,Financial services / banking domain,0.1744
+role_family,data,Data engineering & science,2707,System design / architecture,0.0632
+role_family,data,Data engineering & science,2707,GCP,0.1681
+role_family,data,Data engineering & science,2707,REST APIs,0.0595
+role_family,data,Data engineering & science,2707,C++,0.0255
+role_family,data,Data engineering & science,2707,Frontend (general),0.0181
+role_family,data,Data engineering & science,2707,Linux,0.0392
+role_family,data,Data engineering & science,2707,TypeScript,0.0159
+role_family,data,Data engineering & science,2707,Go,0.0447
+role_family,data,Data engineering & science,2707,Data pipelines / ETL,0.5682
+role_family,data,Data engineering & science,2707,"SRE (SLOs, on-call)",0.068
+role_family,data,Data engineering & science,2707,Full-stack,0.0329
+role_family,data,Data engineering & science,2707,Incident response / on-call,0.072
+role_family,data,Data engineering & science,2707,React,0.0129
+role_family,data,Data engineering & science,2707,JavaScript,0.0111
+role_family,data,Data engineering & science,2707,DevOps,0.0968
+role_family,data,Data engineering & science,2707,Data structures & algorithms,0.0868
+role_family,data,Data engineering & science,2707,Git,0.1758
+role_family,data,Data engineering & science,2707,OOP / design patterns,0.0432
+role_family,data,Data engineering & science,2707,Unit / integration testing,0.0972
+role_family,data,Data engineering & science,2707,Infrastructure as code,0.1053
+role_family,data,Data engineering & science,2707,Query optimization / performance tuning,0.1681
+role_family,data,Data engineering & science,2707,Terraform,0.0927
+role_family,data,Data engineering & science,2707,AI-assisted development,0.0654
+role_family,data,Data engineering & science,2707,Microservices,0.0299
+role_family,data,Data engineering & science,2707,LLM evaluation,0.0314
+role_family,backend,Backend / Python,14530,Python,0.346
+role_family,backend,Backend / Python,14530,AWS,0.3056
+role_family,backend,Backend / Python,14530,Cloud (unspecified),0.2783
+role_family,backend,Backend / Python,14530,LLMs / GenAI (general),0.1612
+role_family,backend,Backend / Python,14530,AI agents / agentic workflows,0.1778
+role_family,backend,Backend / Python,14530,CI/CD,0.2765
+role_family,backend,Backend / Python,14530,Observability / monitoring,0.2521
+role_family,backend,Backend / Python,14530,Machine learning fundamentals,0.1116
+role_family,backend,Backend / Python,14530,Distributed systems,0.3119
+role_family,backend,Backend / Python,14530,Java,0.3442
+role_family,backend,Backend / Python,14530,SQL,0.1785
+role_family,backend,Backend / Python,14530,Kubernetes,0.2131
+role_family,backend,Backend / Python,14530,Docker,0.215
+role_family,backend,Backend / Python,14530,Azure,0.1427
+role_family,backend,Backend / Python,14530,Financial services / banking domain,0.1249
+role_family,backend,Backend / Python,14530,System design / architecture,0.2377
+role_family,backend,Backend / Python,14530,GCP,0.1239
+role_family,backend,Backend / Python,14530,REST APIs,0.222
+role_family,backend,Backend / Python,14530,C++,0.2058
+role_family,backend,Backend / Python,14530,Frontend (general),0.2027
+role_family,backend,Backend / Python,14530,Linux,0.1183
+role_family,backend,Backend / Python,14530,TypeScript,0.2056
+role_family,backend,Backend / Python,14530,Go,0.1875
+role_family,backend,Backend / Python,14530,Data pipelines / ETL,0.086
+role_family,backend,Backend / Python,14530,"SRE (SLOs, on-call)",0.1276
+role_family,backend,Backend / Python,14530,Full-stack,0.2183
+role_family,backend,Backend / Python,14530,Incident response / on-call,0.0722
+role_family,backend,Backend / Python,14530,React,0.1882
+role_family,backend,Backend / Python,14530,JavaScript,0.16
+role_family,backend,Backend / Python,14530,DevOps,0.0975
+role_family,backend,Backend / Python,14530,Data structures & algorithms,0.1262
+role_family,backend,Backend / Python,14530,Git,0.1326
+role_family,backend,Backend / Python,14530,OOP / design patterns,0.1913
+role_family,backend,Backend / Python,14530,Unit / integration testing,0.1496
+role_family,backend,Backend / Python,14530,Infrastructure as code,0.0652
+role_family,backend,Backend / Python,14530,Query optimization / performance tuning,0.1251
+role_family,backend,Backend / Python,14530,Terraform,0.0619
+role_family,backend,Backend / Python,14530,AI-assisted development,0.1186
+role_family,backend,Backend / Python,14530,Microservices,0.1542
+role_family,backend,Backend / Python,14530,LLM evaluation,0.0301
+role_family,frontend,Frontend & mobile,2203,Python,0.0876
+role_family,frontend,Frontend & mobile,2203,AWS,0.1012
+role_family,frontend,Frontend & mobile,2203,Cloud (unspecified),0.0722
+role_family,frontend,Frontend & mobile,2203,LLMs / GenAI (general),0.0953
+role_family,frontend,Frontend & mobile,2203,AI agents / agentic workflows,0.231
+role_family,frontend,Frontend & mobile,2203,CI/CD,0.2329
+role_family,frontend,Frontend & mobile,2203,Observability / monitoring,0.1003
+role_family,frontend,Frontend & mobile,2203,Machine learning fundamentals,0.0404
+role_family,frontend,Frontend & mobile,2203,Distributed systems,0.0486
+role_family,frontend,Frontend & mobile,2203,Java,0.1312
+role_family,frontend,Frontend & mobile,2203,SQL,0.0708
+role_family,frontend,Frontend & mobile,2203,Kubernetes,0.0572
+role_family,frontend,Frontend & mobile,2203,Docker,0.0726
+role_family,frontend,Frontend & mobile,2203,Azure,0.0449
+role_family,frontend,Frontend & mobile,2203,Financial services / banking domain,0.1298
+role_family,frontend,Frontend & mobile,2203,System design / architecture,0.1171
+role_family,frontend,Frontend & mobile,2203,GCP,0.0377
+role_family,frontend,Frontend & mobile,2203,REST APIs,0.222
+role_family,frontend,Frontend & mobile,2203,C++,0.0413
+role_family,frontend,Frontend & mobile,2203,Frontend (general),0.5738
+role_family,frontend,Frontend & mobile,2203,Linux,0.0295
+role_family,frontend,Frontend & mobile,2203,TypeScript,0.2719
+role_family,frontend,Frontend & mobile,2203,Go,0.0309
+role_family,frontend,Frontend & mobile,2203,Data pipelines / ETL,0.0082
+role_family,frontend,Frontend & mobile,2203,"SRE (SLOs, on-call)",0.0318
+role_family,frontend,Frontend & mobile,2203,Full-stack,0.1453
+role_family,frontend,Frontend & mobile,2203,Incident response / on-call,0.0232
+role_family,frontend,Frontend & mobile,2203,React,0.33
+role_family,frontend,Frontend & mobile,2203,JavaScript,0.2238
+role_family,frontend,Frontend & mobile,2203,DevOps,0.0695
+role_family,frontend,Frontend & mobile,2203,Data structures & algorithms,0.0468
+role_family,frontend,Frontend & mobile,2203,Git,0.1212
+role_family,frontend,Frontend & mobile,2203,OOP / design patterns,0.3368
+role_family,frontend,Frontend & mobile,2203,Unit / integration testing,0.1389
+role_family,frontend,Frontend & mobile,2203,Infrastructure as code,0.0113
+role_family,frontend,Frontend & mobile,2203,Query optimization / performance tuning,0.1158
+role_family,frontend,Frontend & mobile,2203,Terraform,0.02
+role_family,frontend,Frontend & mobile,2203,AI-assisted development,0.1158
+role_family,frontend,Frontend & mobile,2203,Microservices,0.0486
+role_family,frontend,Frontend & mobile,2203,LLM evaluation,0.0118
+role_family,infra,"Infra, DevOps & security",7712,Python,0.3681
+role_family,infra,"Infra, DevOps & security",7712,AWS,0.3574
+role_family,infra,"Infra, DevOps & security",7712,Cloud (unspecified),0.3751
+role_family,infra,"Infra, DevOps & security",7712,LLMs / GenAI (general),0.1266
+role_family,infra,"Infra, DevOps & security",7712,AI agents / agentic workflows,0.1499
+role_family,infra,"Infra, DevOps & security",7712,CI/CD,0.2833
+role_family,infra,"Infra, DevOps & security",7712,Observability / monitoring,0.2849
+role_family,infra,"Infra, DevOps & security",7712,Machine learning fundamentals,0.0682
+role_family,infra,"Infra, DevOps & security",7712,Distributed systems,0.1928
+role_family,infra,"Infra, DevOps & security",7712,Java,0.114
+role_family,infra,"Infra, DevOps & security",7712,SQL,0.0704
+role_family,infra,"Infra, DevOps & security",7712,Kubernetes,0.2919
+role_family,infra,"Infra, DevOps & security",7712,Docker,0.2416
+role_family,infra,"Infra, DevOps & security",7712,Azure,0.188
+role_family,infra,"Infra, DevOps & security",7712,Financial services / banking domain,0.1171
+role_family,infra,"Infra, DevOps & security",7712,System design / architecture,0.083
+role_family,infra,"Infra, DevOps & security",7712,GCP,0.1747
+role_family,infra,"Infra, DevOps & security",7712,REST APIs,0.0504
+role_family,infra,"Infra, DevOps & security",7712,C++,0.0887
+role_family,infra,"Infra, DevOps & security",7712,Frontend (general),0.0302
+role_family,infra,"Infra, DevOps & security",7712,Linux,0.2156
+role_family,infra,"Infra, DevOps & security",7712,TypeScript,0.0642
+role_family,infra,"Infra, DevOps & security",7712,Go,0.1858
+role_family,infra,"Infra, DevOps & security",7712,Data pipelines / ETL,0.0402
+role_family,infra,"Infra, DevOps & security",7712,"SRE (SLOs, on-call)",0.256
+role_family,infra,"Infra, DevOps & security",7712,Full-stack,0.0279
+role_family,infra,"Infra, DevOps & security",7712,Incident response / on-call,0.2855
+role_family,infra,"Infra, DevOps & security",7712,React,0.03
+role_family,infra,"Infra, DevOps & security",7712,JavaScript,0.0412
+role_family,infra,"Infra, DevOps & security",7712,DevOps,0.1927
+role_family,infra,"Infra, DevOps & security",7712,Data structures & algorithms,0.0389
+role_family,infra,"Infra, DevOps & security",7712,Git,0.0803
+role_family,infra,"Infra, DevOps & security",7712,OOP / design patterns,0.0423
+role_family,infra,"Infra, DevOps & security",7712,Unit / integration testing,0.0451
+role_family,infra,"Infra, DevOps & security",7712,Infrastructure as code,0.2294
+role_family,infra,"Infra, DevOps & security",7712,Query optimization / performance tuning,0.0598
+role_family,infra,"Infra, DevOps & security",7712,Terraform,0.2188
+role_family,infra,"Infra, DevOps & security",7712,AI-assisted development,0.0521
+role_family,infra,"Infra, DevOps & security",7712,Microservices,0.0517
+role_family,infra,"Infra, DevOps & security",7712,LLM evaluation,0.0121
+role_family,quant,Quant & trading tech,627,Python,0.7352
+role_family,quant,Quant & trading tech,627,AWS,0.0766
+role_family,quant,Quant & trading tech,627,Cloud (unspecified),0.0734
+role_family,quant,Quant & trading tech,627,LLMs / GenAI (general),0.0845
+role_family,quant,Quant & trading tech,627,AI agents / agentic workflows,0.0558
+role_family,quant,Quant & trading tech,627,CI/CD,0.1005
+role_family,quant,Quant & trading tech,627,Observability / monitoring,0.1132
+role_family,quant,Quant & trading tech,627,Machine learning fundamentals,0.3285
+role_family,quant,Quant & trading tech,627,Distributed systems,0.0957
+role_family,quant,Quant & trading tech,627,Java,0.1595
+role_family,quant,Quant & trading tech,627,SQL,0.2313
+role_family,quant,Quant & trading tech,627,Kubernetes,0.0542
+role_family,quant,Quant & trading tech,627,Docker,0.0622
+role_family,quant,Quant & trading tech,627,Azure,0.0159
+role_family,quant,Quant & trading tech,627,Financial services / banking domain,0.2105
+role_family,quant,Quant & trading tech,627,System design / architecture,0.0797
+role_family,quant,Quant & trading tech,627,GCP,0.0207
+role_family,quant,Quant & trading tech,627,REST APIs,0.0335
+role_family,quant,Quant & trading tech,627,C++,0.4338
+role_family,quant,Quant & trading tech,627,Frontend (general),0.0478
+role_family,quant,Quant & trading tech,627,Linux,0.2057
+role_family,quant,Quant & trading tech,627,TypeScript,0.0128
+role_family,quant,Quant & trading tech,627,Go,0.0271
+role_family,quant,Quant & trading tech,627,Data pipelines / ETL,0.0957
+role_family,quant,Quant & trading tech,627,"SRE (SLOs, on-call)",0.0335
+role_family,quant,Quant & trading tech,627,Full-stack,0.0271
+role_family,quant,Quant & trading tech,627,Incident response / on-call,0.0239
+role_family,quant,Quant & trading tech,627,React,0.0463
+role_family,quant,Quant & trading tech,627,JavaScript,0.0159
+role_family,quant,Quant & trading tech,627,DevOps,0.0303
+role_family,quant,Quant & trading tech,627,Data structures & algorithms,0.193
+role_family,quant,Quant & trading tech,627,Git,0.0781
+role_family,quant,Quant & trading tech,627,OOP / design patterns,0.0718
+role_family,quant,Quant & trading tech,627,Unit / integration testing,0.0542
+role_family,quant,Quant & trading tech,627,Infrastructure as code,0.0191
+role_family,quant,Quant & trading tech,627,Query optimization / performance tuning,0.0781
+role_family,quant,Quant & trading tech,627,Terraform,0.0112
+role_family,quant,Quant & trading tech,627,AI-assisted development,0.0367
+role_family,quant,Quant & trading tech,627,Microservices,0.0144
+role_family,quant,Quant & trading tech,627,LLM evaluation,0.0112
+role_family,trading_biz,"Trading desk, ops & product",383,Python,0.2454
+role_family,trading_biz,"Trading desk, ops & product",383,AWS,0.0183
+role_family,trading_biz,"Trading desk, ops & product",383,Cloud (unspecified),0.0287
+role_family,trading_biz,"Trading desk, ops & product",383,LLMs / GenAI (general),0.0235
+role_family,trading_biz,"Trading desk, ops & product",383,AI agents / agentic workflows,0.0183
+role_family,trading_biz,"Trading desk, ops & product",383,CI/CD,0.0183
+role_family,trading_biz,"Trading desk, ops & product",383,Observability / monitoring,0.0914
+role_family,trading_biz,"Trading desk, ops & product",383,Machine learning fundamentals,0.0261
+role_family,trading_biz,"Trading desk, ops & product",383,Distributed systems,0.0496
+role_family,trading_biz,"Trading desk, ops & product",383,Java,0.0261
+role_family,trading_biz,"Trading desk, ops & product",383,SQL,0.1593
+role_family,trading_biz,"Trading desk, ops & product",383,Kubernetes,0.0078
+role_family,trading_biz,"Trading desk, ops & product",383,Docker,0.0183
+role_family,trading_biz,"Trading desk, ops & product",383,Azure,0.0052
+role_family,trading_biz,"Trading desk, ops & product",383,Financial services / banking domain,0.5535
+role_family,trading_biz,"Trading desk, ops & product",383,System design / architecture,0.0366
+role_family,trading_biz,"Trading desk, ops & product",383,GCP,0.0104
+role_family,trading_biz,"Trading desk, ops & product",383,REST APIs,0.0235
+role_family,trading_biz,"Trading desk, ops & product",383,C++,0.0366
+role_family,trading_biz,"Trading desk, ops & product",383,Frontend (general),0.0313
+role_family,trading_biz,"Trading desk, ops & product",383,Linux,0.0366
+role_family,trading_biz,"Trading desk, ops & product",383,TypeScript,0.0026
+role_family,trading_biz,"Trading desk, ops & product",383,Go,0.0026
+role_family,trading_biz,"Trading desk, ops & product",383,Data pipelines / ETL,0.0157
+role_family,trading_biz,"Trading desk, ops & product",383,"SRE (SLOs, on-call)",0.0183
+role_family,trading_biz,"Trading desk, ops & product",383,Full-stack,0.0235
+role_family,trading_biz,"Trading desk, ops & product",383,Incident response / on-call,0.0339
+role_family,trading_biz,"Trading desk, ops & product",383,React,0.0183
+role_family,trading_biz,"Trading desk, ops & product",383,JavaScript,0.0
+role_family,trading_biz,"Trading desk, ops & product",383,DevOps,0.0104
+role_family,trading_biz,"Trading desk, ops & product",383,Data structures & algorithms,0.0261
+role_family,trading_biz,"Trading desk, ops & product",383,Git,0.0104
+role_family,trading_biz,"Trading desk, ops & product",383,OOP / design patterns,0.0078
+role_family,trading_biz,"Trading desk, ops & product",383,Unit / integration testing,0.0366
+role_family,trading_biz,"Trading desk, ops & product",383,Infrastructure as code,0.0
+role_family,trading_biz,"Trading desk, ops & product",383,Query optimization / performance tuning,0.0078
+role_family,trading_biz,"Trading desk, ops & product",383,Terraform,0.0
+role_family,trading_biz,"Trading desk, ops & product",383,AI-assisted development,0.0026
+role_family,trading_biz,"Trading desk, ops & product",383,Microservices,0.0104
+role_family,trading_biz,"Trading desk, ops & product",383,LLM evaluation,0.0
+role_family,other_eng,Other engineering,11522,Python,0.2692
+role_family,other_eng,Other engineering,11522,AWS,0.1323
+role_family,other_eng,Other engineering,11522,Cloud (unspecified),0.1423
+role_family,other_eng,Other engineering,11522,LLMs / GenAI (general),0.1094
+role_family,other_eng,Other engineering,11522,AI agents / agentic workflows,0.1223
+role_family,other_eng,Other engineering,11522,CI/CD,0.1315
+role_family,other_eng,Other engineering,11522,Observability / monitoring,0.1239
+role_family,other_eng,Other engineering,11522,Machine learning fundamentals,0.0662
+role_family,other_eng,Other engineering,11522,Distributed systems,0.1103
+role_family,other_eng,Other engineering,11522,Java,0.0852
+role_family,other_eng,Other engineering,11522,SQL,0.1037
+role_family,other_eng,Other engineering,11522,Kubernetes,0.0811
+role_family,other_eng,Other engineering,11522,Docker,0.0825
+role_family,other_eng,Other engineering,11522,Azure,0.0862
+role_family,other_eng,Other engineering,11522,Financial services / banking domain,0.0821
+role_family,other_eng,Other engineering,11522,System design / architecture,0.0838
+role_family,other_eng,Other engineering,11522,GCP,0.0656
+role_family,other_eng,Other engineering,11522,REST APIs,0.0769
+role_family,other_eng,Other engineering,11522,C++,0.0955
+role_family,other_eng,Other engineering,11522,Frontend (general),0.0708
+role_family,other_eng,Other engineering,11522,Linux,0.1298
+role_family,other_eng,Other engineering,11522,TypeScript,0.0676
+role_family,other_eng,Other engineering,11522,Go,0.0625
+role_family,other_eng,Other engineering,11522,Data pipelines / ETL,0.0428
+role_family,other_eng,Other engineering,11522,"SRE (SLOs, on-call)",0.0865
+role_family,other_eng,Other engineering,11522,Full-stack,0.0462
+role_family,other_eng,Other engineering,11522,Incident response / on-call,0.0955
+role_family,other_eng,Other engineering,11522,React,0.0547
+role_family,other_eng,Other engineering,11522,JavaScript,0.0561
+role_family,other_eng,Other engineering,11522,DevOps,0.0542
+role_family,other_eng,Other engineering,11522,Data structures & algorithms,0.0535
+role_family,other_eng,Other engineering,11522,Git,0.0639
+role_family,other_eng,Other engineering,11522,OOP / design patterns,0.0333
+role_family,other_eng,Other engineering,11522,Unit / integration testing,0.0667
+role_family,other_eng,Other engineering,11522,Infrastructure as code,0.0374
+role_family,other_eng,Other engineering,11522,Query optimization / performance tuning,0.049
+role_family,other_eng,Other engineering,11522,Terraform,0.0384
+role_family,other_eng,Other engineering,11522,AI-assisted development,0.043
+role_family,other_eng,Other engineering,11522,Microservices,0.0372
+role_family,other_eng,Other engineering,11522,LLM evaluation,0.02
+region,North America,North America,25343,Python,0.3985
+region,North America,North America,25343,AWS,0.2568
+region,North America,North America,25343,Cloud (unspecified),0.254
+region,North America,North America,25343,LLMs / GenAI (general),0.2609
+region,North America,North America,25343,AI agents / agentic workflows,0.2484
+region,North America,North America,25343,CI/CD,0.1844
+region,North America,North America,25343,Observability / monitoring,0.2069
+region,North America,North America,25343,Machine learning fundamentals,0.2129
+region,North America,North America,25343,Distributed systems,0.1967
+region,North America,North America,25343,Java,0.1733
+region,North America,North America,25343,SQL,0.1452
+region,North America,North America,25343,Kubernetes,0.1407
+region,North America,North America,25343,Docker,0.1317
+region,North America,North America,25343,Azure,0.1274
+region,North America,North America,25343,Financial services / banking domain,0.1149
+region,North America,North America,25343,System design / architecture,0.1512
+region,North America,North America,25343,GCP,0.1148
+region,North America,North America,25343,REST APIs,0.1046
+region,North America,North America,25343,C++,0.1545
+region,North America,North America,25343,Frontend (general),0.1004
+region,North America,North America,25343,Linux,0.0969
+region,North America,North America,25343,TypeScript,0.1128
+region,North America,North America,25343,Go,0.1284
+region,North America,North America,25343,Data pipelines / ETL,0.1116
+region,North America,North America,25343,"SRE (SLOs, on-call)",0.1172
+region,North America,North America,25343,Full-stack,0.1005
+region,North America,North America,25343,Incident response / on-call,0.0982
+region,North America,North America,25343,React,0.0883
+region,North America,North America,25343,JavaScript,0.0836
+region,North America,North America,25343,DevOps,0.0655
+region,North America,North America,25343,Data structures & algorithms,0.1097
+region,North America,North America,25343,Git,0.0734
+region,North America,North America,25343,OOP / design patterns,0.1041
+region,North America,North America,25343,Unit / integration testing,0.0792
+region,North America,North America,25343,Infrastructure as code,0.0767
+region,North America,North America,25343,Query optimization / performance tuning,0.0826
+region,North America,North America,25343,Terraform,0.0636
+region,North America,North America,25343,AI-assisted development,0.0815
+region,North America,North America,25343,Microservices,0.0656
+region,North America,North America,25343,LLM evaluation,0.0795
+region,Europe,Europe,10454,Python,0.4
+region,Europe,Europe,10454,AWS,0.2407
+region,Europe,Europe,10454,Cloud (unspecified),0.2319
+region,Europe,Europe,10454,LLMs / GenAI (general),0.2548
+region,Europe,Europe,10454,AI agents / agentic workflows,0.2338
+region,Europe,Europe,10454,CI/CD,0.2243
+region,Europe,Europe,10454,Observability / monitoring,0.2068
+region,Europe,Europe,10454,Machine learning fundamentals,0.1544
+region,Europe,Europe,10454,Distributed systems,0.1809
+region,Europe,Europe,10454,Java,0.149
+region,Europe,Europe,10454,SQL,0.1737
+region,Europe,Europe,10454,Kubernetes,0.1721
+region,Europe,Europe,10454,Docker,0.1661
+region,Europe,Europe,10454,Azure,0.1466
+region,Europe,Europe,10454,Financial services / banking domain,0.1638
+region,Europe,Europe,10454,System design / architecture,0.0952
+region,Europe,Europe,10454,GCP,0.1344
+region,Europe,Europe,10454,REST APIs,0.1267
+region,Europe,Europe,10454,C++,0.0931
+region,Europe,Europe,10454,Frontend (general),0.1326
+region,Europe,Europe,10454,Linux,0.115
+region,Europe,Europe,10454,TypeScript,0.1379
+region,Europe,Europe,10454,Go,0.1034
+region,Europe,Europe,10454,Data pipelines / ETL,0.0962
+region,Europe,Europe,10454,"SRE (SLOs, on-call)",0.101
+region,Europe,Europe,10454,Full-stack,0.0992
+region,Europe,Europe,10454,Incident response / on-call,0.075
+region,Europe,Europe,10454,React,0.0985
+region,Europe,Europe,10454,JavaScript,0.0816
+region,Europe,Europe,10454,DevOps,0.1033
+region,Europe,Europe,10454,Data structures & algorithms,0.0772
+region,Europe,Europe,10454,Git,0.0945
+region,Europe,Europe,10454,OOP / design patterns,0.0673
+region,Europe,Europe,10454,Unit / integration testing,0.0773
+region,Europe,Europe,10454,Infrastructure as code,0.0897
+region,Europe,Europe,10454,Query optimization / performance tuning,0.0675
+region,Europe,Europe,10454,Terraform,0.089
+region,Europe,Europe,10454,AI-assisted development,0.0854
+region,Europe,Europe,10454,Microservices,0.0667
+region,Europe,Europe,10454,LLM evaluation,0.0752
+region,Southeast Asia,Southeast Asia,8352,Python,0.2117
+region,Southeast Asia,Southeast Asia,8352,AWS,0.1291
+region,Southeast Asia,Southeast Asia,8352,Cloud (unspecified),0.1279
+region,Southeast Asia,Southeast Asia,8352,LLMs / GenAI (general),0.1311
+region,Southeast Asia,Southeast Asia,8352,AI agents / agentic workflows,0.0843
+region,Southeast Asia,Southeast Asia,8352,CI/CD,0.1032
+region,Southeast Asia,Southeast Asia,8352,Observability / monitoring,0.0988
+region,Southeast Asia,Southeast Asia,8352,Machine learning fundamentals,0.1023
+region,Southeast Asia,Southeast Asia,8352,Distributed systems,0.0836
+region,Southeast Asia,Southeast Asia,8352,Java,0.1512
+region,Southeast Asia,Southeast Asia,8352,SQL,0.1414
+region,Southeast Asia,Southeast Asia,8352,Kubernetes,0.0942
+region,Southeast Asia,Southeast Asia,8352,Docker,0.1046
+region,Southeast Asia,Southeast Asia,8352,Azure,0.0874
+region,Southeast Asia,Southeast Asia,8352,Financial services / banking domain,0.1208
+region,Southeast Asia,Southeast Asia,8352,System design / architecture,0.0639
+region,Southeast Asia,Southeast Asia,8352,GCP,0.0625
+region,Southeast Asia,Southeast Asia,8352,REST APIs,0.0936
+region,Southeast Asia,Southeast Asia,8352,C++,0.0752
+region,Southeast Asia,Southeast Asia,8352,Frontend (general),0.0565
+region,Southeast Asia,Southeast Asia,8352,Linux,0.0942
+region,Southeast Asia,Southeast Asia,8352,TypeScript,0.0469
+region,Southeast Asia,Southeast Asia,8352,Go,0.0469
+region,Southeast Asia,Southeast Asia,8352,Data pipelines / ETL,0.0703
+region,Southeast Asia,Southeast Asia,8352,"SRE (SLOs, on-call)",0.0296
+region,Southeast Asia,Southeast Asia,8352,Full-stack,0.0809
+region,Southeast Asia,Southeast Asia,8352,Incident response / on-call,0.0928
+region,Southeast Asia,Southeast Asia,8352,React,0.0522
+region,Southeast Asia,Southeast Asia,8352,JavaScript,0.0826
+region,Southeast Asia,Southeast Asia,8352,DevOps,0.0803
+region,Southeast Asia,Southeast Asia,8352,Data structures & algorithms,0.0522
+region,Southeast Asia,Southeast Asia,8352,Git,0.0623
+region,Southeast Asia,Southeast Asia,8352,OOP / design patterns,0.0377
+region,Southeast Asia,Southeast Asia,8352,Unit / integration testing,0.0431
+region,Southeast Asia,Southeast Asia,8352,Infrastructure as code,0.0324
+region,Southeast Asia,Southeast Asia,8352,Query optimization / performance tuning,0.0451
+region,Southeast Asia,Southeast Asia,8352,Terraform,0.0408
+region,Southeast Asia,Southeast Asia,8352,AI-assisted development,0.0181
+region,Southeast Asia,Southeast Asia,8352,Microservices,0.0427
+region,Southeast Asia,Southeast Asia,8352,LLM evaluation,0.0467
+region,South Asia,South Asia,3387,Python,0.4275
+region,South Asia,South Asia,3387,AWS,0.3416
+region,South Asia,South Asia,3387,Cloud (unspecified),0.3487
+region,South Asia,South Asia,3387,LLMs / GenAI (general),0.2826
+region,South Asia,South Asia,3387,AI agents / agentic workflows,0.2533
+region,South Asia,South Asia,3387,CI/CD,0.3313
+region,South Asia,South Asia,3387,Observability / monitoring,0.2527
+region,South Asia,South Asia,3387,Machine learning fundamentals,0.1999
+region,South Asia,South Asia,3387,Distributed systems,0.2459
+region,South Asia,South Asia,3387,Java,0.3079
+region,South Asia,South Asia,3387,SQL,0.2817
+region,South Asia,South Asia,3387,Kubernetes,0.2135
+region,South Asia,South Asia,3387,Docker,0.2309
+region,South Asia,South Asia,3387,Azure,0.2303
+region,South Asia,South Asia,3387,Financial services / banking domain,0.1736
+region,South Asia,South Asia,3387,System design / architecture,0.2146
+region,South Asia,South Asia,3387,GCP,0.1792
+region,South Asia,South Asia,3387,REST APIs,0.225
+region,South Asia,South Asia,3387,C++,0.0927
+region,South Asia,South Asia,3387,Frontend (general),0.1231
+region,South Asia,South Asia,3387,Linux,0.1376
+region,South Asia,South Asia,3387,TypeScript,0.1013
+region,South Asia,South Asia,3387,Go,0.1048
+region,South Asia,South Asia,3387,Data pipelines / ETL,0.1388
+region,South Asia,South Asia,3387,"SRE (SLOs, on-call)",0.1429
+region,South Asia,South Asia,3387,Full-stack,0.1131
+region,South Asia,South Asia,3387,Incident response / on-call,0.1275
+region,South Asia,South Asia,3387,React,0.1213
+region,South Asia,South Asia,3387,JavaScript,0.1237
+region,South Asia,South Asia,3387,DevOps,0.1535
+region,South Asia,South Asia,3387,Data structures & algorithms,0.1151
+region,South Asia,South Asia,3387,Git,0.1512
+region,South Asia,South Asia,3387,OOP / design patterns,0.168
+region,South Asia,South Asia,3387,Unit / integration testing,0.1807
+region,South Asia,South Asia,3387,Infrastructure as code,0.1025
+region,South Asia,South Asia,3387,Query optimization / performance tuning,0.1444
+region,South Asia,South Asia,3387,Terraform,0.0992
+region,South Asia,South Asia,3387,AI-assisted development,0.1092
+region,South Asia,South Asia,3387,Microservices,0.1588
+region,South Asia,South Asia,3387,LLM evaluation,0.0617
+region,Unknown,Unknown,2869,Python,0.3949
+region,Unknown,Unknown,2869,AWS,0.2534
+region,Unknown,Unknown,2869,Cloud (unspecified),0.2705
+region,Unknown,Unknown,2869,LLMs / GenAI (general),0.1697
+region,Unknown,Unknown,2869,AI agents / agentic workflows,0.1621
+region,Unknown,Unknown,2869,CI/CD,0.2433
+region,Unknown,Unknown,2869,Observability / monitoring,0.1806
+region,Unknown,Unknown,2869,Machine learning fundamentals,0.0993
+region,Unknown,Unknown,2869,Distributed systems,0.169
+region,Unknown,Unknown,2869,Java,0.1209
+region,Unknown,Unknown,2869,SQL,0.1467
+region,Unknown,Unknown,2869,Kubernetes,0.2116
+region,Unknown,Unknown,2869,Docker,0.2095
+region,Unknown,Unknown,2869,Azure,0.1572
+region,Unknown,Unknown,2869,Financial services / banking domain,0.06
+region,Unknown,Unknown,2869,System design / architecture,0.1046
+region,Unknown,Unknown,2869,GCP,0.1199
+region,Unknown,Unknown,2869,REST APIs,0.1258
+region,Unknown,Unknown,2869,C++,0.1196
+region,Unknown,Unknown,2869,Frontend (general),0.0843
+region,Unknown,Unknown,2869,Linux,0.2067
+region,Unknown,Unknown,2869,TypeScript,0.13
+region,Unknown,Unknown,2869,Go,0.146
+region,Unknown,Unknown,2869,Data pipelines / ETL,0.0809
+region,Unknown,Unknown,2869,"SRE (SLOs, on-call)",0.1025
+region,Unknown,Unknown,2869,Full-stack,0.0735
+region,Unknown,Unknown,2869,Incident response / on-call,0.0952
+region,Unknown,Unknown,2869,React,0.0823
+region,Unknown,Unknown,2869,JavaScript,0.1216
+region,Unknown,Unknown,2869,DevOps,0.1199
+region,Unknown,Unknown,2869,Data structures & algorithms,0.0579
+region,Unknown,Unknown,2869,Git,0.1192
+region,Unknown,Unknown,2869,OOP / design patterns,0.0516
+region,Unknown,Unknown,2869,Unit / integration testing,0.0645
+region,Unknown,Unknown,2869,Infrastructure as code,0.1101
+region,Unknown,Unknown,2869,Query optimization / performance tuning,0.0701
+region,Unknown,Unknown,2869,Terraform,0.1164
+region,Unknown,Unknown,2869,AI-assisted development,0.0676
+region,Unknown,Unknown,2869,Microservices,0.0634
+region,Unknown,Unknown,2869,LLM evaluation,0.0275
+region,East Asia,East Asia,2275,Python,0.3292
+region,East Asia,East Asia,2275,AWS,0.1996
+region,East Asia,East Asia,2275,Cloud (unspecified),0.196
+region,East Asia,East Asia,2275,LLMs / GenAI (general),0.2259
+region,East Asia,East Asia,2275,AI agents / agentic workflows,0.1701
+region,East Asia,East Asia,2275,CI/CD,0.1578
+region,East Asia,East Asia,2275,Observability / monitoring,0.1754
+region,East Asia,East Asia,2275,Machine learning fundamentals,0.1385
+region,East Asia,East Asia,2275,Distributed systems,0.1697
+region,East Asia,East Asia,2275,Java,0.1222
+region,East Asia,East Asia,2275,SQL,0.1552
+region,East Asia,East Asia,2275,Kubernetes,0.1301
+region,East Asia,East Asia,2275,Docker,0.1455
+region,East Asia,East Asia,2275,Azure,0.1152
+region,East Asia,East Asia,2275,Financial services / banking domain,0.1934
+region,East Asia,East Asia,2275,System design / architecture,0.1138
+region,East Asia,East Asia,2275,GCP,0.1178
+region,East Asia,East Asia,2275,REST APIs,0.084
+region,East Asia,East Asia,2275,C++,0.1257
+region,East Asia,East Asia,2275,Frontend (general),0.1226
+region,East Asia,East Asia,2275,Linux,0.1477
+region,East Asia,East Asia,2275,TypeScript,0.0941
+region,East Asia,East Asia,2275,Go,0.0993
+region,East Asia,East Asia,2275,Data pipelines / ETL,0.0778
+region,East Asia,East Asia,2275,"SRE (SLOs, on-call)",0.1081
+region,East Asia,East Asia,2275,Full-stack,0.0756
+region,East Asia,East Asia,2275,Incident response / on-call,0.0813
+region,East Asia,East Asia,2275,React,0.0875
+region,East Asia,East Asia,2275,JavaScript,0.0624
+region,East Asia,East Asia,2275,DevOps,0.0853
+region,East Asia,East Asia,2275,Data structures & algorithms,0.0976
+region,East Asia,East Asia,2275,Git,0.0629
+region,East Asia,East Asia,2275,OOP / design patterns,0.0479
+region,East Asia,East Asia,2275,Unit / integration testing,0.0655
+region,East Asia,East Asia,2275,Infrastructure as code,0.0541
+region,East Asia,East Asia,2275,Query optimization / performance tuning,0.0809
+region,East Asia,East Asia,2275,Terraform,0.0734
+region,East Asia,East Asia,2275,AI-assisted development,0.0611
+region,East Asia,East Asia,2275,Microservices,0.0589
+region,East Asia,East Asia,2275,LLM evaluation,0.0646
+region,Remote,Remote,2182,Python,0.4285
+region,Remote,Remote,2182,AWS,0.2076
+region,Remote,Remote,2182,Cloud (unspecified),0.297
+region,Remote,Remote,2182,LLMs / GenAI (general),0.1728
+region,Remote,Remote,2182,AI agents / agentic workflows,0.2974
+region,Remote,Remote,2182,CI/CD,0.1682
+region,Remote,Remote,2182,Observability / monitoring,0.165
+region,Remote,Remote,2182,Machine learning fundamentals,0.2328
+region,Remote,Remote,2182,Distributed systems,0.1173
+region,Remote,Remote,2182,Java,0.0848
+region,Remote,Remote,2182,SQL,0.1664
+region,Remote,Remote,2182,Kubernetes,0.1549
+region,Remote,Remote,2182,Docker,0.1315
+region,Remote,Remote,2182,Azure,0.1118
+region,Remote,Remote,2182,Financial services / banking domain,0.1283
+region,Remote,Remote,2182,System design / architecture,0.0628
+region,Remote,Remote,2182,GCP,0.2227
+region,Remote,Remote,2182,REST APIs,0.1214
+region,Remote,Remote,2182,C++,0.0403
+region,Remote,Remote,2182,Frontend (general),0.3336
+region,Remote,Remote,2182,Linux,0.1852
+region,Remote,Remote,2182,TypeScript,0.1471
+region,Remote,Remote,2182,Go,0.1063
+region,Remote,Remote,2182,Data pipelines / ETL,0.1989
+region,Remote,Remote,2182,"SRE (SLOs, on-call)",0.1224
+region,Remote,Remote,2182,Full-stack,0.0944
+region,Remote,Remote,2182,Incident response / on-call,0.0765
+region,Remote,Remote,2182,React,0.1059
+region,Remote,Remote,2182,JavaScript,0.0967
+region,Remote,Remote,2182,DevOps,0.0756
+region,Remote,Remote,2182,Data structures & algorithms,0.0477
+region,Remote,Remote,2182,Git,0.088
+region,Remote,Remote,2182,OOP / design patterns,0.159
+region,Remote,Remote,2182,Unit / integration testing,0.0655
+region,Remote,Remote,2182,Infrastructure as code,0.1907
+region,Remote,Remote,2182,Query optimization / performance tuning,0.0733
+region,Remote,Remote,2182,Terraform,0.1907
+region,Remote,Remote,2182,AI-assisted development,0.0889
+region,Remote,Remote,2182,Microservices,0.05
+region,Remote,Remote,2182,LLM evaluation,0.0591
+region,Latin America,Latin America,1792,Python,0.5006
+region,Latin America,Latin America,1792,AWS,0.4269
+region,Latin America,Latin America,1792,Cloud (unspecified),0.2751
+region,Latin America,Latin America,1792,LLMs / GenAI (general),0.3337
+region,Latin America,Latin America,1792,AI agents / agentic workflows,0.2868
+region,Latin America,Latin America,1792,CI/CD,0.4018
+region,Latin America,Latin America,1792,Observability / monitoring,0.2913
+region,Latin America,Latin America,1792,Machine learning fundamentals,0.1501
+region,Latin America,Latin America,1792,Distributed systems,0.1741
+region,Latin America,Latin America,1792,Java,0.1948
+region,Latin America,Latin America,1792,SQL,0.3521
+region,Latin America,Latin America,1792,Kubernetes,0.2115
+region,Latin America,Latin America,1792,Docker,0.231
+region,Latin America,Latin America,1792,Azure,0.2578
+region,Latin America,Latin America,1792,Financial services / banking domain,0.2048
+region,Latin America,Latin America,1792,System design / architecture,0.1217
+region,Latin America,Latin America,1792,GCP,0.2009
+region,Latin America,Latin America,1792,REST APIs,0.3013
+region,Latin America,Latin America,1792,C++,0.0407
+region,Latin America,Latin America,1792,Frontend (general),0.24
+region,Latin America,Latin America,1792,Linux,0.0742
+region,Latin America,Latin America,1792,TypeScript,0.2461
+region,Latin America,Latin America,1792,Go,0.1311
+region,Latin America,Latin America,1792,Data pipelines / ETL,0.1641
+region,Latin America,Latin America,1792,"SRE (SLOs, on-call)",0.1099
+region,Latin America,Latin America,1792,Full-stack,0.1875
+region,Latin America,Latin America,1792,Incident response / on-call,0.0904
+region,Latin America,Latin America,1792,React,0.2154
+region,Latin America,Latin America,1792,JavaScript,0.1708
+region,Latin America,Latin America,1792,DevOps,0.1948
+region,Latin America,Latin America,1792,Data structures & algorithms,0.0485
+region,Latin America,Latin America,1792,Git,0.2489
+region,Latin America,Latin America,1792,OOP / design patterns,0.106
+region,Latin America,Latin America,1792,Unit / integration testing,0.2193
+region,Latin America,Latin America,1792,Infrastructure as code,0.1077
+region,Latin America,Latin America,1792,Query optimization / performance tuning,0.1083
+region,Latin America,Latin America,1792,Terraform,0.1144
+region,Latin America,Latin America,1792,AI-assisted development,0.1456
+region,Latin America,Latin America,1792,Microservices,0.154
+region,Latin America,Latin America,1792,LLM evaluation,0.0675
+region,Middle East,Middle East,572,Python,0.3706
+region,Middle East,Middle East,572,AWS,0.2448
+region,Middle East,Middle East,572,Cloud (unspecified),0.2343
+region,Middle East,Middle East,572,LLMs / GenAI (general),0.2745
+region,Middle East,Middle East,572,AI agents / agentic workflows,0.2063
+region,Middle East,Middle East,572,CI/CD,0.1906
+region,Middle East,Middle East,572,Observability / monitoring,0.1206
+region,Middle East,Middle East,572,Machine learning fundamentals,0.1976
+region,Middle East,Middle East,572,Distributed systems,0.1381
+region,Middle East,Middle East,572,Java,0.1259
+region,Middle East,Middle East,572,SQL,0.1294
+region,Middle East,Middle East,572,Kubernetes,0.1801
+region,Middle East,Middle East,572,Docker,0.1346
+region,Middle East,Middle East,572,Azure,0.1189
+region,Middle East,Middle East,572,Financial services / banking domain,0.1416
+region,Middle East,Middle East,572,System design / architecture,0.0927
+region,Middle East,Middle East,572,GCP,0.1066
+region,Middle East,Middle East,572,REST APIs,0.0909
+region,Middle East,Middle East,572,C++,0.1573
+region,Middle East,Middle East,572,Frontend (general),0.0892
+region,Middle East,Middle East,572,Linux,0.1469
+region,Middle East,Middle East,572,TypeScript,0.1084
+region,Middle East,Middle East,572,Go,0.1171
+region,Middle East,Middle East,572,Data pipelines / ETL,0.0769
+region,Middle East,Middle East,572,"SRE (SLOs, on-call)",0.0682
+region,Middle East,Middle East,572,Full-stack,0.0892
+region,Middle East,Middle East,572,Incident response / on-call,0.0542
+region,Middle East,Middle East,572,React,0.0962
+region,Middle East,Middle East,572,JavaScript,0.0542
+region,Middle East,Middle East,572,DevOps,0.1066
+region,Middle East,Middle East,572,Data structures & algorithms,0.0874
+region,Middle East,Middle East,572,Git,0.0874
+region,Middle East,Middle East,572,OOP / design patterns,0.0699
+region,Middle East,Middle East,572,Unit / integration testing,0.0787
+region,Middle East,Middle East,572,Infrastructure as code,0.0472
+region,Middle East,Middle East,572,Query optimization / performance tuning,0.0804
+region,Middle East,Middle East,572,Terraform,0.0472
+region,Middle East,Middle East,572,AI-assisted development,0.0822
+region,Middle East,Middle East,572,Microservices,0.0822
+region,Middle East,Middle East,572,LLM evaluation,0.0699
+region,Oceania,Oceania,487,Python,0.4045
+region,Oceania,Oceania,487,AWS,0.2957
+region,Oceania,Oceania,487,Cloud (unspecified),0.3532
+region,Oceania,Oceania,487,LLMs / GenAI (general),0.2012
+region,Oceania,Oceania,487,AI agents / agentic workflows,0.232
+region,Oceania,Oceania,487,CI/CD,0.1499
+region,Oceania,Oceania,487,Observability / monitoring,0.1828
+region,Oceania,Oceania,487,Machine learning fundamentals,0.1253
+region,Oceania,Oceania,487,Distributed systems,0.2361
+region,Oceania,Oceania,487,Java,0.1725
+region,Oceania,Oceania,487,SQL,0.1232
+region,Oceania,Oceania,487,Kubernetes,0.1807
+region,Oceania,Oceania,487,Docker,0.1581
+region,Oceania,Oceania,487,Azure,0.1561
+region,Oceania,Oceania,487,Financial services / banking domain,0.1828
+region,Oceania,Oceania,487,System design / architecture,0.115
+region,Oceania,Oceania,487,GCP,0.1581
+region,Oceania,Oceania,487,REST APIs,0.076
+region,Oceania,Oceania,487,C++,0.1951
+region,Oceania,Oceania,487,Frontend (general),0.0965
+region,Oceania,Oceania,487,Linux,0.191
+region,Oceania,Oceania,487,TypeScript,0.1006
+region,Oceania,Oceania,487,Go,0.1869
+region,Oceania,Oceania,487,Data pipelines / ETL,0.0801
+region,Oceania,Oceania,487,"SRE (SLOs, on-call)",0.1622
+region,Oceania,Oceania,487,Full-stack,0.0472
+region,Oceania,Oceania,487,Incident response / on-call,0.117
+region,Oceania,Oceania,487,React,0.0678
+region,Oceania,Oceania,487,JavaScript,0.0719
+region,Oceania,Oceania,487,DevOps,0.0965
+region,Oceania,Oceania,487,Data structures & algorithms,0.115
+region,Oceania,Oceania,487,Git,0.0411
+region,Oceania,Oceania,487,OOP / design patterns,0.0637
+region,Oceania,Oceania,487,Unit / integration testing,0.039
+region,Oceania,Oceania,487,Infrastructure as code,0.0657
+region,Oceania,Oceania,487,Query optimization / performance tuning,0.0842
+region,Oceania,Oceania,487,Terraform,0.0637
+region,Oceania,Oceania,487,AI-assisted development,0.0472
+region,Oceania,Oceania,487,Microservices,0.0534
+region,Oceania,Oceania,487,LLM evaluation,0.0637
+region,Africa,Africa,145,Python,0.4621
+region,Africa,Africa,145,AWS,0.331
+region,Africa,Africa,145,Cloud (unspecified),0.3034
+region,Africa,Africa,145,LLMs / GenAI (general),0.2276
+region,Africa,Africa,145,AI agents / agentic workflows,0.2276
+region,Africa,Africa,145,CI/CD,0.3586
+region,Africa,Africa,145,Observability / monitoring,0.1724
+region,Africa,Africa,145,Machine learning fundamentals,0.1379
+region,Africa,Africa,145,Distributed systems,0.1517
+region,Africa,Africa,145,Java,0.2138
+region,Africa,Africa,145,SQL,0.3655
+region,Africa,Africa,145,Kubernetes,0.2069
+region,Africa,Africa,145,Docker,0.269
+region,Africa,Africa,145,Azure,0.2966
+region,Africa,Africa,145,Financial services / banking domain,0.1724
+region,Africa,Africa,145,System design / architecture,0.1241
+region,Africa,Africa,145,GCP,0.2069
+region,Africa,Africa,145,REST APIs,0.2966
+region,Africa,Africa,145,C++,0.0966
+region,Africa,Africa,145,Frontend (general),0.2069
+region,Africa,Africa,145,Linux,0.1379
+region,Africa,Africa,145,TypeScript,0.2552
+region,Africa,Africa,145,Go,0.0759
+region,Africa,Africa,145,Data pipelines / ETL,0.1379
+region,Africa,Africa,145,"SRE (SLOs, on-call)",0.1034
+region,Africa,Africa,145,Full-stack,0.1517
+region,Africa,Africa,145,Incident response / on-call,0.0897
+region,Africa,Africa,145,React,0.1931
+region,Africa,Africa,145,JavaScript,0.1724
+region,Africa,Africa,145,DevOps,0.2207
+region,Africa,Africa,145,Data structures & algorithms,0.1103
+region,Africa,Africa,145,Git,0.3034
+region,Africa,Africa,145,OOP / design patterns,0.1517
+region,Africa,Africa,145,Unit / integration testing,0.2138
+region,Africa,Africa,145,Infrastructure as code,0.0759
+region,Africa,Africa,145,Query optimization / performance tuning,0.1172
+region,Africa,Africa,145,Terraform,0.0897
+region,Africa,Africa,145,AI-assisted development,0.1517
+region,Africa,Africa,145,Microservices,0.0828
+region,Africa,Africa,145,LLM evaluation,0.0414
+country,US,US,23589,Python,0.3956
+country,US,US,23589,AWS,0.2503
+country,US,US,23589,Cloud (unspecified),0.2521
+country,US,US,23589,LLMs / GenAI (general),0.2575
+country,US,US,23589,AI agents / agentic workflows,0.2427
+country,US,US,23589,CI/CD,0.1766
+country,US,US,23589,Observability / monitoring,0.2025
+country,US,US,23589,Machine learning fundamentals,0.2127
+country,US,US,23589,Distributed systems,0.1934
+country,US,US,23589,Java,0.1716
+country,US,US,23589,SQL,0.1416
+country,US,US,23589,Kubernetes,0.1349
+country,US,US,23589,Docker,0.1269
+country,US,US,23589,Azure,0.1235
+country,US,US,23589,Financial services / banking domain,0.1132
+country,US,US,23589,System design / architecture,0.1508
+country,US,US,23589,GCP,0.1118
+country,US,US,23589,REST APIs,0.0998
+country,US,US,23589,C++,0.1576
+country,US,US,23589,Frontend (general),0.0966
+country,US,US,23589,Linux,0.0967
+country,US,US,23589,TypeScript,0.1077
+country,US,US,23589,Go,0.1257
+country,US,US,23589,Data pipelines / ETL,0.1113
+country,US,US,23589,"SRE (SLOs, on-call)",0.1126
+country,US,US,23589,Full-stack,0.0964
+country,US,US,23589,Incident response / on-call,0.0975
+country,US,US,23589,React,0.0827
+country,US,US,23589,JavaScript,0.0811
+country,US,US,23589,DevOps,0.0629
+country,US,US,23589,Data structures & algorithms,0.1102
+country,US,US,23589,Git,0.0716
+country,US,US,23589,OOP / design patterns,0.1025
+country,US,US,23589,Unit / integration testing,0.0761
+country,US,US,23589,Infrastructure as code,0.0756
+country,US,US,23589,Query optimization / performance tuning,0.0814
+country,US,US,23589,Terraform,0.0614
+country,US,US,23589,AI-assisted development,0.0753
+country,US,US,23589,Microservices,0.0632
+country,US,US,23589,LLM evaluation,0.0785
+country,SG,SG,7420,Python,0.2003
+country,SG,SG,7420,AWS,0.1265
+country,SG,SG,7420,Cloud (unspecified),0.1171
+country,SG,SG,7420,LLMs / GenAI (general),0.1139
+country,SG,SG,7420,AI agents / agentic workflows,0.0822
+country,SG,SG,7420,CI/CD,0.0903
+country,SG,SG,7420,Observability / monitoring,0.0865
+country,SG,SG,7420,Machine learning fundamentals,0.0993
+country,SG,SG,7420,Distributed systems,0.0671
+country,SG,SG,7420,Java,0.1536
+country,SG,SG,7420,SQL,0.1342
+country,SG,SG,7420,Kubernetes,0.0919
+country,SG,SG,7420,Docker,0.1012
+country,SG,SG,7420,Azure,0.0809
+country,SG,SG,7420,Financial services / banking domain,0.0881
+country,SG,SG,7420,System design / architecture,0.0511
+country,SG,SG,7420,GCP,0.0602
+country,SG,SG,7420,REST APIs,0.0884
+country,SG,SG,7420,C++,0.0753
+country,SG,SG,7420,Frontend (general),0.0441
+country,SG,SG,7420,Linux,0.093
+country,SG,SG,7420,TypeScript,0.0419
+country,SG,SG,7420,Go,0.0425
+country,SG,SG,7420,Data pipelines / ETL,0.0687
+country,SG,SG,7420,"SRE (SLOs, on-call)",0.028
+country,SG,SG,7420,Full-stack,0.0774
+country,SG,SG,7420,Incident response / on-call,0.0931
+country,SG,SG,7420,React,0.0496
+country,SG,SG,7420,JavaScript,0.0826
+country,SG,SG,7420,DevOps,0.0749
+country,SG,SG,7420,Data structures & algorithms,0.0522
+country,SG,SG,7420,Git,0.0566
+country,SG,SG,7420,OOP / design patterns,0.0333
+country,SG,SG,7420,Unit / integration testing,0.0361
+country,SG,SG,7420,Infrastructure as code,0.0301
+country,SG,SG,7420,Query optimization / performance tuning,0.0385
+country,SG,SG,7420,Terraform,0.0395
+country,SG,SG,7420,AI-assisted development,0.0109
+country,SG,SG,7420,Microservices,0.0377
+country,SG,SG,7420,LLM evaluation,0.0356
+country,Unknown,Unknown,5051,Python,0.4094
+country,Unknown,Unknown,5051,AWS,0.2336
+country,Unknown,Unknown,5051,Cloud (unspecified),0.2819
+country,Unknown,Unknown,5051,LLMs / GenAI (general),0.1711
+country,Unknown,Unknown,5051,AI agents / agentic workflows,0.2206
+country,Unknown,Unknown,5051,CI/CD,0.2108
+country,Unknown,Unknown,5051,Observability / monitoring,0.1738
+country,Unknown,Unknown,5051,Machine learning fundamentals,0.157
+country,Unknown,Unknown,5051,Distributed systems,0.1467
+country,Unknown,Unknown,5051,Java,0.1053
+country,Unknown,Unknown,5051,SQL,0.1552
+country,Unknown,Unknown,5051,Kubernetes,0.1871
+country,Unknown,Unknown,5051,Docker,0.1758
+country,Unknown,Unknown,5051,Azure,0.1376
+country,Unknown,Unknown,5051,Financial services / banking domain,0.0895
+country,Unknown,Unknown,5051,System design / architecture,0.0865
+country,Unknown,Unknown,5051,GCP,0.1643
+country,Unknown,Unknown,5051,REST APIs,0.1239
+country,Unknown,Unknown,5051,C++,0.0853
+country,Unknown,Unknown,5051,Frontend (general),0.192
+country,Unknown,Unknown,5051,Linux,0.1974
+country,Unknown,Unknown,5051,TypeScript,0.1374
+country,Unknown,Unknown,5051,Go,0.1289
+country,Unknown,Unknown,5051,Data pipelines / ETL,0.1319
+country,Unknown,Unknown,5051,"SRE (SLOs, on-call)",0.1111
+country,Unknown,Unknown,5051,Full-stack,0.0826
+country,Unknown,Unknown,5051,Incident response / on-call,0.0871
+country,Unknown,Unknown,5051,React,0.0925
+country,Unknown,Unknown,5051,JavaScript,0.1109
+country,Unknown,Unknown,5051,DevOps,0.1008
+country,Unknown,Unknown,5051,Data structures & algorithms,0.0535
+country,Unknown,Unknown,5051,Git,0.1057
+country,Unknown,Unknown,5051,OOP / design patterns,0.098
+country,Unknown,Unknown,5051,Unit / integration testing,0.0649
+country,Unknown,Unknown,5051,Infrastructure as code,0.1449
+country,Unknown,Unknown,5051,Query optimization / performance tuning,0.0715
+country,Unknown,Unknown,5051,Terraform,0.1485
+country,Unknown,Unknown,5051,AI-assisted development,0.0768
+country,Unknown,Unknown,5051,Microservices,0.0576
+country,Unknown,Unknown,5051,LLM evaluation,0.0412
+country,IN,IN,3295,Python,0.4273
+country,IN,IN,3295,AWS,0.3466
+country,IN,IN,3295,Cloud (unspecified),0.3542
+country,IN,IN,3295,LLMs / GenAI (general),0.2835
+country,IN,IN,3295,AI agents / agentic workflows,0.2516
+country,IN,IN,3295,CI/CD,0.3311
+country,IN,IN,3295,Observability / monitoring,0.2558
+country,IN,IN,3295,Machine learning fundamentals,0.2033
+country,IN,IN,3295,Distributed systems,0.248
+country,IN,IN,3295,Java,0.3123
+country,IN,IN,3295,SQL,0.2789
+country,IN,IN,3295,Kubernetes,0.2167
+country,IN,IN,3295,Docker,0.2303
+country,IN,IN,3295,Azure,0.2297
+country,IN,IN,3295,Financial services / banking domain,0.1751
+country,IN,IN,3295,System design / architecture,0.2182
+country,IN,IN,3295,GCP,0.1797
+country,IN,IN,3295,REST APIs,0.2215
+country,IN,IN,3295,C++,0.0929
+country,IN,IN,3295,Frontend (general),0.119
+country,IN,IN,3295,Linux,0.1375
+country,IN,IN,3295,TypeScript,0.0971
+country,IN,IN,3295,Go,0.105
+country,IN,IN,3295,Data pipelines / ETL,0.1378
+country,IN,IN,3295,"SRE (SLOs, on-call)",0.1451
+country,IN,IN,3295,Full-stack,0.1102
+country,IN,IN,3295,Incident response / on-call,0.1296
+country,IN,IN,3295,React,0.1199
+country,IN,IN,3295,JavaScript,0.1205
+country,IN,IN,3295,DevOps,0.1527
+country,IN,IN,3295,Data structures & algorithms,0.1162
+country,IN,IN,3295,Git,0.1487
+country,IN,IN,3295,OOP / design patterns,0.1718
+country,IN,IN,3295,Unit / integration testing,0.1803
+country,IN,IN,3295,Infrastructure as code,0.1041
+country,IN,IN,3295,Query optimization / performance tuning,0.1445
+country,IN,IN,3295,Terraform,0.1005
+country,IN,IN,3295,AI-assisted development,0.1071
+country,IN,IN,3295,Microservices,0.1615
+country,IN,IN,3295,LLM evaluation,0.0613
+country,GB,GB,3154,Python,0.4385
+country,GB,GB,3154,AWS,0.2403
+country,GB,GB,3154,Cloud (unspecified),0.2486
+country,GB,GB,3154,LLMs / GenAI (general),0.2467
+country,GB,GB,3154,AI agents / agentic workflows,0.2692
+country,GB,GB,3154,CI/CD,0.1991
+country,GB,GB,3154,Observability / monitoring,0.2112
+country,GB,GB,3154,Machine learning fundamentals,0.1997
+country,GB,GB,3154,Distributed systems,0.1763
+country,GB,GB,3154,Java,0.1297
+country,GB,GB,3154,SQL,0.1506
+country,GB,GB,3154,Kubernetes,0.1588
+country,GB,GB,3154,Docker,0.1569
+country,GB,GB,3154,Azure,0.1119
+country,GB,GB,3154,Financial services / banking domain,0.2013
+country,GB,GB,3154,System design / architecture,0.1062
+country,GB,GB,3154,GCP,0.1195
+country,GB,GB,3154,REST APIs,0.0938
+country,GB,GB,3154,C++,0.1186
+country,GB,GB,3154,Frontend (general),0.1135
+country,GB,GB,3154,Linux,0.0989
+country,GB,GB,3154,TypeScript,0.1306
+country,GB,GB,3154,Go,0.1091
+country,GB,GB,3154,Data pipelines / ETL,0.0919
+country,GB,GB,3154,"SRE (SLOs, on-call)",0.111
+country,GB,GB,3154,Full-stack,0.09
+country,GB,GB,3154,Incident response / on-call,0.0945
+country,GB,GB,3154,React,0.0996
+country,GB,GB,3154,JavaScript,0.0691
+country,GB,GB,3154,DevOps,0.0808
+country,GB,GB,3154,Data structures & algorithms,0.0932
+country,GB,GB,3154,Git,0.0739
+country,GB,GB,3154,OOP / design patterns,0.0628
+country,GB,GB,3154,Unit / integration testing,0.0717
+country,GB,GB,3154,Infrastructure as code,0.085
+country,GB,GB,3154,Query optimization / performance tuning,0.059
+country,GB,GB,3154,Terraform,0.0834
+country,GB,GB,3154,AI-assisted development,0.085
+country,GB,GB,3154,Microservices,0.058
+country,GB,GB,3154,LLM evaluation,0.0824
+country,DE,DE,1949,Python,0.3597
+country,DE,DE,1949,AWS,0.1986
+country,DE,DE,1949,Cloud (unspecified),0.1601
+country,DE,DE,1949,LLMs / GenAI (general),0.2473
+country,DE,DE,1949,AI agents / agentic workflows,0.2155
+country,DE,DE,1949,CI/CD,0.1862
+country,DE,DE,1949,Observability / monitoring,0.1575
+country,DE,DE,1949,Machine learning fundamentals,0.118
+country,DE,DE,1949,Distributed systems,0.1503
+country,DE,DE,1949,Java,0.1108
+country,DE,DE,1949,SQL,0.1508
+country,DE,DE,1949,Kubernetes,0.1385
+country,DE,DE,1949,Docker,0.1534
+country,DE,DE,1949,Azure,0.1365
+country,DE,DE,1949,Financial services / banking domain,0.1062
+country,DE,DE,1949,System design / architecture,0.077
+country,DE,DE,1949,GCP,0.1088
+country,DE,DE,1949,REST APIs,0.1195
+country,DE,DE,1949,C++,0.0836
+country,DE,DE,1949,Frontend (general),0.1452
+country,DE,DE,1949,Linux,0.1175
+country,DE,DE,1949,TypeScript,0.1565
+country,DE,DE,1949,Go,0.0857
+country,DE,DE,1949,Data pipelines / ETL,0.0795
+country,DE,DE,1949,"SRE (SLOs, on-call)",0.0682
+country,DE,DE,1949,Full-stack,0.1062
+country,DE,DE,1949,Incident response / on-call,0.0585
+country,DE,DE,1949,React,0.1062
+country,DE,DE,1949,JavaScript,0.0744
+country,DE,DE,1949,DevOps,0.0934
+country,DE,DE,1949,Data structures & algorithms,0.06
+country,DE,DE,1949,Git,0.0841
+country,DE,DE,1949,OOP / design patterns,0.038
+country,DE,DE,1949,Unit / integration testing,0.0508
+country,DE,DE,1949,Infrastructure as code,0.0759
+country,DE,DE,1949,Query optimization / performance tuning,0.0477
+country,DE,DE,1949,Terraform,0.0816
+country,DE,DE,1949,AI-assisted development,0.0657
+country,DE,DE,1949,Microservices,0.0416
+country,DE,DE,1949,LLM evaluation,0.0616
+country,CA,CA,1754,Python,0.4384
+country,CA,CA,1754,AWS,0.3432
+country,CA,CA,1754,Cloud (unspecified),0.2799
+country,CA,CA,1754,LLMs / GenAI (general),0.3079
+country,CA,CA,1754,AI agents / agentic workflows,0.3255
+country,CA,CA,1754,CI/CD,0.2896
+country,CA,CA,1754,Observability / monitoring,0.2668
+country,CA,CA,1754,Machine learning fundamentals,0.2161
+country,CA,CA,1754,Distributed systems,0.2412
+country,CA,CA,1754,Java,0.1956
+country,CA,CA,1754,SQL,0.1938
+country,CA,CA,1754,Kubernetes,0.2189
+country,CA,CA,1754,Docker,0.1961
+country,CA,CA,1754,Azure,0.1802
+country,CA,CA,1754,Financial services / banking domain,0.138
+country,CA,CA,1754,System design / architecture,0.1568
+country,CA,CA,1754,GCP,0.1551
+country,CA,CA,1754,REST APIs,0.1688
+country,CA,CA,1754,C++,0.1129
+country,CA,CA,1754,Frontend (general),0.1517
+country,CA,CA,1754,Linux,0.0986
+country,CA,CA,1754,TypeScript,0.1813
+country,CA,CA,1754,Go,0.1642
+country,CA,CA,1754,Data pipelines / ETL,0.1152
+country,CA,CA,1754,"SRE (SLOs, on-call)",0.1796
+country,CA,CA,1754,Full-stack,0.1568
+country,CA,CA,1754,Incident response / on-call,0.1072
+country,CA,CA,1754,React,0.1648
+country,CA,CA,1754,JavaScript,0.1169
+country,CA,CA,1754,DevOps,0.1003
+country,CA,CA,1754,Data structures & algorithms,0.1026
+country,CA,CA,1754,Git,0.0975
+country,CA,CA,1754,OOP / design patterns,0.126
+country,CA,CA,1754,Unit / integration testing,0.1209
+country,CA,CA,1754,Infrastructure as code,0.0912
+country,CA,CA,1754,Query optimization / performance tuning,0.0992
+country,CA,CA,1754,Terraform,0.0935
+country,CA,CA,1754,AI-assisted development,0.1648
+country,CA,CA,1754,Microservices,0.0981
+country,CA,CA,1754,LLM evaluation,0.0924
+country,JP,JP,768,Python,0.3815
+country,JP,JP,768,AWS,0.3828
+country,JP,JP,768,Cloud (unspecified),0.263
+country,JP,JP,768,LLMs / GenAI (general),0.2526
+country,JP,JP,768,AI agents / agentic workflows,0.2383
+country,JP,JP,768,CI/CD,0.2448
+country,JP,JP,768,Observability / monitoring,0.2305
+country,JP,JP,768,Machine learning fundamentals,0.125
+country,JP,JP,768,Distributed systems,0.1589
+country,JP,JP,768,Java,0.1159
+country,JP,JP,768,SQL,0.1966
+country,JP,JP,768,Kubernetes,0.2357
+country,JP,JP,768,Docker,0.25
+country,JP,JP,768,Azure,0.2005
+country,JP,JP,768,Financial services / banking domain,0.1497
+country,JP,JP,768,System design / architecture,0.1367
+country,JP,JP,768,GCP,0.2552
+country,JP,JP,768,REST APIs,0.1328
+country,JP,JP,768,C++,0.1133
+country,JP,JP,768,Frontend (general),0.2148
+country,JP,JP,768,Linux,0.1602
+country,JP,JP,768,TypeScript,0.2044
+country,JP,JP,768,Go,0.1875
+country,JP,JP,768,Data pipelines / ETL,0.1094
+country,JP,JP,768,"SRE (SLOs, on-call)",0.1497
+country,JP,JP,768,Full-stack,0.1081
+country,JP,JP,768,Incident response / on-call,0.1107
+country,JP,JP,768,React,0.1667
+country,JP,JP,768,JavaScript,0.0716
+country,JP,JP,768,DevOps,0.1263
+country,JP,JP,768,Data structures & algorithms,0.1211
+country,JP,JP,768,Git,0.0977
+country,JP,JP,768,OOP / design patterns,0.0664
+country,JP,JP,768,Unit / integration testing,0.0703
+country,JP,JP,768,Infrastructure as code,0.1094
+country,JP,JP,768,Query optimization / performance tuning,0.0742
+country,JP,JP,768,Terraform,0.1654
+country,JP,JP,768,AI-assisted development,0.0781
+country,JP,JP,768,Microservices,0.0898
+country,JP,JP,768,LLM evaluation,0.0677
+country,FR,FR,755,Python,0.3854
+country,FR,FR,755,AWS,0.2212
+country,FR,FR,755,Cloud (unspecified),0.1629
+country,FR,FR,755,LLMs / GenAI (general),0.3033
+country,FR,FR,755,AI agents / agentic workflows,0.257
+country,FR,FR,755,CI/CD,0.1934
+country,FR,FR,755,Observability / monitoring,0.1669
+country,FR,FR,755,Machine learning fundamentals,0.1563
+country,FR,FR,755,Distributed systems,0.0887
+country,FR,FR,755,Java,0.0781
+country,FR,FR,755,SQL,0.1788
+country,FR,FR,755,Kubernetes,0.1894
+country,FR,FR,755,Docker,0.151
+country,FR,FR,755,Azure,0.1033
+country,FR,FR,755,Financial services / banking domain,0.0596
+country,FR,FR,755,System design / architecture,0.0675
+country,FR,FR,755,GCP,0.1325
+country,FR,FR,755,REST APIs,0.0715
+country,FR,FR,755,C++,0.0623
+country,FR,FR,755,Frontend (general),0.0993
+country,FR,FR,755,Linux,0.1099
+country,FR,FR,755,TypeScript,0.1325
+country,FR,FR,755,Go,0.0954
+country,FR,FR,755,Data pipelines / ETL,0.098
+country,FR,FR,755,"SRE (SLOs, on-call)",0.0808
+country,FR,FR,755,Full-stack,0.106
+country,FR,FR,755,Incident response / on-call,0.0649
+country,FR,FR,755,React,0.0821
+country,FR,FR,755,JavaScript,0.0517
+country,FR,FR,755,DevOps,0.0927
+country,FR,FR,755,Data structures & algorithms,0.0503
+country,FR,FR,755,Git,0.0781
+country,FR,FR,755,OOP / design patterns,0.0437
+country,FR,FR,755,Unit / integration testing,0.0636
+country,FR,FR,755,Infrastructure as code,0.0768
+country,FR,FR,755,Query optimization / performance tuning,0.0371
+country,FR,FR,755,Terraform,0.1099
+country,FR,FR,755,AI-assisted development,0.0689
+country,FR,FR,755,Microservices,0.0358
+country,FR,FR,755,LLM evaluation,0.057
+country,CN,CN,709,Python,0.1834
+country,CN,CN,709,AWS,0.0987
+country,CN,CN,709,Cloud (unspecified),0.1439
+country,CN,CN,709,LLMs / GenAI (general),0.1932
+country,CN,CN,709,AI agents / agentic workflows,0.0889
+country,CN,CN,709,CI/CD,0.0874
+country,CN,CN,709,Observability / monitoring,0.0776
+country,CN,CN,709,Machine learning fundamentals,0.1481
+country,CN,CN,709,Distributed systems,0.1326
+country,CN,CN,709,Java,0.1157
+country,CN,CN,709,SQL,0.0931
+country,CN,CN,709,Kubernetes,0.0635
+country,CN,CN,709,Docker,0.0818
+country,CN,CN,709,Azure,0.0691
+country,CN,CN,709,Financial services / banking domain,0.1044
+country,CN,CN,709,System design / architecture,0.0832
+country,CN,CN,709,GCP,0.0282
+country,CN,CN,709,REST APIs,0.055
+country,CN,CN,709,C++,0.0818
+country,CN,CN,709,Frontend (general),0.0564
+country,CN,CN,709,Linux,0.0846
+country,CN,CN,709,TypeScript,0.031
+country,CN,CN,709,Go,0.0324
+country,CN,CN,709,Data pipelines / ETL,0.0367
+country,CN,CN,709,"SRE (SLOs, on-call)",0.1001
+country,CN,CN,709,Full-stack,0.0762
+country,CN,CN,709,Incident response / on-call,0.0381
+country,CN,CN,709,React,0.055
+country,CN,CN,709,JavaScript,0.0733
+country,CN,CN,709,DevOps,0.0663
+country,CN,CN,709,Data structures & algorithms,0.0677
+country,CN,CN,709,Git,0.0437
+country,CN,CN,709,OOP / design patterns,0.0324
+country,CN,CN,709,Unit / integration testing,0.0592
+country,CN,CN,709,Infrastructure as code,0.0099
+country,CN,CN,709,Query optimization / performance tuning,0.0635
+country,CN,CN,709,Terraform,0.0099
+country,CN,CN,709,AI-assisted development,0.0268
+country,CN,CN,709,Microservices,0.0522
+country,CN,CN,709,LLM evaluation,0.0339
+sector,ai,AI labs & AI-first,8098,Python,0.4616
+sector,ai,AI labs & AI-first,8098,AWS,0.1908
+sector,ai,AI labs & AI-first,8098,Cloud (unspecified),0.2394
+sector,ai,AI labs & AI-first,8098,LLMs / GenAI (general),0.3174
+sector,ai,AI labs & AI-first,8098,AI agents / agentic workflows,0.3375
+sector,ai,AI labs & AI-first,8098,CI/CD,0.1492
+sector,ai,AI labs & AI-first,8098,Observability / monitoring,0.1905
+sector,ai,AI labs & AI-first,8098,Machine learning fundamentals,0.223
+sector,ai,AI labs & AI-first,8098,Distributed systems,0.1935
+sector,ai,AI labs & AI-first,8098,Java,0.0622
+sector,ai,AI labs & AI-first,8098,SQL,0.1142
+sector,ai,AI labs & AI-first,8098,Kubernetes,0.1581
+sector,ai,AI labs & AI-first,8098,Docker,0.1289
+sector,ai,AI labs & AI-first,8098,Azure,0.1204
+sector,ai,AI labs & AI-first,8098,Financial services / banking domain,0.0963
+sector,ai,AI labs & AI-first,8098,System design / architecture,0.091
+sector,ai,AI labs & AI-first,8098,GCP,0.1666
+sector,ai,AI labs & AI-first,8098,REST APIs,0.0855
+sector,ai,AI labs & AI-first,8098,C++,0.1225
+sector,ai,AI labs & AI-first,8098,Frontend (general),0.183
+sector,ai,AI labs & AI-first,8098,Linux,0.1303
+sector,ai,AI labs & AI-first,8098,TypeScript,0.1431
+sector,ai,AI labs & AI-first,8098,Go,0.121
+sector,ai,AI labs & AI-first,8098,Data pipelines / ETL,0.1393
+sector,ai,AI labs & AI-first,8098,"SRE (SLOs, on-call)",0.0962
+sector,ai,AI labs & AI-first,8098,Full-stack,0.1168
+sector,ai,AI labs & AI-first,8098,Incident response / on-call,0.0847
+sector,ai,AI labs & AI-first,8098,React,0.0895
+sector,ai,AI labs & AI-first,8098,JavaScript,0.0773
+sector,ai,AI labs & AI-first,8098,DevOps,0.0415
+sector,ai,AI labs & AI-first,8098,Data structures & algorithms,0.0766
+sector,ai,AI labs & AI-first,8098,Git,0.0526
+sector,ai,AI labs & AI-first,8098,OOP / design patterns,0.0836
+sector,ai,AI labs & AI-first,8098,Unit / integration testing,0.0475
+sector,ai,AI labs & AI-first,8098,Infrastructure as code,0.0998
+sector,ai,AI labs & AI-first,8098,Query optimization / performance tuning,0.0752
+sector,ai,AI labs & AI-first,8098,Terraform,0.0999
+sector,ai,AI labs & AI-first,8098,AI-assisted development,0.07
+sector,ai,AI labs & AI-first,8098,Microservices,0.0273
+sector,ai,AI labs & AI-first,8098,LLM evaluation,0.1219
+sector,crypto,Crypto & Web3,1196,Python,0.3721
+sector,crypto,Crypto & Web3,1196,AWS,0.2074
+sector,crypto,Crypto & Web3,1196,Cloud (unspecified),0.1747
+sector,crypto,Crypto & Web3,1196,LLMs / GenAI (general),0.2818
+sector,crypto,Crypto & Web3,1196,AI agents / agentic workflows,0.2266
+sector,crypto,Crypto & Web3,1196,CI/CD,0.2132
+sector,crypto,Crypto & Web3,1196,Observability / monitoring,0.2216
+sector,crypto,Crypto & Web3,1196,Machine learning fundamentals,0.1204
+sector,crypto,Crypto & Web3,1196,Distributed systems,0.2216
+sector,crypto,Crypto & Web3,1196,Java,0.1681
+sector,crypto,Crypto & Web3,1196,SQL,0.1881
+sector,crypto,Crypto & Web3,1196,Kubernetes,0.158
+sector,crypto,Crypto & Web3,1196,Docker,0.1196
+sector,crypto,Crypto & Web3,1196,Azure,0.0577
+sector,crypto,Crypto & Web3,1196,Financial services / banking domain,0.4013
+sector,crypto,Crypto & Web3,1196,System design / architecture,0.1263
+sector,crypto,Crypto & Web3,1196,GCP,0.1062
+sector,crypto,Crypto & Web3,1196,REST APIs,0.1388
+sector,crypto,Crypto & Web3,1196,C++,0.1062
+sector,crypto,Crypto & Web3,1196,Frontend (general),0.1079
+sector,crypto,Crypto & Web3,1196,Linux,0.1196
+sector,crypto,Crypto & Web3,1196,TypeScript,0.1472
+sector,crypto,Crypto & Web3,1196,Go,0.1747
+sector,crypto,Crypto & Web3,1196,Data pipelines / ETL,0.1145
+sector,crypto,Crypto & Web3,1196,"SRE (SLOs, on-call)",0.1773
+sector,crypto,Crypto & Web3,1196,Full-stack,0.0769
+sector,crypto,Crypto & Web3,1196,Incident response / on-call,0.1446
+sector,crypto,Crypto & Web3,1196,React,0.1095
+sector,crypto,Crypto & Web3,1196,JavaScript,0.087
+sector,crypto,Crypto & Web3,1196,DevOps,0.0987
+sector,crypto,Crypto & Web3,1196,Data structures & algorithms,0.0853
+sector,crypto,Crypto & Web3,1196,Git,0.0694
+sector,crypto,Crypto & Web3,1196,OOP / design patterns,0.0493
+sector,crypto,Crypto & Web3,1196,Unit / integration testing,0.0895
+sector,crypto,Crypto & Web3,1196,Infrastructure as code,0.0769
+sector,crypto,Crypto & Web3,1196,Query optimization / performance tuning,0.1614
+sector,crypto,Crypto & Web3,1196,Terraform,0.0861
+sector,crypto,Crypto & Web3,1196,AI-assisted development,0.1246
+sector,crypto,Crypto & Web3,1196,Microservices,0.0928
+sector,crypto,Crypto & Web3,1196,LLM evaluation,0.0669
+sector,fintech,Fintech & finance,9218,Python,0.4297
+sector,fintech,Fintech & finance,9218,AWS,0.2835
+sector,fintech,Fintech & finance,9218,Cloud (unspecified),0.2659
+sector,fintech,Fintech & finance,9218,LLMs / GenAI (general),0.2482
+sector,fintech,Fintech & finance,9218,AI agents / agentic workflows,0.1891
+sector,fintech,Fintech & finance,9218,CI/CD,0.2793
+sector,fintech,Fintech & finance,9218,Observability / monitoring,0.2611
+sector,fintech,Fintech & finance,9218,Machine learning fundamentals,0.1601
+sector,fintech,Fintech & finance,9218,Distributed systems,0.2273
+sector,fintech,Fintech & finance,9218,Java,0.2451
+sector,fintech,Fintech & finance,9218,SQL,0.2567
+sector,fintech,Fintech & finance,9218,Kubernetes,0.1977
+sector,fintech,Fintech & finance,9218,Docker,0.19
+sector,fintech,Fintech & finance,9218,Azure,0.1521
+sector,fintech,Fintech & finance,9218,Financial services / banking domain,0.5404
+sector,fintech,Fintech & finance,9218,System design / architecture,0.1591
+sector,fintech,Fintech & finance,9218,GCP,0.1302
+sector,fintech,Fintech & finance,9218,REST APIs,0.1793
+sector,fintech,Fintech & finance,9218,C++,0.0643
+sector,fintech,Fintech & finance,9218,Frontend (general),0.1462
+sector,fintech,Fintech & finance,9218,Linux,0.1059
+sector,fintech,Fintech & finance,9218,TypeScript,0.1178
+sector,fintech,Fintech & finance,9218,Go,0.1049
+sector,fintech,Fintech & finance,9218,Data pipelines / ETL,0.113
+sector,fintech,Fintech & finance,9218,"SRE (SLOs, on-call)",0.1057
+sector,fintech,Fintech & finance,9218,Full-stack,0.1334
+sector,fintech,Fintech & finance,9218,Incident response / on-call,0.1072
+sector,fintech,Fintech & finance,9218,React,0.1237
+sector,fintech,Fintech & finance,9218,JavaScript,0.1018
+sector,fintech,Fintech & finance,9218,DevOps,0.1256
+sector,fintech,Fintech & finance,9218,Data structures & algorithms,0.0855
+sector,fintech,Fintech & finance,9218,Git,0.1372
+sector,fintech,Fintech & finance,9218,OOP / design patterns,0.1031
+sector,fintech,Fintech & finance,9218,Unit / integration testing,0.1662
+sector,fintech,Fintech & finance,9218,Infrastructure as code,0.1005
+sector,fintech,Fintech & finance,9218,Query optimization / performance tuning,0.0995
+sector,fintech,Fintech & finance,9218,Terraform,0.0796
+sector,fintech,Fintech & finance,9218,AI-assisted development,0.0952
+sector,fintech,Fintech & finance,9218,Microservices,0.1369
+sector,fintech,Fintech & finance,9218,LLM evaluation,0.0868
+sector,tech,Other tech,18719,Python,0.3348
+sector,tech,Other tech,18719,AWS,0.2435
+sector,tech,Other tech,18719,Cloud (unspecified),0.2439
+sector,tech,Other tech,18719,LLMs / GenAI (general),0.2359
+sector,tech,Other tech,18719,AI agents / agentic workflows,0.2223
+sector,tech,Other tech,18719,CI/CD,0.1357
+sector,tech,Other tech,18719,Observability / monitoring,0.1762
+sector,tech,Other tech,18719,Machine learning fundamentals,0.2083
+sector,tech,Other tech,18719,Distributed systems,0.209
+sector,tech,Other tech,18719,Java,0.2099
+sector,tech,Other tech,18719,SQL,0.1067
+sector,tech,Other tech,18719,Kubernetes,0.1122
+sector,tech,Other tech,18719,Docker,0.1
+sector,tech,Other tech,18719,Azure,0.1072
+sector,tech,Other tech,18719,Financial services / banking domain,0.0269
+sector,tech,Other tech,18719,System design / architecture,0.1567
+sector,tech,Other tech,18719,GCP,0.0953
+sector,tech,Other tech,18719,REST APIs,0.0624
+sector,tech,Other tech,18719,C++,0.1938
+sector,tech,Other tech,18719,Frontend (general),0.0698
+sector,tech,Other tech,18719,Linux,0.1043
+sector,tech,Other tech,18719,TypeScript,0.0834
+sector,tech,Other tech,18719,Go,0.1421
+sector,tech,Other tech,18719,Data pipelines / ETL,0.0788
+sector,tech,Other tech,18719,"SRE (SLOs, on-call)",0.1292
+sector,tech,Other tech,18719,Full-stack,0.0681
+sector,tech,Other tech,18719,Incident response / on-call,0.0919
+sector,tech,Other tech,18719,React,0.0629
+sector,tech,Other tech,18719,JavaScript,0.0701
+sector,tech,Other tech,18719,DevOps,0.0592
+sector,tech,Other tech,18719,Data structures & algorithms,0.1258
+sector,tech,Other tech,18719,Git,0.0418
+sector,tech,Other tech,18719,OOP / design patterns,0.1216
+sector,tech,Other tech,18719,Unit / integration testing,0.0426
+sector,tech,Other tech,18719,Infrastructure as code,0.0549
+sector,tech,Other tech,18719,Query optimization / performance tuning,0.071
+sector,tech,Other tech,18719,Terraform,0.0485
+sector,tech,Other tech,18719,AI-assisted development,0.0613
+sector,tech,Other tech,18719,Microservices,0.0528
+sector,tech,Other tech,18719,LLM evaluation,0.051
+sector,other,Everything else,20638,Python,0.3529
+sector,other,Everything else,20638,AWS,0.2437
+sector,other,Everything else,20638,Cloud (unspecified),0.226
+sector,other,Everything else,20638,LLMs / GenAI (general),0.1931
+sector,other,Everything else,20638,AI agents / agentic workflows,0.1781
+sector,other,Everything else,20638,CI/CD,0.2329
+sector,other,Everything else,20638,Observability / monitoring,0.1724
+sector,other,Everything else,20638,Machine learning fundamentals,0.135
+sector,other,Everything else,20638,Distributed systems,0.1078
+sector,other,Everything else,20638,Java,0.1314
+sector,other,Everything else,20638,SQL,0.1975
+sector,other,Everything else,20638,Kubernetes,0.1613
+sector,other,Everything else,20638,Docker,0.1818
+sector,other,Everything else,20638,Azure,0.1661
+sector,other,Everything else,20638,Financial services / banking domain,0.0454
+sector,other,Everything else,20638,System design / architecture,0.0893
+sector,other,Everything else,20638,GCP,0.1265
+sector,other,Everything else,20638,REST APIs,0.1614
+sector,other,Everything else,20638,C++,0.0718
+sector,other,Everything else,20638,Frontend (general),0.1144
+sector,other,Everything else,20638,Linux,0.1186
+sector,other,Everything else,20638,TypeScript,0.1236
+sector,other,Everything else,20638,Go,0.075
+sector,other,Everything else,20638,Data pipelines / ETL,0.1138
+sector,other,Everything else,20638,"SRE (SLOs, on-call)",0.0733
+sector,other,Everything else,20638,Full-stack,0.1029
+sector,other,Everything else,20638,Incident response / on-call,0.0873
+sector,other,Everything else,20638,React,0.1023
+sector,other,Everything else,20638,JavaScript,0.1066
+sector,other,Everything else,20638,DevOps,0.1166
+sector,other,Everything else,20638,Data structures & algorithms,0.0606
+sector,other,Everything else,20638,Git,0.1241
+sector,other,Everything else,20638,OOP / design patterns,0.0558
+sector,other,Everything else,20638,Unit / integration testing,0.0936
+sector,other,Everything else,20638,Infrastructure as code,0.0856
+sector,other,Everything else,20638,Query optimization / performance tuning,0.0708
+sector,other,Everything else,20638,Terraform,0.0902
+sector,other,Everything else,20638,AI-assisted development,0.0784
+sector,other,Everything else,20638,Microservices,0.0708
+sector,other,Everything else,20638,LLM evaluation,0.0548

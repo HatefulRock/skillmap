@@ -1,73 +1,73 @@
 role_family,skill,share,share_elsewhere,lift
-fde,Pre-sales / solution architecture / PoCs,0.487,0.025,19.82
-fde,Excel / spreadsheets,0.108,0.031,3.53
-fde,Databricks,0.119,0.035,3.42
-fde,RAG,0.11,0.049,2.24
-fde,Azure,0.23,0.122,1.89
-fde,GCP,0.198,0.116,1.71
-fde,Cloud (unspecified),0.355,0.225,1.57
-fde,JavaScript,0.128,0.084,1.52
-ai_ml,PyTorch,0.15,0.012,12.47
-ai_ml,Deep learning,0.13,0.013,10.4
-ai_ml,Fine-tuning,0.106,0.012,8.79
-ai_ml,LLM evaluation,0.215,0.028,7.64
-ai_ml,MLOps / LLMOps,0.123,0.023,5.45
-ai_ml,RAG,0.143,0.03,4.81
-ai_ml,Machine learning fundamentals,0.464,0.1,4.66
-ai_ml,Prompt engineering,0.109,0.024,4.53
-data,dbt,0.211,0.009,22.98
-data,Redshift,0.1,0.005,19.23
-data,Airflow,0.22,0.013,17.42
-data,Tableau,0.14,0.009,15.05
-data,"ETL tools (Informatica, SSIS, Talend)",0.104,0.007,14.32
-data,BI (general),0.303,0.022,13.45
-data,Power BI,0.134,0.01,13.41
-data,Data modeling / warehousing,0.45,0.041,11.11
-backend,C#,0.128,0.029,4.46
-backend,Concurrency / multithreading,0.112,0.027,4.18
-backend,Full-stack,0.217,0.057,3.81
-backend,Microservices,0.152,0.041,3.69
-backend,OOP / design patterns,0.193,0.055,3.54
-backend,Event-driven architecture,0.1,0.029,3.4
-backend,PostgreSQL,0.135,0.041,3.33
-backend,Java,0.347,0.107,3.25
-frontend,Android,0.478,0.021,22.89
-frontend,iOS,0.472,0.022,21.76
-frontend,Kotlin,0.407,0.019,20.89
-frontend,Stripe,0.251,0.015,17.07
-frontend,Swift,0.132,0.009,15.48
-frontend,Speech (ASR / TTS),0.253,0.017,14.8
-frontend,"Other clouds (IBM, Alibaba, DigitalOcean)",0.253,0.026,9.86
-frontend,"Java ecosystem (Hibernate, Spring, JUnit)",0.281,0.031,9.13
-infra,Vulnerability management,0.116,0.006,18.16
-infra,Security operations (SOC / incident response),0.139,0.011,12.4
-infra,Threat detection / intelligence,0.149,0.013,11.07
-infra,"Cloud security posture (Wiz, CSPM)",0.115,0.015,7.57
-infra,Application security (AppSec),0.113,0.015,7.4
-infra,IAM,0.127,0.023,5.55
-infra,TLS / PKI / certificates,0.136,0.026,5.27
-infra,Incident response / on-call,0.285,0.063,4.49
-quant,Trading / quant / markets,0.857,0.022,38.78
-quant,Risk modelling,0.337,0.038,8.97
-quant,Statistics,0.508,0.063,8.01
-quant,Time series / forecasting,0.151,0.026,5.74
-quant,C++,0.46,0.119,3.86
-quant,Crypto / Web3 / blockchain,0.102,0.027,3.79
-quant,Cost / latency optimization,0.203,0.059,3.47
-quant,Data structures & algorithms,0.205,0.09,2.28
-trading_biz,Trading / quant / markets,0.761,0.027,28.6
-trading_biz,Crypto / Web3 / blockchain,0.245,0.026,9.35
-trading_biz,Risk modelling,0.337,0.039,8.65
-trading_biz,Financial services / banking domain,0.556,0.13,4.27
-trading_biz,Excel / spreadsheets,0.127,0.037,3.42
-trading_biz,Statistics,0.124,0.068,1.82
-trading_biz,SQL,0.161,0.159,1.02
-trading_biz,Python,0.251,0.375,0.67
-other_eng,ASIC / RTL design,0.105,0.005,22.32
-other_eng,Linux,0.131,0.109,1.19
-other_eng,Python,0.268,0.401,0.67
-other_eng,CI/CD,0.129,0.208,0.62
-other_eng,SQL,0.101,0.173,0.58
-other_eng,Observability / monitoring,0.12,0.208,0.58
-other_eng,Distributed systems,0.11,0.195,0.56
-other_eng,Cloud (unspecified),0.14,0.262,0.53
+fde,Pre-sales / solution architecture / PoCs,0.49,0.025,19.91
+fde,Excel / spreadsheets,0.103,0.031,3.29
+fde,Databricks,0.117,0.036,3.19
+fde,RAG,0.113,0.05,2.24
+fde,Azure,0.229,0.127,1.81
+fde,GCP,0.192,0.115,1.67
+fde,Cloud (unspecified),0.348,0.228,1.52
+fde,JavaScript,0.126,0.086,1.47
+ai_ml,PyTorch,0.147,0.012,12.23
+ai_ml,Deep learning,0.124,0.013,9.84
+ai_ml,Fine-tuning,0.104,0.012,8.93
+ai_ml,LLM evaluation,0.211,0.027,7.75
+ai_ml,MLOps / LLMOps,0.121,0.022,5.47
+ai_ml,RAG,0.146,0.03,4.82
+ai_ml,Prompt engineering,0.113,0.024,4.71
+ai_ml,Machine learning fundamentals,0.447,0.097,4.62
+data,dbt,0.224,0.01,22.81
+data,Redshift,0.102,0.005,20.06
+data,Airflow,0.216,0.013,17.18
+data,"ETL tools (Informatica, SSIS, Talend)",0.119,0.008,15.7
+data,Tableau,0.139,0.009,14.58
+data,BI (general),0.316,0.023,13.57
+data,Power BI,0.145,0.011,13.57
+data,Data modeling / warehousing,0.463,0.041,11.26
+backend,C#,0.13,0.029,4.45
+backend,Concurrency / multithreading,0.107,0.027,3.98
+backend,Full-stack,0.218,0.058,3.8
+backend,Microservices,0.154,0.042,3.71
+backend,OOP / design patterns,0.191,0.054,3.55
+backend,PostgreSQL,0.139,0.042,3.33
+backend,Event-driven architecture,0.102,0.031,3.3
+backend,Java,0.344,0.106,3.24
+frontend,Android,0.458,0.021,21.79
+frontend,iOS,0.451,0.021,21.56
+frontend,Kotlin,0.387,0.02,19.07
+frontend,Stripe,0.227,0.013,17.03
+frontend,Swift,0.136,0.009,15.84
+frontend,Speech (ASR / TTS),0.228,0.016,14.36
+frontend,"Other clouds (IBM, Alibaba, DigitalOcean)",0.228,0.024,9.38
+frontend,Redux / state management,0.114,0.014,8.17
+infra,Vulnerability management,0.118,0.007,17.86
+infra,Security operations (SOC / incident response),0.14,0.011,12.68
+infra,Threat detection / intelligence,0.147,0.013,11.21
+infra,"Cloud security posture (Wiz, CSPM)",0.115,0.015,7.78
+infra,Application security (AppSec),0.114,0.015,7.34
+infra,Ansible,0.102,0.014,7.32
+infra,IAM,0.124,0.023,5.35
+infra,TLS / PKI / certificates,0.132,0.026,5.11
+quant,Trading / quant / markets,0.836,0.021,39.99
+quant,Risk modelling,0.346,0.037,9.38
+quant,Statistics,0.488,0.063,7.76
+quant,Time series / forecasting,0.143,0.027,5.31
+quant,C++,0.434,0.114,3.79
+quant,Cost / latency optimization,0.195,0.056,3.46
+quant,Data structures & algorithms,0.193,0.087,2.21
+quant,Python,0.735,0.371,1.98
+trading_biz,Trading / quant / markets,0.742,0.025,29.66
+trading_biz,Risk modelling,0.345,0.038,9.0
+trading_biz,Crypto / Web3 / blockchain,0.227,0.025,8.91
+trading_biz,Financial services / banking domain,0.553,0.13,4.26
+trading_biz,Excel / spreadsheets,0.133,0.037,3.58
+trading_biz,Statistics,0.12,0.067,1.79
+trading_biz,SQL,0.159,0.166,0.96
+trading_biz,Python,0.245,0.376,0.65
+other_eng,Linux,0.13,0.11,1.18
+other_eng,Python,0.269,0.401,0.67
+other_eng,CI/CD,0.132,0.213,0.62
+other_eng,Observability / monitoring,0.124,0.208,0.6
+other_eng,Distributed systems,0.11,0.19,0.58
+other_eng,SQL,0.104,0.181,0.57
+other_eng,Cloud (unspecified),0.142,0.263,0.54
+other_eng,AI agents / agentic workflows,0.122,0.241,0.51

@@ -14,13 +14,13 @@ in that role family that ask for the skill, and the last column is my own rating
 ## This week
 
 <!-- weekly:start -->
-**Week of 2026-11-24**
+**Week of 2026-11-29**
 
-- 50,611 live tech postings in the last 30 days (+2,185 since 2026-11-23).
-- Biggest moves since last week: Other clouds (IBM, Alibaba, DigitalOcean) 3% (+1.5 pp), Stripe 2% (+1.4 pp), Frontend (general) 11% (+1.4 pp).
-- New on the radar: ATT (94 companies).
-- Median advertised pay in SG: SGD 90,000 a year, from 4,779 ads.
-- Median advertised pay in US: USD 200,000 a year (-1%), from 12,662 ads.
+- 57,869 live tech postings in the last 30 days (+7,258 since 2026-11-24).
+- Biggest moves since last week: SQL 17% (+0.7 pp), Machine learning fundamentals 17% (−0.6 pp), REST APIs 12% (+0.6 pp).
+- New on the radar: EMR (116 companies), ELT (114 companies), PowerPoint (114 companies).
+- Median advertised pay in SG: SGD 90,000 a year, from 5,909 ads.
+- Median advertised pay in US: USD 197,800 a year (-1%), from 13,810 ads.
 <!-- weekly:end -->
 
 [RSS](data/feed.xml) · [all notes](data/digest.json) · [CSV tables](data/csv/) · [JSON](data/skills-market.json)

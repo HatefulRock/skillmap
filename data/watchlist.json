@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-11-24T03:18:36Z",
- "generated": "2026-11-24",
+ "generated_at": "2026-11-30T01:47:06Z",
+ "generated": "2026-11-29",
  "targets": {
   "role_families": [
    "ai_ml",
@@ -33,7 +33,7 @@
    "titles": [
     "Software Engineer, AI Data",
     "Software Engineer, AI Data - Pasadena, CA, USA",
-    "Software Engineer, AI Data - Plano, TX, USA"
+    "Software Engineer, AI Data - Poznań, Poland"
    ]
   },
   {
@@ -41,8 +41,8 @@
    "ats": "greenhouse",
    "token": "affirm",
    "sector": "fintech",
-   "matching": 144,
-   "live_tech": 165,
+   "matching": 146,
+   "live_tech": 167,
    "skill_fit": 0.38,
    "countries": [
     "remote",
@@ -60,9 +60,9 @@
    "ats": "greenhouse",
    "token": "databricks",
    "sector": "ai",
-   "matching": 91,
-   "live_tech": 656,
-   "skill_fit": 0.29,
+   "matching": 94,
+   "live_tech": 677,
+   "skill_fit": 0.28,
    "countries": [
     "JP",
     "US",
@@ -70,8 +70,8 @@
    ],
    "titles": [
     "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-    "Solutions Architect - Communications, Media, Entertainment and Games",
-    "Delivery Solutions Architect"
+    "Delivery Solutions Architect",
+    "Solutions Architect"
    ]
   },
   {
@@ -79,56 +79,18 @@
    "ats": "ashby",
    "token": "clickhouse",
    "sector": "tech",
-   "matching": 79,
-   "live_tech": 166,
+   "matching": 81,
+   "live_tech": 169,
    "skill_fit": 0.4,
    "countries": [
     "US",
     "DE",
-    "NL"
+    "CA"
    ],
    "titles": [
     "Senior Software Engineer (Backend) - AI/ML",
-    "Senior Software Engineer (Typescript / Front-end) - AI/ML",
-    "Senior Full Stack Engineer - ClickStack"
-   ]
-  },
-  {
-   "company": "Coinbase",
-   "ats": "greenhouse",
-   "token": "coinbase",
-   "sector": "crypto",
-   "matching": 79,
-   "live_tech": 129,
-   "skill_fit": 0.4,
-   "countries": [
-    "US",
-    "CA",
-    "IN"
-   ],
-   "titles": [
-    "Senior Software Engineer",
-    "Senior Software Engineer - Data Platform",
-    "Senior Software Engineer, Backend (Retail DEX)"
-   ]
-  },
-  {
-   "company": "Reddit",
-   "ats": "greenhouse",
-   "token": "reddit",
-   "sector": "tech",
-   "matching": 74,
-   "live_tech": 102,
-   "skill_fit": 0.45,
-   "countries": [
-    "US",
-    "CA",
-    "GB"
-   ],
-   "titles": [
-    "Senior Machine Learning Engineer",
-    "Senior Software Engineer, Ads",
-    "Software Engineer, Ads"
+    "Senior Full Stack Engineer - ClickStack",
+    "Senior Software Engineer (Typescript / Front-end) - AI/ML"
    ]
   },
   {
@@ -136,8 +98,8 @@
    "ats": "greenhouse",
    "token": "samsara",
    "sector": "tech",
-   "matching": 74,
-   "live_tech": 114,
+   "matching": 79,
+   "live_tech": 120,
    "skill_fit": 0.41,
    "countries": [
     "remote",
@@ -151,17 +113,55 @@
    ]
   },
   {
+   "company": "Coinbase",
+   "ats": "greenhouse",
+   "token": "coinbase",
+   "sector": "crypto",
+   "matching": 79,
+   "live_tech": 133,
+   "skill_fit": 0.4,
+   "countries": [
+    "US",
+    "CA",
+    "IN"
+   ],
+   "titles": [
+    "Senior Software Engineer - Data Platform",
+    "Senior Software Engineer, Backend (Retail DEX)",
+    "Senior Machine Learning Engineer"
+   ]
+  },
+  {
+   "company": "Reddit",
+   "ats": "greenhouse",
+   "token": "reddit",
+   "sector": "tech",
+   "matching": 74,
+   "live_tech": 103,
+   "skill_fit": 0.45,
+   "countries": [
+    "US",
+    "CA",
+    "GB"
+   ],
+   "titles": [
+    "Senior Machine Learning Engineer",
+    "Staff Data Scientist, Marketing",
+    "Senior Software Engineer, Ads"
+   ]
+  },
+  {
    "company": "Grafana Labs",
    "ats": "greenhouse",
    "token": "grafanalabs",
    "sector": "tech",
-   "matching": 53,
-   "live_tech": 91,
+   "matching": 56,
+   "live_tech": 94,
    "skill_fit": 0.5,
    "countries": [
     "US",
     "CA",
-    "ES"
+    "GB"
    ],
    "titles": [
     "Manager, Solutions Engineering | NorBen | Remote",
@@ -170,12 +170,31 @@
    ]
   },
   {
+   "company": "OpenAI",
+   "ats": "ashby",
+   "token": "openai",
+   "sector": "ai",
+   "matching": 49,
+   "live_tech": 527,
+   "skill_fit": 0.6,
+   "countries": [
+    "JP",
+    "SG",
+    "US"
+   ],
+   "titles": [
+    "Applied AI Architect",
+    "Applied AI Engineer, Mid-Market Enterprise",
+    "Applied AI Engineer"
+   ]
+  },
+  {
    "company": "GitLab",
    "ats": "greenhouse",
    "token": "gitlab",
    "sector": "tech",
-   "matching": 58,
-   "live_tech": 123,
+   "matching": 60,
+   "live_tech": 127,
    "skill_fit": 0.38,
    "countries": [
     "CA",
@@ -185,7 +204,7 @@
    "titles": [
     "Senior Solutions Architect",
     "Senior Solutions Architect Operations Manager",
-    "Staff Solutions Architect, AI Subject Matter Expert"
+    "Backend Engineer (Ruby), Plan: Spec-Driven Development"
    ]
   },
   {
@@ -193,37 +212,36 @@
    "ats": "greenhouse",
    "token": "zscaler",
    "sector": "other",
-   "matching": 68,
-   "live_tech": 234,
-   "skill_fit": 0.25,
+   "matching": 71,
+   "live_tech": 246,
+   "skill_fit": 0.24,
    "countries": [
     "US",
     "JP",
     "remote"
    ],
    "titles": [
-    "Senior Sales Engineer - Major",
     "Senior Sales Engineer",
-    "Senior Sales Engineer - UK"
+    "Senior Sales Engineer - Major",
+    "Sales Engineer - UK"
    ]
   },
   {
-   "company": "OpenAI",
-   "ats": "ashby",
-   "token": "openai",
-   "sector": "ai",
-   "matching": 46,
-   "live_tech": 515,
-   "skill_fit": 0.6,
+   "company": "Agoda",
+   "ats": "greenhouse",
+   "token": "agoda",
+   "sector": "tech",
+   "matching": 53,
+   "live_tech": 75,
+   "skill_fit": 0.41,
    "countries": [
-    "JP",
-    "SG",
-    "US"
+    "TH",
+    "SG"
    ],
    "titles": [
-    "Applied AI Architect",
-    "Applied AI Engineer",
-    "Cyber AI Partner Director, Americas"
+    "Backend Lead Software Engineer (L5) — Bangkok Relocation Provided",
+    "Staff Software Engineer - Back End: Fast track 1-Day Program (27th November) (Bangkok Based, Relocation Provided)",
+    "Principal Software Engineer, Back End (Bangkok based, Relocation provided)"
    ]
   },
   {
@@ -231,8 +249,8 @@
    "ats": "greenhouse",
    "token": "okx",
    "sector": "crypto",
-   "matching": 53,
-   "live_tech": 178,
+   "matching": 54,
+   "live_tech": 181,
    "skill_fit": 0.38,
    "countries": [
     "HK",
@@ -240,9 +258,28 @@
     "MY"
    ],
    "titles": [
-    "Senior Risk Manager, Trading (AI-Augmented Operations)",
-    "Senior Product Director, AI & Agent",
-    "Principal/Senior Product Manager, AI and Agent"
+    "Principal/Senior Product Manager, AI and Agent",
+    "Product Manager / Director, AI Trading",
+    "Senior Product Director, AI & Agent"
+   ]
+  },
+  {
+   "company": "Airwallex",
+   "ats": "ashby",
+   "token": "airwallex",
+   "sector": "fintech",
+   "matching": 51,
+   "live_tech": 172,
+   "skill_fit": 0.34,
+   "countries": [
+    "SG",
+    "US",
+    "KR"
+   ],
+   "titles": [
+    "Senior Software Engineer, Risk",
+    "Staff Software Engineer, Ecosystem",
+    "Senior Backend Engineer, Stablecoin Platform"
    ]
   },
   {
@@ -259,82 +296,9 @@
     "remote"
    ],
    "titles": [
-    "Senior Data Scientist, Full Stack (Brazil)",
     "Senior Data Engineer, Graph Analytics",
-    "Senior Software Engineer, Data Infrastructure (RDBMS)"
-   ]
-  },
-  {
-   "company": "Agoda",
-   "ats": "greenhouse",
-   "token": "agoda",
-   "sector": "tech",
-   "matching": 47,
-   "live_tech": 67,
-   "skill_fit": 0.4,
-   "countries": [
-    "TH",
-    "SG"
-   ],
-   "titles": [
-    "Backend Lead Software Engineer (L5) — Bangkok Relocation Provided",
-    "Staff Software Engineer - Back End: Fast track 1-Day Program (27th November) (Bangkok Based, Relocation Provided)",
-    "Principal Software Engineer, Back End (Bangkok based, Relocation provided)"
-   ]
-  },
-  {
-   "company": "Stripe",
-   "ats": "greenhouse",
-   "token": "stripe",
-   "sector": "fintech",
-   "matching": 45,
-   "live_tech": 307,
-   "skill_fit": 0.38,
-   "countries": [
-    "US",
-    "SG",
-    "remote"
-   ],
-   "titles": [
-    "Forward Deployed AI Accelerator, Marketing",
-    "Technical Solutions Engineer",
-    "Software Engineer, New Grad"
-   ]
-  },
-  {
-   "company": "Airwallex",
-   "ats": "ashby",
-   "token": "airwallex",
-   "sector": "fintech",
-   "matching": 47,
-   "live_tech": 162,
-   "skill_fit": 0.34,
-   "countries": [
-    "SG",
-    "US",
-    "KR"
-   ],
-   "titles": [
-    "Senior Software Engineer, Risk",
-    "Staff AI Engineer",
-    "Software Engineer, Infrastructure AI"
-   ]
-  },
-  {
-   "company": "Pinterest",
-   "ats": "greenhouse",
-   "token": "pinterest",
-   "sector": "tech",
-   "matching": 42,
-   "live_tech": 92,
-   "skill_fit": 0.41,
-   "countries": [
-    "US"
-   ],
-   "titles": [
-    "Staff Machine Learning Engineer",
-    "Machine Learning Engineer, Core Engineering",
-    "Sr Software Engineer, EPD Ads"
+    "Senior Data Scientist, Knowledge Layer",
+    "Senior Software Engineer, Data Platform"
    ]
   },
   {
@@ -342,9 +306,9 @@
    "ats": "ashby",
    "token": "snowflake",
    "sector": "tech",
-   "matching": 41,
-   "live_tech": 243,
-   "skill_fit": 0.41,
+   "matching": 45,
+   "live_tech": 251,
+   "skill_fit": 0.42,
    "countries": [
     "US",
     "JP",
@@ -357,12 +321,48 @@
    ]
   },
   {
+   "company": "Stripe",
+   "ats": "greenhouse",
+   "token": "stripe",
+   "sector": "fintech",
+   "matching": 45,
+   "live_tech": 321,
+   "skill_fit": 0.39,
+   "countries": [
+    "US",
+    "SG",
+    "remote"
+   ],
+   "titles": [
+    "Forward Deployed AI Accelerator, Marketing",
+    "Technical Solutions Engineer",
+    "Software Engineer, New Grad"
+   ]
+  },
+  {
+   "company": "Pinterest",
+   "ats": "greenhouse",
+   "token": "pinterest",
+   "sector": "tech",
+   "matching": 42,
+   "live_tech": 93,
+   "skill_fit": 0.41,
+   "countries": [
+    "US"
+   ],
+   "titles": [
+    "Staff Machine Learning Engineer",
+    "Sr. Data Scientist, Performance Marketing",
+    "Sr. Manager, Machine Learning Engineering-Applied Research"
+   ]
+  },
+  {
    "company": "Temporal Technologies",
    "ats": "ashby",
    "token": "temporal",
    "sector": "tech",
-   "matching": 39,
-   "live_tech": 51,
+   "matching": 40,
+   "live_tech": 52,
    "skill_fit": 0.43,
    "countries": [
     "US",
@@ -380,8 +380,8 @@
    "ats": "greenhouse",
    "token": "appier",
    "sector": "ai",
-   "matching": 36,
-   "live_tech": 38,
+   "matching": 37,
+   "live_tech": 39,
    "skill_fit": 0.46,
    "countries": [
     "TW",
@@ -389,9 +389,28 @@
     "KR"
    ],
    "titles": [
-    "Data Scientist, Analytics",
     "Technical Solution Engineer (Greater China Region)",
-    "(Senior) Machine Learning Scientist (LLM & Agents)"
+    "(Senior) Machine Learning Scientist (LLM & Agents)",
+    "Senior Software Engineer, AI Engineering"
+   ]
+  },
+  {
+   "company": "Twilio",
+   "ats": "greenhouse",
+   "token": "twilio",
+   "sector": "tech",
+   "matching": 42,
+   "live_tech": 60,
+   "skill_fit": 0.34,
+   "countries": [
+    "remote",
+    "IN",
+    "CO"
+   ],
+   "titles": [
+    "Presales Engineer",
+    "Technical Account Manager",
+    "Technical Account Manager 3"
    ]
   },
   {
@@ -418,8 +437,8 @@
    "ats": "ashby",
    "token": "elevenlabs",
    "sector": "ai",
-   "matching": 31,
-   "live_tech": 45,
+   "matching": 32,
+   "live_tech": 47,
    "skill_fit": 0.56,
    "countries": [
     "GB",
@@ -445,8 +464,8 @@
    ],
    "titles": [
     "Senior Software Engineer, Unsecured Installments",
-    "Software Engineer, Upstart Bank",
-    "Principal Data Scientist"
+    "Principal Software Engineer, Capital Marketplace",
+    "Software Engineer II, Developer Platform"
    ]
   },
   {
@@ -455,7 +474,7 @@
    "token": "supabase",
    "sector": "tech",
    "matching": 30,
-   "live_tech": 58,
+   "live_tech": 61,
    "skill_fit": 0.55,
    "countries": [
     "remote",
@@ -469,31 +488,12 @@
    ]
   },
   {
-   "company": "Twilio",
-   "ats": "greenhouse",
-   "token": "twilio",
-   "sector": "tech",
-   "matching": 37,
-   "live_tech": 54,
-   "skill_fit": 0.33,
-   "countries": [
-    "remote",
-    "IN",
-    "CO"
-   ],
-   "titles": [
-    "Presales Engineer",
-    "Technical Account Manager 3",
-    "Staff Machine Learning Engineer"
-   ]
-  },
-  {
    "company": "Datadog",
    "ats": "greenhouse",
    "token": "datadog",
    "sector": "tech",
-   "matching": 34,
-   "live_tech": 129,
+   "matching": 37,
+   "live_tech": 133,
    "skill_fit": 0.34,
    "countries": [
     "US",
@@ -502,8 +502,8 @@
    ],
    "titles": [
     "Senior Security Sales Engineer",
-    "Enterprise Sales Engineer",
-    "Commercial & Mid-Market Sales Engineer"
+    "Senior Sales Engineer",
+    "Enterprise Sales Engineer"
    ]
   },
   {
@@ -511,8 +511,8 @@
    "ats": "greenhouse",
    "token": "instacart",
    "sector": "tech",
-   "matching": 29,
-   "live_tech": 37,
+   "matching": 32,
+   "live_tech": 40,
    "skill_fit": 0.46,
    "countries": [
     "US",
@@ -522,6 +522,25 @@
     "Senior Sales Engineer",
     "Senior Software Engineer II, Marketing Enablement & Technology",
     "Senior Product Designer II - Growth Systems & AI Workflows"
+   ]
+  },
+  {
+   "company": "Sezzle",
+   "ats": "greenhouse",
+   "token": "sezzle",
+   "sector": "fintech",
+   "matching": 30,
+   "live_tech": 131,
+   "skill_fit": 0.48,
+   "countries": [
+    "BR",
+    "CL",
+    "MX"
+   ],
+   "titles": [
+    "Solutions Engineer",
+    "Junior Software Engineer with Accounting Experience (Brazil)",
+    "Software Engineer II with Accounting Experience (Chile)"
    ]
   },
   {
@@ -535,12 +554,12 @@
    "countries": [
     "US",
     "JP",
-    "GB"
+    "SG"
    ],
    "titles": [
     "Forward Deployed Strategist",
     "Field Engineer",
-    "AI Deployment Manager, Scale"
+    "Forward Deployed Engineer"
    ]
   },
   {
@@ -557,9 +576,28 @@
     "GB"
    ],
    "titles": [
-    "Forward Deployed Engineer, Agentic Platform (Korea)",
     "Member of Technical Staff, Model Efficiency",
-    "Machine Learning Intern/Co-op  (Winter 2027)"
+    "Senior Director, Solutions Architecture, APAC",
+    "Forward Deployed Engineer, Agentic Platform (UK Public Sector)"
+   ]
+  },
+  {
+   "company": "Toast",
+   "ats": "greenhouse",
+   "token": "toast",
+   "sector": "other",
+   "matching": 27,
+   "live_tech": 86,
+   "skill_fit": 0.43,
+   "countries": [
+    "remote",
+    "CA",
+    "US"
+   ],
+   "titles": [
+    "Senior Software Engineer, Vision AI",
+    "Staff Machine Learning Engineer - Vision AI",
+    "Staff Software Engineer, Developer Experience"
    ]
   },
   {
@@ -568,55 +606,17 @@
    "token": "anthropic",
    "sector": "ai",
    "matching": 25,
-   "live_tech": 367,
+   "live_tech": 373,
    "skill_fit": 0.47,
    "countries": [
     "US",
-    "JP",
-    "KR"
+    "KR",
+    "JP"
    ],
    "titles": [
     "Applied AI Architects, Partner",
-    "Manager, Applied AI Architect",
-    "Applied AI Architect"
-   ]
-  },
-  {
-   "company": "Toast",
-   "ats": "greenhouse",
-   "token": "toast",
-   "sector": "other",
-   "matching": 25,
-   "live_tech": 81,
-   "skill_fit": 0.44,
-   "countries": [
-    "remote",
-    "CA",
-    "US"
-   ],
-   "titles": [
-    "Principal Machine Learning Engineer, Vision AI",
-    "Principal Software Engineer, International Integrations",
-    "Principal Software Engineer, Tech Lead"
-   ]
-  },
-  {
-   "company": "Sezzle",
-   "ats": "greenhouse",
-   "token": "sezzle",
-   "sector": "fintech",
-   "matching": 23,
-   "live_tech": 122,
-   "skill_fit": 0.49,
-   "countries": [
-    "BR",
-    "CL",
-    "MX"
-   ],
-   "titles": [
-    "Solutions Engineer",
-    "Junior Software Engineer with Accounting Experience (Brazil)",
-    "Software Engineer II with Accounting Experience (Chile)"
+    "Applied AI Architect",
+    "Manager, Applied AI Architect"
    ]
   },
   {
@@ -625,7 +625,7 @@
    "token": "sierra",
    "sector": "ai",
    "matching": 20,
-   "live_tech": 80,
+   "live_tech": 82,
    "skill_fit": 0.63,
    "countries": [
     "US",
@@ -651,46 +651,9 @@
     "VN"
    ],
    "titles": [
-    "Senior AI Engineer",
     "Data Engineer",
-    "AI Engineer"
-   ]
-  },
-  {
-   "company": "Spotify",
-   "ats": "lever",
-   "token": "spotify",
-   "sector": "tech",
-   "matching": 22,
-   "live_tech": 46,
-   "skill_fit": 0.44,
-   "countries": [
-    "US",
-    "GB",
-    "SE"
-   ],
-   "titles": [
-    "Senior Applied Research Scientist - Personalization",
-    "Machine Learning Engineering Manager II",
-    "Research Scientist - Generative Audio"
-   ]
-  },
-  {
-   "company": "SpaceXSI",
-   "ats": "greenhouse",
-   "token": "xai",
-   "sector": "other",
-   "matching": 23,
-   "live_tech": 137,
-   "skill_fit": 0.39,
-   "countries": [
-    "remote",
-    "JP"
-   ],
-   "titles": [
-    "AI Tutor, Math - Temporary",
-    "AI Tutor, Amharic - Temporary",
-    "AI Tutor, Applied Math - Temporary"
+    "AI Engineer",
+    "Lead AI Engineer"
    ]
   },
   {
@@ -698,8 +661,8 @@
    "ats": "greenhouse",
    "token": "airbnb",
    "sector": "tech",
-   "matching": 21,
-   "live_tech": 75,
+   "matching": 22,
+   "live_tech": 76,
    "skill_fit": 0.47,
    "countries": [
     "US",
@@ -713,12 +676,31 @@
    ]
   },
   {
+   "company": "Spotify",
+   "ats": "lever",
+   "token": "spotify",
+   "sector": "tech",
+   "matching": 22,
+   "live_tech": 50,
+   "skill_fit": 0.44,
+   "countries": [
+    "US",
+    "GB",
+    "SE"
+   ],
+   "titles": [
+    "Senior Applied Research Scientist - Personalization",
+    "Machine Learning Engineering Manager II",
+    "Research Scientist - Generative Audio"
+   ]
+  },
+  {
    "company": "Alpaca",
    "ats": "greenhouse",
    "token": "alpaca",
    "sector": "fintech",
-   "matching": 24,
-   "live_tech": 42,
+   "matching": 25,
+   "live_tech": 43,
    "skill_fit": 0.32,
    "countries": [
     "remote",
@@ -729,6 +711,43 @@
     "Senior Software Engineer - Clearing",
     "Senior Full-Stack Engineer - Alpaca Connect",
     "Senior Software Engineer, Quality Engineering"
+   ]
+  },
+  {
+   "company": "SpaceXSI",
+   "ats": "greenhouse",
+   "token": "xai",
+   "sector": "other",
+   "matching": 23,
+   "live_tech": 141,
+   "skill_fit": 0.39,
+   "countries": [
+    "remote",
+    "JP"
+   ],
+   "titles": [
+    "AI Tutor, Applied Math - Temporary",
+    "AI Tutor, Math - Temporary",
+    "AI Tutor, Amharic - Temporary"
+   ]
+  },
+  {
+   "company": "Veeam Software",
+   "ats": "greenhouse",
+   "token": "veeamsoftware",
+   "sector": "other",
+   "matching": 23,
+   "live_tech": 141,
+   "skill_fit": 0.38,
+   "countries": [
+    "US",
+    "SG",
+    "FR"
+   ],
+   "titles": [
+    "Sales Specialist - Data & AI Security",
+    "Partner Solution Architect - Data & AI Security",
+    "Senior Sales Engineer - Data & AI Security"
    ]
   },
   {
@@ -747,63 +766,7 @@
    "titles": [
     "Senior/Staff Software Engineer, Frontier Research",
     "Senior Solutions Architect - Europe",
-    "Director of AI/ML Research, Text-to-Speech"
-   ]
-  },
-  {
-   "company": "Veeam Software",
-   "ats": "greenhouse",
-   "token": "veeamsoftware",
-   "sector": "other",
-   "matching": 20,
-   "live_tech": 122,
-   "skill_fit": 0.37,
-   "countries": [
-    "US",
-    "SG",
-    "FR"
-   ],
-   "titles": [
-    "Partner Solution Architect - Data & AI Security",
-    "Sales Specialist - Data & AI Security",
-    "Senior Sales Engineer - Data & AI Security"
-   ]
-  },
-  {
-   "company": "Qube Research & Technologies",
-   "ats": "greenhouse",
-   "token": "quberesearchandtechnologies",
-   "sector": "fintech",
-   "matching": 18,
-   "live_tech": 184,
-   "skill_fit": 0.41,
-   "countries": [
-    "HK",
-    "SG"
-   ],
-   "titles": [
-    "Production Support Engineer — LLM Platform",
-    "Core Pricing and Risk Platform - Senior C++ Developer",
-    "Low Latency Developer, C++"
-   ]
-  },
-  {
-   "company": "Wiz, Inc.",
-   "ats": "greenhouse",
-   "token": "wizinc",
-   "sector": "other",
-   "matching": 20,
-   "live_tech": 56,
-   "skill_fit": 0.31,
-   "countries": [
-    "US",
-    "AU",
-    "JP"
-   ],
-   "titles": [
-    "Technical Account Manager",
-    "Partner Solutions Architect - MSP",
-    "Senior Partner Solutions Architect – GSI"
+    "Senior Pre-Sales Solutions Engineer - Europe"
    ]
   },
   {
@@ -811,13 +774,13 @@
    "ats": "greenhouse",
    "token": "abnormalsecurity",
    "sector": "other",
-   "matching": 17,
-   "live_tech": 38,
-   "skill_fit": 0.45,
+   "matching": 18,
+   "live_tech": 43,
+   "skill_fit": 0.44,
    "countries": [
     "US",
     "remote",
-    "IE"
+    "SG"
    ],
    "titles": [
     "AI Security Sales Executive",
@@ -826,13 +789,50 @@
    ]
   },
   {
+   "company": "Wiz, Inc.",
+   "ats": "greenhouse",
+   "token": "wizinc",
+   "sector": "other",
+   "matching": 21,
+   "live_tech": 58,
+   "skill_fit": 0.3,
+   "countries": [
+    "US",
+    "AU",
+    "GB"
+   ],
+   "titles": [
+    "Technical Account Manager",
+    "Partner Solutions Architect - MSP",
+    "Senior Partner Solutions Architect – GSI"
+   ]
+  },
+  {
+   "company": "Qube Research & Technologies",
+   "ats": "greenhouse",
+   "token": "quberesearchandtechnologies",
+   "sector": "fintech",
+   "matching": 18,
+   "live_tech": 191,
+   "skill_fit": 0.41,
+   "countries": [
+    "HK",
+    "SG"
+   ],
+   "titles": [
+    "Production Support Engineer — LLM Platform",
+    "Market Data Analyst",
+    "Research Platform - Software Engineer"
+   ]
+  },
+  {
    "company": "Mercury",
    "ats": "greenhouse",
    "token": "mercury",
    "sector": "fintech",
-   "matching": 14,
-   "live_tech": 25,
-   "skill_fit": 0.45,
+   "matching": 15,
+   "live_tech": 27,
+   "skill_fit": 0.44,
    "countries": [
     "US"
    ],
@@ -847,18 +847,18 @@
    "ats": "greenhouse",
    "token": "wrike",
    "sector": "other",
-   "matching": 11,
-   "live_tech": 27,
-   "skill_fit": 0.68,
+   "matching": 12,
+   "live_tech": 28,
+   "skill_fit": 0.66,
    "countries": [
-    "CZ",
     "remote",
-    "PL"
+    "CZ",
+    "EE"
    ],
    "titles": [
     "Senior Product Manager, AI Platform & Ecosystem",
-    "Senior Data Scientist",
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Senior Data Scientist"
    ]
   },
   {
@@ -877,7 +877,7 @@
    "titles": [
     "Financial Reporting & Technical Accounting Sr Analyst",
     "Full Stack Product Software Engineer",
-    "Senior Security Engineer, AI Security"
+    "Principal Software Engineer, Product Engineering"
    ]
   },
   {
@@ -894,8 +894,8 @@
    ],
    "titles": [
     "Senior, Machine Learning Engineer - Camera Model",
-    "Senior Software Engineer, Autonomy Core Frameworks",
-    "Staff, ML Engineer - Scene Generation"
+    "Staff, ML Engineer - Scene Generation",
+    "Senior Software Engineer, Autonomy Core Frameworks"
    ]
   },
   {
@@ -904,15 +904,15 @@
    "token": "natera",
    "sector": "tech",
    "matching": 14,
-   "live_tech": 41,
+   "live_tech": 46,
    "skill_fit": 0.4,
    "countries": [
     "remote"
    ],
    "titles": [
-    "Forward Deployed AI Solutions Engineer",
-    "Lead Bioinformatics & Machine Learning Scientist",
-    "Machine Learning Scientist, Multimodal AI"
+    "Machine Learning Scientist, Multimodal AI",
+    "Senior Director, AI Diagnostics",
+    "Senior Data Analyst for Lab Production Support, Extended-Hours Support (ExHS)"
    ]
   },
   {
@@ -928,9 +928,9 @@
     "GB"
    ],
    "titles": [
-    "Sr. Staff Engineer, Care (Fullstack/Backend)",
     "Staff Forward Deployed Engineer",
-    "Sr. Director of Machine Learning"
+    "Sr. Director of Machine Learning",
+    "Sr Manager, Global Regulatory Affairs (AI/ML)"
    ]
   },
   {
@@ -967,8 +967,8 @@
    ],
    "titles": [
     "Forward Deployed AI Engineer, West",
-    "Forward Deployed Engineer, APJ",
-    "Senior AI Product Manager, Evals & Annotations"
+    "Senior AI Product Manager, Evals & Annotations",
+    "AI Solutions Manager, East"
    ]
   },
   {
@@ -977,7 +977,7 @@
    "token": "fivetran",
    "sector": "tech",
    "matching": 16,
-   "live_tech": 89,
+   "live_tech": 92,
    "skill_fit": 0.25,
    "countries": [
     "US",
@@ -1004,8 +1004,8 @@
    ],
    "titles": [
     "Pre-Sales (FMCG - Ninja Mart) - Temerloh",
-    "Pre-Sales (FMCG - Ninja Mart) - Wilayah Pantai Timur",
-    "Pre-Sales (FMCG - Ninja Mart) - Sitiawan"
+    "Pre-Sales (FMCG - Ninja Mart) - Sitiawan",
+    "Pre-Sales (FMCG - Ninja Mart) - Kuala Lumpur / Selangor"
    ]
   },
   {
@@ -1023,7 +1023,7 @@
    "titles": [
     "Software Engineer",
     "Machine Learning Researcher",
-    "Machine Learning Performance Engineer"
+    "Data Engineer"
    ]
   },
   {
@@ -1045,20 +1045,21 @@
    ]
   },
   {
-   "company": "Snorkel AI",
+   "company": "Bybit",
    "ats": "greenhouse",
-   "token": "snorkelai",
-   "sector": "ai",
-   "matching": 10,
-   "live_tech": 26,
-   "skill_fit": 0.54,
+   "token": "bybit",
+   "sector": "crypto",
+   "matching": 13,
+   "live_tech": 76,
+   "skill_fit": 0.39,
    "countries": [
-    "US"
+    "MY",
+    "HK"
    ],
    "titles": [
-    "Senior Software Engineer",
-    "Senior/Staff Applied AI Engineer - Enterprise AI Solutions",
-    "Staff Applied AI Engineer - Pre-Sales"
+    "Lead Backend Development Engineer",
+    "Principal Backend Development Engineer",
+    "Product AI Application Backend Engineer"
    ]
   },
   {
@@ -1066,17 +1067,34 @@
    "ats": "greenhouse",
    "token": "monzo",
    "sector": "fintech",
-   "matching": 12,
-   "live_tech": 21,
-   "skill_fit": 0.36,
+   "matching": 13,
+   "live_tech": 25,
+   "skill_fit": 0.35,
    "countries": [
     "GB",
     "ES"
    ],
    "titles": [
+    "Senior Backend Engineer",
     "Lead Machine Learning Scientist, Business Banking",
-    "Senior Machine Learning Manager, Borrowing",
-    "Staff Backend Engineer"
+    "Senior Machine Learning Manager, Borrowing"
+   ]
+  },
+  {
+   "company": "Snorkel AI",
+   "ats": "greenhouse",
+   "token": "snorkelai",
+   "sector": "ai",
+   "matching": 10,
+   "live_tech": 27,
+   "skill_fit": 0.54,
+   "countries": [
+    "US"
+   ],
+   "titles": [
+    "Forward Deployed Researcher - Data as a Service",
+    "Research Scientist - RL Training",
+    "Senior/Staff Applied AI Engineer - Enterprise AI Solutions"
    ]
   },
   {
@@ -1104,7 +1122,7 @@
    "token": "riotgames",
    "sector": "tech",
    "matching": 12,
-   "live_tech": 92,
+   "live_tech": 93,
    "skill_fit": 0.32,
    "countries": [
     "CN",
@@ -1115,6 +1133,25 @@
     "Software Engineer, Gameplay - Unpublished R&D Product (Contract)",
     "Software Engineer, Services - Unpublished R&D Product (Contract)",
     "Staff Software Engineer, Gameplay - Unpublished R&D Product"
+   ]
+  },
+  {
+   "company": "Shield AI",
+   "ats": "ashby",
+   "token": "shield",
+   "sector": "ai",
+   "matching": 11,
+   "live_tech": 372,
+   "skill_fit": 0.38,
+   "countries": [
+    "US",
+    "ES",
+    "PL"
+   ],
+   "titles": [
+    "Field Solutions Engineer (5643)",
+    "Staff Field Solutions Engineer (SD/TX)",
+    "Field Solutions Engineer (5919)"
    ]
   },
   {
@@ -1135,21 +1172,22 @@
    ]
   },
   {
-   "company": "Bybit",
-   "ats": "greenhouse",
-   "token": "bybit",
-   "sector": "crypto",
+   "company": "Cognition",
+   "ats": "ashby",
+   "token": "cognition",
+   "sector": "ai",
    "matching": 11,
-   "live_tech": 73,
+   "live_tech": 44,
    "skill_fit": 0.37,
    "countries": [
-    "MY",
-    "HK"
+    "SG",
+    "SA",
+    "AU"
    ],
    "titles": [
-    "Lead Backend Development Engineer",
-    "[Infra] AI Engineering Productivity Expert",
-    "(Principal) Backend Development Engineer"
+    "AI Support Engineer",
+    "Applied AI Transformation Manager - MENA",
+    "Applied AI Engineer - ANZ"
    ]
   },
   {
@@ -1158,17 +1196,17 @@
    "token": "mongodb",
    "sector": "tech",
    "matching": 10,
-   "live_tech": 203,
+   "live_tech": 219,
    "skill_fit": 0.45,
    "countries": [
     "SG",
-    "JP",
-    "CN"
+    "CN",
+    "JP"
    ],
    "titles": [
     "Senior Solutions Architect",
-    "Advisory Solutions Architect",
-    "Manager, Solutions Architecture"
+    "Solutions Architect",
+    "Advisory Solutions Architect"
    ]
   },
   {
@@ -1183,8 +1221,8 @@
     "CN"
    ],
    "titles": [
-    "Web3 研发工程师（资深）— 行情 / 数据中台方向",
     "Web3后端开发工程师",
+    "AI Agent 产品专家（C 端金融）",
     "Web3 研发工程师（资深）— 交易询价方向"
    ]
   },
@@ -1206,22 +1244,22 @@
    ]
   },
   {
-   "company": "Shield AI",
+   "company": "Thoughtworks",
    "ats": "ashby",
-   "token": "shield",
-   "sector": "ai",
-   "matching": 10,
-   "live_tech": 362,
-   "skill_fit": 0.37,
+   "token": "thoughtworks",
+   "sector": "tech",
+   "matching": 9,
+   "live_tech": 63,
+   "skill_fit": 0.5,
    "countries": [
-    "US",
-    "ES",
-    "PL"
+    "SG",
+    "TH",
+    "VN"
    ],
    "titles": [
-    "Field Solutions Engineer (5643)",
-    "Staff Field Solutions Engineer (SD/TX)",
-    "Field Solutions Engineer (5919)"
+    "Senior Full Stack Developer (Node.js & Cloud)",
+    "Fullstack Developer (Vue.js, TypeScript, Node.js)",
+    "Principal Solutions Architect/Engineer (pre-sales)"
    ]
   },
   {
@@ -1238,9 +1276,27 @@
     "GB"
    ],
    "titles": [
+    "Principal Data Scientist - Product Analytics",
     "Senior Business Intelligence Analyst – Product Analytics",
-    "Senior Director, Product Management, Agentic Platform",
-    "Principal Data Engineer"
+    "Senior Director, Product Management, Agentic Platform"
+   ]
+  },
+  {
+   "company": "Addepar",
+   "ats": "greenhouse",
+   "token": "addepar1",
+   "sector": "other",
+   "matching": 8,
+   "live_tech": 59,
+   "skill_fit": 0.57,
+   "countries": [
+    "US",
+    "SG"
+   ],
+   "titles": [
+    "Sales Engineer",
+    "Sr. Software Engineer - Customer Facing Applied AI",
+    "Staff Software Engineer - Developer Experience"
    ]
   },
   {
@@ -1256,9 +1312,9 @@
     "CA"
    ],
    "titles": [
+    "Software Engineer, Agent Access & Governance",
     "Software Engineer, Expansion (all levels)",
-    "Developer Documentation Writer",
-    "Software Engineer, Agent Access & Governance"
+    "Software Engineer, Dev Velocity (all levels)"
    ]
   },
   {
@@ -1277,7 +1333,7 @@
    "titles": [
     "Campus C++ Software Engineer (Intern)",
     "Campus Python Software Engineer (Intern)",
-    "Data Scientist | Post Trade Analytics"
+    "Software Engineer | Post Trade Analytics"
    ]
   },
   {
@@ -1300,25 +1356,6 @@
    ]
   },
   {
-   "company": "Cognition",
-   "ats": "ashby",
-   "token": "cognition",
-   "sector": "ai",
-   "matching": 9,
-   "live_tech": 41,
-   "skill_fit": 0.38,
-   "countries": [
-    "SG",
-    "JP",
-    "AU"
-   ],
-   "titles": [
-    "AI Support Engineer",
-    "Applied AI Transformation Manager - MENA",
-    "Applied AI Engineer - ANZ"
-   ]
-  },
-  {
    "company": "Tilt",
    "ats": "ashby",
    "token": "tilthq",
@@ -1333,8 +1370,8 @@
    ],
    "titles": [
     "Senior Software Engineer, Backend",
-    "Senior Backend Engineer, NIRA",
-    "Data Science Manager, LATAM"
+    "Data Science Manager, LATAM",
+    "Staff Data Scientist, Methodologies"
    ]
   },
   {
@@ -1349,9 +1386,9 @@
     "US"
    ],
    "titles": [
+    "Data Scientist",
     "Software Engineer, Production Engineering",
-    "Research Engineer, Agentic Systems",
-    "Software Engineer, Backend, Comms Platform"
+    "Senior Software Engineer, Product Foundations"
    ]
   },
   {
@@ -1370,7 +1407,7 @@
    "titles": [
     "Forward Deployed Engineer（フォワードデプロイドエンジニア） ／ ソリューションエンジニア・カスタマーエンジニア",
     "Forward Deployed Engineer, Singapore",
-    "Senior Product Marketing Manager, AI Compute"
+    "Software Engineer, Go (Edge) - Remote"
    ]
   },
   {
@@ -1386,8 +1423,25 @@
    ],
    "titles": [
     "Senior Software Engineer",
-    "Senior Software Engineer, Search",
-    "Forward Deployed Engineer (TS/SCI Clearance Required)"
+    "Forward Deployed Engineer (TS/SCI Clearance Required)",
+    "Senior Software Engineer, Search"
+   ]
+  },
+  {
+   "company": "Voyager Technologies, Inc.",
+   "ats": "greenhouse",
+   "token": "voyagertechnologiesinc",
+   "sector": "other",
+   "matching": 7,
+   "live_tech": 79,
+   "skill_fit": 0.56,
+   "countries": [
+    "remote"
+   ],
+   "titles": [
+    "Forward Deployed Engineer – Space Electronics",
+    "Staff Agentic Systems Engineer",
+    "Senior Forward Deployed Engineer – Space Electronics (Lead)"
    ]
   },
   {
@@ -1405,24 +1459,6 @@
     "Senior/Staff Software Engineer, Product",
     "Senior/Staff Software Engineer, Backend",
     "Research Scientist, Post-Training — Video Generation"
-   ]
-  },
-  {
-   "company": "Addepar",
-   "ats": "greenhouse",
-   "token": "addepar1",
-   "sector": "other",
-   "matching": 7,
-   "live_tech": 58,
-   "skill_fit": 0.54,
-   "countries": [
-    "US",
-    "SG"
-   ],
-   "titles": [
-    "Sales Engineer",
-    "Sr. Software Engineer - Customer Facing Applied AI",
-    "Software Engineer - Customer Facing Applied AI"
    ]
   },
   {
@@ -1469,7 +1505,7 @@
    "token": "zocdoc",
    "sector": "other",
    "matching": 7,
-   "live_tech": 22,
+   "live_tech": 24,
    "skill_fit": 0.5,
    "countries": [
     "US"
@@ -1494,8 +1530,46 @@
    ],
    "titles": [
     "Linux Enablement - Software Engineering Manager",
-    "IoT Field Engineer - China & Region",
-    "Python Engineer - Data Center Hardware Integration (Taipei)"
+    "Python Engineer - Data Center Hardware Integration (Taipei)",
+    "Engineering Director, Devices Software Engineering"
+   ]
+  },
+  {
+   "company": "WEKA ",
+   "ats": "greenhouse",
+   "token": "wekatest",
+   "sector": "other",
+   "matching": 9,
+   "live_tech": 35,
+   "skill_fit": 0.26,
+   "countries": [
+    "US",
+    "IN",
+    "TW"
+   ],
+   "titles": [
+    "WEKA Data Platform Administrator (Remote US)",
+    "Senior Sales Engineer",
+    "Senior Solutions Architect"
+   ]
+  },
+  {
+   "company": "Workstream",
+   "ats": "greenhouse",
+   "token": "workstream",
+   "sector": "other",
+   "matching": 6,
+   "live_tech": 13,
+   "skill_fit": 0.61,
+   "countries": [
+    "CN",
+    "SG",
+    "PH"
+   ],
+   "titles": [
+    "Senior Staff Software Engineer",
+    "Staff Software Engineer",
+    "Senior Software Solutions Engineer"
    ]
   },
   {
@@ -1516,22 +1590,37 @@
    ]
   },
   {
-   "company": "WEKA ",
+   "company": "Thunes",
    "ats": "greenhouse",
-   "token": "wekatest",
-   "sector": "other",
-   "matching": 8,
-   "live_tech": 32,
-   "skill_fit": 0.26,
+   "token": "thunes",
+   "sector": "fintech",
+   "matching": 7,
+   "live_tech": 16,
+   "skill_fit": 0.42,
    "countries": [
-    "US",
-    "TW",
-    "JP"
+    "SG"
    ],
    "titles": [
-    "Senior Solutions Architect",
-    "WEKA Data Platform Administrator (Remote US)",
-    "Principal Solutions Architect, AI Ecosystem & Alliances"
+    "AI Engineer",
+    "Senior Software Engineer (Core)",
+    "Software Engineering Lead (Core)"
+   ]
+  },
+  {
+   "company": "Discord",
+   "ats": "greenhouse",
+   "token": "discord",
+   "sector": "tech",
+   "matching": 6,
+   "live_tech": 19,
+   "skill_fit": 0.49,
+   "countries": [
+    "US"
+   ],
+   "titles": [
+    "Staff Software Engineer, Enterprise Platform",
+    "Staff Software Engineer, Safety Platform",
+    "Senior Data Engineer, Ads"
    ]
   },
   {
@@ -1569,48 +1658,12 @@
    ]
   },
   {
-   "company": "Thunes",
-   "ats": "greenhouse",
-   "token": "thunes",
-   "sector": "fintech",
-   "matching": 6,
-   "live_tech": 14,
-   "skill_fit": 0.43,
-   "countries": [
-    "SG"
-   ],
-   "titles": [
-    "AI Engineer",
-    "Senior Software Engineer (Core)",
-    "Software Engineering Lead (Core)"
-   ]
-  },
-  {
-   "company": "Workstream",
-   "ats": "greenhouse",
-   "token": "workstream",
-   "sector": "other",
-   "matching": 5,
-   "live_tech": 11,
-   "skill_fit": 0.61,
-   "countries": [
-    "CN",
-    "SG",
-    "PH"
-   ],
-   "titles": [
-    "Senior Staff Software Engineer",
-    "Staff Software Engineer",
-    "Senior Software Solutions Engineer"
-   ]
-  },
-  {
    "company": "Zip Co Limited",
    "ats": "greenhouse",
    "token": "zipcolimited",
    "sector": "other",
    "matching": 5,
-   "live_tech": 38,
+   "live_tech": 39,
    "skill_fit": 0.56,
    "countries": [
     "US",
@@ -1629,7 +1682,7 @@
    "token": "elastic",
    "sector": "tech",
    "matching": 6,
-   "live_tech": 294,
+   "live_tech": 313,
    "skill_fit": 0.36,
    "countries": [
     "JP",
@@ -1639,42 +1692,7 @@
    "titles": [
     "Principal Solution Architect",
     "Senior Solutions Architect",
-    "Senior Solution Architect (pre-sales)"
-   ]
-  },
-  {
-   "company": "Discord",
-   "ats": "greenhouse",
-   "token": "discord",
-   "sector": "tech",
-   "matching": 5,
-   "live_tech": 17,
-   "skill_fit": 0.52,
-   "countries": [
-    "US"
-   ],
-   "titles": [
-    "Staff Software Engineer, Enterprise Platform",
-    "Senior Data Engineer, Ads",
-    "Staff Software Engineer, Safety Platform"
-   ]
-  },
-  {
-   "company": "Thoughtworks",
-   "ats": "ashby",
-   "token": "thoughtworks",
-   "sector": "tech",
-   "matching": 5,
-   "live_tech": 48,
-   "skill_fit": 0.5,
-   "countries": [
-    "SG",
-    "TH"
-   ],
-   "titles": [
-    "Senior Full Stack Developer (Node.js & Cloud)",
-    "Fullstack Developer (Vue.js, TypeScript, Node.js)",
-    "Principal Solutions Architect/Engineer (pre-sales)"
+    "Senior Solution Architect Security Specialist"
    ]
   },
   {
@@ -1683,7 +1701,7 @@
    "token": "harvey",
    "sector": "ai",
    "matching": 5,
-   "live_tech": 168,
+   "live_tech": 170,
    "skill_fit": 0.47,
    "countries": [
     "US"
@@ -1718,7 +1736,7 @@
    "token": "notion",
    "sector": "ai",
    "matching": 4,
-   "live_tech": 44,
+   "live_tech": 46,
    "skill_fit": 0.69,
    "countries": [
     "JP",
@@ -1754,7 +1772,7 @@
    "token": "wayve",
    "sector": "ai",
    "matching": 6,
-   "live_tech": 111,
+   "live_tech": 113,
    "skill_fit": 0.27,
    "countries": [
     "JP"
@@ -1777,8 +1795,8 @@
     "US"
    ],
    "titles": [
-    "AI Silicon, Analog CAD Engineer",
     "AI Silicon, DFT Engineer",
+    "AI Silicon, Analog CAD Engineer",
     "AI Systems, Model Optimization"
    ]
   },
@@ -1788,7 +1806,7 @@
    "token": "trace3",
    "sector": "other",
    "matching": 6,
-   "live_tech": 39,
+   "live_tech": 41,
    "skill_fit": 0.23,
    "countries": [
     "US"
@@ -1901,8 +1919,8 @@
    ],
    "titles": [
     "Machine Learning Engineer",
-    "Software Engineer, C++",
-    "Software Engineer, C++ - 6 Month Internship Opportunity"
+    "Software Engineer",
+    "Software Engineer, C++"
    ]
   },
   {
@@ -1917,8 +1935,8 @@
     "US"
    ],
    "titles": [
-    "Staff Software Engineer - Performance Advisor",
     "Lead Data Engineer - Healthcare Data & Audience Applications",
+    "Staff Software Engineer - Performance Advisor",
     "Senior Software Engineer, Identity"
    ]
   },
@@ -1945,7 +1963,7 @@
    "token": "tebra",
    "sector": "other",
    "matching": 4,
-   "live_tech": 5,
+   "live_tech": 6,
    "skill_fit": 0.45,
    "countries": [
     "US"
@@ -1987,8 +2005,8 @@
    ],
    "titles": [
     "Senior Engineer, Backend (Data Platform)",
-    "AI Engineer",
-    "Staff Data Scientist"
+    "Staff Engineer, Full Stack (Trust, Safety & Risk)",
+    "AI Engineer"
    ]
   },
   {
@@ -2006,6 +2024,24 @@
     "AI Security Engineer (gn)",
     "Senior Data Engineer (gn)",
     "AI Platform Lead (gn)"
+   ]
+  },
+  {
+   "company": "Redis",
+   "ats": "ashby",
+   "token": "redis",
+   "sector": "tech",
+   "matching": 3,
+   "live_tech": 11,
+   "skill_fit": 0.65,
+   "countries": [
+    "US",
+    "remote"
+   ],
+   "titles": [
+    "Senior C/C++ Software Engineer",
+    "Sr. Solution Architect",
+    "Solution Architect - NY Metro"
    ]
   },
   {
@@ -2111,7 +2147,7 @@
    "titles": [
     "Member of Technical Staff, Applied Machine Learning Engineer, Singapore",
     "AI Field Engineer, Singapore",
-    "Field Execution Partner, AI Field Engineering"
+    "AI Field Engineer - Enterprise"
    ]
   },
   {
@@ -2155,7 +2191,7 @@
    "token": "workatbackbase",
    "sector": "other",
    "matching": 3,
-   "live_tech": 40,
+   "live_tech": 41,
    "skill_fit": 0.49,
    "countries": [
     "VN"
@@ -2189,7 +2225,7 @@
    "token": "lithic",
    "sector": "fintech",
    "matching": 4,
-   "live_tech": 5,
+   "live_tech": 6,
    "skill_fit": 0.23,
    "countries": [
     "remote"
@@ -2198,6 +2234,24 @@
     "Senior Software Engineer, Issuing",
     "Senior Software Engineer, Processing",
     "Senior Software Engineer, Product Platform"
+   ]
+  },
+  {
+   "company": "Polygon Labs",
+   "ats": "ashby",
+   "token": "polygon-labs",
+   "sector": "crypto",
+   "matching": 3,
+   "live_tech": 4,
+   "skill_fit": 0.47,
+   "countries": [
+    "US",
+    "remote"
+   ],
+   "titles": [
+    "Senior Rust Engineer",
+    "Forward Deployed Engineer, Payments",
+    "AI Platform Engineer"
    ]
   },
   {
@@ -2231,6 +2285,24 @@
    ],
    "titles": [
     "Staff Solutions Architect - N.A. [REMOTE]"
+   ]
+  },
+  {
+   "company": "Paxos",
+   "ats": "ashby",
+   "token": "paxos",
+   "sector": "crypto",
+   "matching": 4,
+   "live_tech": 9,
+   "skill_fit": 0.21,
+   "countries": [
+    "US",
+    "IN"
+   ],
+   "titles": [
+    "Data Platform Engineer",
+    "Senior Technical Account Manager",
+    "Senior Software Engineer, Liquidity"
    ]
   },
   {
@@ -2272,7 +2344,7 @@
    "token": "wpp",
    "sector": "other",
    "matching": 2,
-   "live_tech": 58,
+   "live_tech": 60,
    "skill_fit": 0.88,
    "countries": [
     "JP"
@@ -2288,15 +2360,15 @@
    "token": "baseten",
    "sector": "ai",
    "matching": 3,
-   "live_tech": 57,
+   "live_tech": 59,
    "skill_fit": 0.41,
    "countries": [
     "US"
    ],
    "titles": [
-    "Software Engineer, Cloud Platform",
+    "Solutions Architect, EMEA",
     "Forward Deployed Engineer",
-    "Solutions Architect, EMEA"
+    "Software Engineer, Cloud Platform"
    ]
   },
   {
@@ -2341,13 +2413,31 @@
    "live_tech": 16,
    "skill_fit": 0.15,
    "countries": [
-    "JP",
-    "US"
+    "US",
+    "JP"
    ],
    "titles": [
+    "Member of Technical Staff - Post Training, Applied",
     "Member of Technical Staff - ML Scientist, Japanese Multimodal",
-    "Member of Technical Staff - Applied ML, Japanese Multimodal",
-    "Member of Technical Staff - Post Training, Applied"
+    "Member of Technical Staff - Applied ML, Japanese Multimodal"
+   ]
+  },
+  {
+   "company": "Vonage",
+   "ats": "greenhouse",
+   "token": "vonage",
+   "sector": "other",
+   "matching": 3,
+   "live_tech": 11,
+   "skill_fit": 0.36,
+   "countries": [
+    "ES",
+    "MX"
+   ],
+   "titles": [
+    "Senior Software Engineer",
+    "Software Engineer",
+    "Marketing Data Scientist"
    ]
   },
   {
@@ -2356,7 +2446,7 @@
    "token": "squarepointcapital",
    "sector": "fintech",
    "matching": 3,
-   "live_tech": 56,
+   "live_tech": 57,
    "skill_fit": 0.34,
    "countries": [
     "SG"
@@ -2373,7 +2463,7 @@
    "token": "point72",
    "sector": "fintech",
    "matching": 4,
-   "live_tech": 127,
+   "live_tech": 128,
    "skill_fit": 0.13,
    "countries": [
     "SG",
@@ -2386,19 +2476,21 @@
    ]
   },
   {
-   "company": "Redis",
-   "ats": "ashby",
-   "token": "redis",
+   "company": "Roblox",
+   "ats": "greenhouse",
+   "token": "roblox",
    "sector": "tech",
-   "matching": 2,
-   "live_tech": 9,
-   "skill_fit": 0.75,
+   "matching": 5,
+   "live_tech": 211,
+   "skill_fit": 0.0,
    "countries": [
-    "US"
+    "remote",
+    "SG"
    ],
    "titles": [
-    "Sr. Solution Architect",
-    "Solution Architect - NY Metro"
+    "Developer Engagement Team  (Contract)",
+    "Developer Engagement Representative - LATAM (Part-Time Contract)",
+    "Head of Developer Relations, SEA and OCE"
    ]
   },
   {
@@ -2478,28 +2570,12 @@
    "live_tech": 7,
    "skill_fit": 0.7,
    "countries": [
-    "US",
-    "AU"
+    "AU",
+    "US"
    ],
    "titles": [
-    "Member of Technical Staff (Storage)",
-    "Senior Staff Sales Engineer, Australia"
-   ]
-  },
-  {
-   "company": "Voyager Technologies, Inc.",
-   "ats": "greenhouse",
-   "token": "voyagertechnologiesinc",
-   "sector": "other",
-   "matching": 2,
-   "live_tech": 69,
-   "skill_fit": 0.69,
-   "countries": [
-    "remote"
-   ],
-   "titles": [
-    "Software Engineer – Agentic Computational Engineering",
-    "Staff Software Engineer – Agentic Platform Core"
+    "Senior Staff Sales Engineer, Australia",
+    "Member of Technical Staff (Storage)"
    ]
   },
   {
@@ -2508,15 +2584,15 @@
    "token": "flowtraders",
    "sector": "fintech",
    "matching": 3,
-   "live_tech": 37,
+   "live_tech": 38,
    "skill_fit": 0.26,
    "countries": [
     "HK"
    ],
    "titles": [
-    "Senior Software Engineer, C++",
     "Senior Research Engineer",
-    "Senior Software Engineer, C++ (Market Data)"
+    "Senior Software Engineer, C++ (Market Data)",
+    "Senior Software Engineer, C++"
    ]
   },
   {
@@ -2531,27 +2607,9 @@
     "US"
    ],
    "titles": [
-    "Senior Software Engineer, Money",
     "Senior Data Engineer",
-    "Senior Fraud Data Scientist (Credit Card)"
-   ]
-  },
-  {
-   "company": "Paxos",
-   "ats": "ashby",
-   "token": "paxos",
-   "sector": "crypto",
-   "matching": 3,
-   "live_tech": 8,
-   "skill_fit": 0.24,
-   "countries": [
-    "US",
-    "IN"
-   ],
-   "titles": [
-    "Data Platform Engineer",
-    "Senior Technical Account Manager",
-    "Senior Software Engineer, Identity & Regulatory Platform"
+    "Senior Fraud Data Scientist (Credit Card)",
+    "Senior Software Engineer, Money"
    ]
   },
   {
@@ -2610,7 +2668,7 @@
    "token": "adyen",
    "sector": "fintech",
    "matching": 2,
-   "live_tech": 88,
+   "live_tech": 91,
    "skill_fit": 0.58,
    "countries": [
     "SG"
@@ -2626,7 +2684,7 @@
    "token": "decagon",
    "sector": "ai",
    "matching": 2,
-   "live_tech": 51,
+   "live_tech": 52,
    "skill_fit": 0.54,
    "countries": [
     "US",
@@ -2638,70 +2696,20 @@
    ]
   },
   {
-   "company": "Xendit",
-   "ats": "greenhouse",
-   "token": "xendit",
-   "sector": "fintech",
-   "matching": 3,
-   "live_tech": 4,
-   "skill_fit": 0.19,
-   "countries": [
-    "ID",
-    "SG"
-   ],
-   "titles": [
-    "UX Designer - Developer Experience (DevEx)",
-    "Principal Solutions Engineer",
-    "Product Manager - Developer Experience"
-   ]
-  },
-  {
-   "company": "Versaterm",
-   "ats": "greenhouse",
-   "token": "versaterm",
-   "sector": "other",
-   "matching": 2,
-   "live_tech": 4,
-   "skill_fit": 0.53,
-   "countries": [
-    "US",
-    "CA"
-   ],
-   "titles": [
-    "AI Native Senior Software Engineer"
-   ]
-  },
-  {
-   "company": "Polygon Labs",
+   "company": "Matter Labs",
    "ats": "ashby",
-   "token": "polygon-labs",
+   "token": "matter-labs",
    "sector": "crypto",
-   "matching": 2,
+   "matching": 3,
    "live_tech": 3,
-   "skill_fit": 0.52,
+   "skill_fit": 0.19,
    "countries": [
     "US"
    ],
    "titles": [
-    "Forward Deployed Engineer, Payments",
-    "AI Platform Engineer"
-   ]
-  },
-  {
-   "company": "Tenstorrent",
-   "ats": "greenhouse",
-   "token": "tenstorrent",
-   "sector": "other",
-   "matching": 3,
-   "live_tech": 93,
-   "skill_fit": 0.18,
-   "countries": [
-    "JP"
-   ],
-   "titles": [
-    "Field Support Engineer - AI Server Systems",
-    "Software Engineer-AI Model Bring Up",
-    "Forward Deployed Engineer"
+    "Solutions Engineer, Institutional",
+    "Senior Software Engineer, Production",
+    "Software Engineer, Node"
    ]
   }
  ],
@@ -2709,8 +2717,8 @@
   "watch_ashby": [
    "clickhouse",
    "openai",
-   "trm-labs",
    "airwallex",
+   "trm-labs",
    "snowflake",
    "temporal",
    "elevenlabs",
@@ -2720,68 +2728,69 @@
    "sierra",
    "deepgram",
    "hims-and-hers",
-   "surge-ai",
    "shield",
+   "cognition",
+   "surge-ai",
+   "thoughtworks",
    "render",
    "linear",
-   "cognition",
    "tilthq",
    "ramp",
    "pika",
    "webflow",
-   "thoughtworks",
    "harvey",
    "notion",
    "lumaai",
    "wayve",
    "mystenlabs",
    "phantom",
+   "redis",
    "snyk",
    "fireworks",
    "unstructured",
+   "polygon-labs",
    "rogo",
+   "paxos",
    "miro",
    "baseten",
    "liquid-ai",
-   "redis",
    "synthesia",
    "zapier",
-   "paxos",
    "pinecone",
    "decagon",
-   "polygon-labs"
+   "matter-labs"
   ],
   "watch_greenhouse": [
    "speechify",
    "affirm",
    "databricks",
+   "samsara",
    "coinbase",
    "reddit",
-   "samsara",
    "grafanalabs",
    "gitlab",
    "zscaler",
-   "okx",
    "agoda",
+   "okx",
    "stripe",
    "pinterest",
    "appier",
+   "twilio",
    "cresta",
    "upstart",
-   "twilio",
    "datadog",
    "instacart",
-   "anthropic",
-   "toast",
    "sezzle",
+   "toast",
+   "anthropic",
    "temus",
-   "xai",
    "airbnb",
    "alpaca",
+   "xai",
    "veeamsoftware",
-   "quberesearchandtechnologies",
-   "wizinc",
    "abnormalsecurity",
+   "wizinc",
+   "quberesearchandtechnologies",
    "mercury",
    "wrike",
    "dropbox",
@@ -2792,28 +2801,29 @@
    "fivetran",
    "janestreet",
    "3cloud",
-   "snorkelai",
+   "bybit",
    "monzo",
+   "snorkelai",
    "riotgames",
    "ziprecruiter",
-   "bybit",
    "mongodb",
    "zoominfo",
+   "addepar1",
    "jumptrading",
    "telnyx54",
    "vannevarlabs",
-   "addepar1",
+   "voyagertechnologiesinc",
    "zocdoc",
    "canonical",
-   "twinhealth",
    "wekatest",
+   "workstream",
+   "twinhealth",
+   "thunes",
+   "discord",
    "udacity",
    "flexport",
-   "thunes",
-   "workstream",
    "zipcolimited",
    "elastic",
-   "discord",
    "tripledotstudios",
    "unconventionalinc",
    "trace3",
@@ -2838,20 +2848,18 @@
    "wpp",
    "fireblocks",
    "netlify",
+   "vonage",
    "squarepointcapital",
    "point72",
+   "roblox",
    "triplewhale",
    "breezecash",
    "cockroachlabs",
-   "voyagertechnologiesinc",
    "flowtraders",
    "gemini",
    "wikimedia",
    "woolpert",
-   "adyen",
-   "xendit",
-   "versaterm",
-   "tenstorrent"
+   "adyen"
   ],
   "watch_lever": [
    "spotify",

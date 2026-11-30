@@ -1,41 +1,39 @@
 series,month,postings,skill,share
-market,2026-11,50611,Python,0.3743
-market,2026-11,50611,AWS,0.2421
-market,2026-11,50611,LLMs / GenAI (general),0.2393
-market,2026-11,50611,Cloud (unspecified),0.2373
-market,2026-11,50611,AI agents / agentic workflows,0.22
-market,2026-11,50611,CI/CD,0.1922
-market,2026-11,50611,Observability / monitoring,0.1907
-market,2026-11,50611,Machine learning fundamentals,0.1805
-market,2026-11,50611,Distributed systems,0.1776
-market,2026-11,50611,Java,0.167
-market,2026-11,50611,SQL,0.1588
-market,2026-11,50611,Kubernetes,0.1504
-market,2026-11,50611,Docker,0.1448
-market,2026-11,50611,Financial services / banking domain,0.1333
-market,2026-11,50611,Azure,0.1317
-market,2026-11,50611,System design / architecture,0.1236
-market,2026-11,50611,GCP,0.1232
-market,2026-11,50611,C++,0.1231
-market,2026-11,50611,REST APIs,0.1155
-market,2026-11,50611,Go,0.114
-market,2026-11,50611,Linux,0.1136
-market,2026-11,50611,Frontend (general),0.1135
-market,2026-11,50611,TypeScript,0.1115
-market,2026-11,50611,Data pipelines / ETL,0.1047
-market,2026-11,50611,"SRE (SLOs, on-call)",0.1039
-market,2026-11,50611,Full-stack,0.097
-market,2026-11,50611,Incident response / on-call,0.093
-market,2026-11,50611,Data structures & algorithms,0.091
-market,2026-11,50611,React,0.0906
-market,2026-11,50611,OOP / design patterns,0.0896
-market,2026-11,50611,PostgreSQL,0.0642
-market,2026-11,50611,Rust,0.042
-market,2026-11,50611,Next.js,0.0145
-market,2026-11,50611,Node.js,0.0506
-market,2026-11,50611,Terraform,0.0761
-market,2026-11,50611,DevOps,0.0848
-market,2026-11,50611,JavaScript,0.0884
+market,2026-11,57869,Python,0.3749
+market,2026-11,57869,AWS,0.2418
+market,2026-11,57869,Cloud (unspecified),0.239
+market,2026-11,57869,LLMs / GenAI (general),0.2349
+market,2026-11,57869,AI agents / agentic workflows,0.2175
+market,2026-11,57869,CI/CD,0.1967
+market,2026-11,57869,Observability / monitoring,0.1913
+market,2026-11,57869,Machine learning fundamentals,0.1747
+market,2026-11,57869,Distributed systems,0.1739
+market,2026-11,57869,Java,0.166
+market,2026-11,57869,SQL,0.1657
+market,2026-11,57869,Kubernetes,0.1507
+market,2026-11,57869,Docker,0.1479
+market,2026-11,57869,Azure,0.1362
+market,2026-11,57869,Financial services / banking domain,0.1327
+market,2026-11,57869,System design / architecture,0.1232
+market,2026-11,57869,GCP,0.1222
+market,2026-11,57869,REST APIs,0.1211
+market,2026-11,57869,C++,0.1179
+market,2026-11,57869,Frontend (general),0.1145
+market,2026-11,57869,Linux,0.1136
+market,2026-11,57869,TypeScript,0.1129
+market,2026-11,57869,Go,0.11
+market,2026-11,57869,Data pipelines / ETL,0.1059
+market,2026-11,57869,"SRE (SLOs, on-call)",0.1019
+market,2026-11,57869,Full-stack,0.0979
+market,2026-11,57869,Incident response / on-call,0.0928
+market,2026-11,57869,React,0.0913
+market,2026-11,57869,JavaScript,0.0895
+market,2026-11,57869,DevOps,0.0886
+market,2026-11,57869,PostgreSQL,0.0662
+market,2026-11,57869,Rust,0.0404
+market,2026-11,57869,Next.js,0.0151
+market,2026-11,57869,Node.js,0.0503
+market,2026-11,57869,Terraform,0.0763
 hn,2013-01,150,Python,0.28
 hn,2013-02,165,Python,0.2061
 hn,2013-03,240,Python,0.1625
@@ -370,173 +368,6 @@ hn,2026-08,207,AWS,0.1836
 hn,2026-09,222,AWS,0.1441
 hn,2026-10,226,AWS,0.1416
 hn,2026-11,216,AWS,0.1528
-hn,2013-01,150,LLMs / GenAI (general),0.0
-hn,2013-02,165,LLMs / GenAI (general),0.0
-hn,2013-03,240,LLMs / GenAI (general),0.0
-hn,2013-04,285,LLMs / GenAI (general),0.0
-hn,2013-05,250,LLMs / GenAI (general),0.0
-hn,2013-06,210,LLMs / GenAI (general),0.0
-hn,2013-07,235,LLMs / GenAI (general),0.0
-hn,2013-08,235,LLMs / GenAI (general),0.0
-hn,2013-09,181,LLMs / GenAI (general),0.0
-hn,2013-10,321,LLMs / GenAI (general),0.0
-hn,2013-11,223,LLMs / GenAI (general),0.0
-hn,2013-12,207,LLMs / GenAI (general),0.0
-hn,2014-01,169,LLMs / GenAI (general),0.0
-hn,2014-02,257,LLMs / GenAI (general),0.0
-hn,2014-03,248,LLMs / GenAI (general),0.0
-hn,2014-04,267,LLMs / GenAI (general),0.0
-hn,2014-05,322,LLMs / GenAI (general),0.0
-hn,2014-06,262,LLMs / GenAI (general),0.0
-hn,2014-07,316,LLMs / GenAI (general),0.0
-hn,2014-08,387,LLMs / GenAI (general),0.0
-hn,2014-09,208,LLMs / GenAI (general),0.0
-hn,2014-10,290,LLMs / GenAI (general),0.0
-hn,2014-11,277,LLMs / GenAI (general),0.0
-hn,2014-12,382,LLMs / GenAI (general),0.0
-hn,2015-01,230,LLMs / GenAI (general),0.0
-hn,2015-02,422,LLMs / GenAI (general),0.0
-hn,2015-03,437,LLMs / GenAI (general),0.0
-hn,2015-04,641,LLMs / GenAI (general),0.0
-hn,2015-05,571,LLMs / GenAI (general),0.0
-hn,2015-06,497,LLMs / GenAI (general),0.0
-hn,2015-07,694,LLMs / GenAI (general),0.0
-hn,2015-08,655,LLMs / GenAI (general),0.0
-hn,2015-09,587,LLMs / GenAI (general),0.0
-hn,2015-10,513,LLMs / GenAI (general),0.0
-hn,2015-11,569,LLMs / GenAI (general),0.0
-hn,2015-12,289,LLMs / GenAI (general),0.0
-hn,2016-01,308,LLMs / GenAI (general),0.0
-hn,2016-02,539,LLMs / GenAI (general),0.0
-hn,2016-03,528,LLMs / GenAI (general),0.0
-hn,2016-04,485,LLMs / GenAI (general),0.0
-hn,2016-05,542,LLMs / GenAI (general),0.0
-hn,2016-06,605,LLMs / GenAI (general),0.0
-hn,2016-07,534,LLMs / GenAI (general),0.0
-hn,2016-08,600,LLMs / GenAI (general),0.0
-hn,2016-09,527,LLMs / GenAI (general),0.0
-hn,2016-10,636,LLMs / GenAI (general),0.0
-hn,2016-11,689,LLMs / GenAI (general),0.0
-hn,2016-12,540,LLMs / GenAI (general),0.0
-hn,2017-01,536,LLMs / GenAI (general),0.0
-hn,2017-02,811,LLMs / GenAI (general),0.0
-hn,2017-03,709,LLMs / GenAI (general),0.0
-hn,2017-04,636,LLMs / GenAI (general),0.0
-hn,2017-05,722,LLMs / GenAI (general),0.0
-hn,2017-06,650,LLMs / GenAI (general),0.0
-hn,2017-07,663,LLMs / GenAI (general),0.0
-hn,2017-08,635,LLMs / GenAI (general),0.0
-hn,2017-09,687,LLMs / GenAI (general),0.0
-hn,2017-10,788,LLMs / GenAI (general),0.0
-hn,2017-11,786,LLMs / GenAI (general),0.0
-hn,2017-12,683,LLMs / GenAI (general),0.0
-hn,2018-01,572,LLMs / GenAI (general),0.0
-hn,2018-02,685,LLMs / GenAI (general),0.0
-hn,2018-03,750,LLMs / GenAI (general),0.0
-hn,2018-04,740,LLMs / GenAI (general),0.0
-hn,2018-05,858,LLMs / GenAI (general),0.0
-hn,2018-06,668,LLMs / GenAI (general),0.0
-hn,2018-07,657,LLMs / GenAI (general),0.0
-hn,2018-08,767,LLMs / GenAI (general),0.0
-hn,2018-09,594,LLMs / GenAI (general),0.0
-hn,2018-10,785,LLMs / GenAI (general),0.0
-hn,2018-11,757,LLMs / GenAI (general),0.0
-hn,2018-12,659,LLMs / GenAI (general),0.0
-hn,2019-01,668,LLMs / GenAI (general),0.0
-hn,2019-02,611,LLMs / GenAI (general),0.0
-hn,2019-03,653,LLMs / GenAI (general),0.0
-hn,2019-04,652,LLMs / GenAI (general),0.0
-hn,2019-05,713,LLMs / GenAI (general),0.0
-hn,2019-06,576,LLMs / GenAI (general),0.0
-hn,2019-07,664,LLMs / GenAI (general),0.0
-hn,2019-08,648,LLMs / GenAI (general),0.0
-hn,2019-09,535,LLMs / GenAI (general),0.0
-hn,2019-10,631,LLMs / GenAI (general),0.0
-hn,2019-11,538,LLMs / GenAI (general),0.0
-hn,2019-12,490,LLMs / GenAI (general),0.0
-hn,2020-01,490,LLMs / GenAI (general),0.0
-hn,2020-02,493,LLMs / GenAI (general),0.0
-hn,2020-03,553,LLMs / GenAI (general),0.0
-hn,2020-04,391,LLMs / GenAI (general),0.0
-hn,2020-05,422,LLMs / GenAI (general),0.0
-hn,2020-06,430,LLMs / GenAI (general),0.0
-hn,2020-07,456,LLMs / GenAI (general),0.0
-hn,2020-08,552,LLMs / GenAI (general),0.0
-hn,2020-09,519,LLMs / GenAI (general),0.0
-hn,2020-10,622,LLMs / GenAI (general),0.0016
-hn,2020-11,593,LLMs / GenAI (general),0.0
-hn,2020-12,601,LLMs / GenAI (general),0.0
-hn,2021-01,619,LLMs / GenAI (general),0.0
-hn,2021-02,815,LLMs / GenAI (general),0.0
-hn,2021-03,780,LLMs / GenAI (general),0.0
-hn,2021-04,762,LLMs / GenAI (general),0.0
-hn,2021-05,730,LLMs / GenAI (general),0.0
-hn,2021-06,819,LLMs / GenAI (general),0.0
-hn,2021-07,739,LLMs / GenAI (general),0.0
-hn,2021-08,716,LLMs / GenAI (general),0.0
-hn,2021-09,748,LLMs / GenAI (general),0.0
-hn,2021-10,641,LLMs / GenAI (general),0.0031
-hn,2021-11,818,LLMs / GenAI (general),0.0
-hn,2021-12,632,LLMs / GenAI (general),0.0016
-hn,2022-01,566,LLMs / GenAI (general),0.0
-hn,2022-02,673,LLMs / GenAI (general),0.003
-hn,2022-03,683,LLMs / GenAI (general),0.0015
-hn,2022-04,631,LLMs / GenAI (general),0.0016
-hn,2022-05,647,LLMs / GenAI (general),0.0031
-hn,2022-06,600,LLMs / GenAI (general),0.0017
-hn,2022-07,420,LLMs / GenAI (general),0.0
-hn,2022-08,538,LLMs / GenAI (general),0.0
-hn,2022-09,432,LLMs / GenAI (general),0.0
-hn,2022-10,381,LLMs / GenAI (general),0.0105
-hn,2022-11,451,LLMs / GenAI (general),0.0133
-hn,2022-12,396,LLMs / GenAI (general),0.0101
-hn,2023-01,303,LLMs / GenAI (general),0.0132
-hn,2023-02,369,LLMs / GenAI (general),0.0271
-hn,2023-03,349,LLMs / GenAI (general),0.0401
-hn,2023-04,307,LLMs / GenAI (general),0.0456
-hn,2023-05,294,LLMs / GenAI (general),0.0578
-hn,2023-06,286,LLMs / GenAI (general),0.0629
-hn,2023-07,257,LLMs / GenAI (general),0.0856
-hn,2023-08,291,LLMs / GenAI (general),0.0756
-hn,2023-09,246,LLMs / GenAI (general),0.0813
-hn,2023-10,277,LLMs / GenAI (general),0.0975
-hn,2023-11,316,LLMs / GenAI (general),0.1044
-hn,2023-12,277,LLMs / GenAI (general),0.0975
-hn,2024-01,243,LLMs / GenAI (general),0.0988
-hn,2024-02,297,LLMs / GenAI (general),0.0875
-hn,2024-03,259,LLMs / GenAI (general),0.0849
-hn,2024-04,244,LLMs / GenAI (general),0.127
-hn,2024-05,338,LLMs / GenAI (general),0.1213
-hn,2024-06,303,LLMs / GenAI (general),0.1188
-hn,2024-07,342,LLMs / GenAI (general),0.1257
-hn,2024-08,289,LLMs / GenAI (general),0.1626
-hn,2024-09,275,LLMs / GenAI (general),0.1527
-hn,2024-10,295,LLMs / GenAI (general),0.1051
-hn,2024-11,283,LLMs / GenAI (general),0.1449
-hn,2024-12,286,LLMs / GenAI (general),0.1469
-hn,2025-01,249,LLMs / GenAI (general),0.1285
-hn,2025-02,360,LLMs / GenAI (general),0.1167
-hn,2025-03,318,LLMs / GenAI (general),0.1384
-hn,2025-04,277,LLMs / GenAI (general),0.1625
-hn,2025-05,268,LLMs / GenAI (general),0.1455
-hn,2025-06,325,LLMs / GenAI (general),0.1692
-hn,2025-07,301,LLMs / GenAI (general),0.1927
-hn,2025-08,271,LLMs / GenAI (general),0.1661
-hn,2025-09,269,LLMs / GenAI (general),0.1599
-hn,2025-10,311,LLMs / GenAI (general),0.1704
-hn,2025-11,363,LLMs / GenAI (general),0.1763
-hn,2025-12,341,LLMs / GenAI (general),0.1408
-hn,2026-01,233,LLMs / GenAI (general),0.1888
-hn,2026-02,371,LLMs / GenAI (general),0.1644
-hn,2026-03,289,LLMs / GenAI (general),0.128
-hn,2026-04,301,LLMs / GenAI (general),0.1728
-hn,2026-05,284,LLMs / GenAI (general),0.1725
-hn,2026-06,284,LLMs / GenAI (general),0.1725
-hn,2026-07,234,LLMs / GenAI (general),0.1496
-hn,2026-08,207,LLMs / GenAI (general),0.1787
-hn,2026-09,222,LLMs / GenAI (general),0.1802
-hn,2026-10,226,LLMs / GenAI (general),0.1549
-hn,2026-11,216,LLMs / GenAI (general),0.1389
 hn,2013-01,150,Cloud (unspecified),0.02
 hn,2013-02,165,Cloud (unspecified),0.0303
 hn,2013-03,240,Cloud (unspecified),0.025
@@ -704,6 +535,173 @@ hn,2026-08,207,Cloud (unspecified),0.0676
 hn,2026-09,222,Cloud (unspecified),0.0631
 hn,2026-10,226,Cloud (unspecified),0.0398
 hn,2026-11,216,Cloud (unspecified),0.0463
+hn,2013-01,150,LLMs / GenAI (general),0.0
+hn,2013-02,165,LLMs / GenAI (general),0.0
+hn,2013-03,240,LLMs / GenAI (general),0.0
+hn,2013-04,285,LLMs / GenAI (general),0.0
+hn,2013-05,250,LLMs / GenAI (general),0.0
+hn,2013-06,210,LLMs / GenAI (general),0.0
+hn,2013-07,235,LLMs / GenAI (general),0.0
+hn,2013-08,235,LLMs / GenAI (general),0.0
+hn,2013-09,181,LLMs / GenAI (general),0.0
+hn,2013-10,321,LLMs / GenAI (general),0.0
+hn,2013-11,223,LLMs / GenAI (general),0.0
+hn,2013-12,207,LLMs / GenAI (general),0.0
+hn,2014-01,169,LLMs / GenAI (general),0.0
+hn,2014-02,257,LLMs / GenAI (general),0.0
+hn,2014-03,248,LLMs / GenAI (general),0.0
+hn,2014-04,267,LLMs / GenAI (general),0.0
+hn,2014-05,322,LLMs / GenAI (general),0.0
+hn,2014-06,262,LLMs / GenAI (general),0.0
+hn,2014-07,316,LLMs / GenAI (general),0.0
+hn,2014-08,387,LLMs / GenAI (general),0.0
+hn,2014-09,208,LLMs / GenAI (general),0.0
+hn,2014-10,290,LLMs / GenAI (general),0.0
+hn,2014-11,277,LLMs / GenAI (general),0.0
+hn,2014-12,382,LLMs / GenAI (general),0.0
+hn,2015-01,230,LLMs / GenAI (general),0.0
+hn,2015-02,422,LLMs / GenAI (general),0.0
+hn,2015-03,437,LLMs / GenAI (general),0.0
+hn,2015-04,641,LLMs / GenAI (general),0.0
+hn,2015-05,571,LLMs / GenAI (general),0.0
+hn,2015-06,497,LLMs / GenAI (general),0.0
+hn,2015-07,694,LLMs / GenAI (general),0.0
+hn,2015-08,655,LLMs / GenAI (general),0.0
+hn,2015-09,587,LLMs / GenAI (general),0.0
+hn,2015-10,513,LLMs / GenAI (general),0.0
+hn,2015-11,569,LLMs / GenAI (general),0.0
+hn,2015-12,289,LLMs / GenAI (general),0.0
+hn,2016-01,308,LLMs / GenAI (general),0.0
+hn,2016-02,539,LLMs / GenAI (general),0.0
+hn,2016-03,528,LLMs / GenAI (general),0.0
+hn,2016-04,485,LLMs / GenAI (general),0.0
+hn,2016-05,542,LLMs / GenAI (general),0.0
+hn,2016-06,605,LLMs / GenAI (general),0.0
+hn,2016-07,534,LLMs / GenAI (general),0.0
+hn,2016-08,600,LLMs / GenAI (general),0.0
+hn,2016-09,527,LLMs / GenAI (general),0.0
+hn,2016-10,636,LLMs / GenAI (general),0.0
+hn,2016-11,689,LLMs / GenAI (general),0.0
+hn,2016-12,540,LLMs / GenAI (general),0.0
+hn,2017-01,536,LLMs / GenAI (general),0.0
+hn,2017-02,811,LLMs / GenAI (general),0.0
+hn,2017-03,709,LLMs / GenAI (general),0.0
+hn,2017-04,636,LLMs / GenAI (general),0.0
+hn,2017-05,722,LLMs / GenAI (general),0.0
+hn,2017-06,650,LLMs / GenAI (general),0.0
+hn,2017-07,663,LLMs / GenAI (general),0.0
+hn,2017-08,635,LLMs / GenAI (general),0.0
+hn,2017-09,687,LLMs / GenAI (general),0.0
+hn,2017-10,788,LLMs / GenAI (general),0.0
+hn,2017-11,786,LLMs / GenAI (general),0.0
+hn,2017-12,683,LLMs / GenAI (general),0.0
+hn,2018-01,572,LLMs / GenAI (general),0.0
+hn,2018-02,685,LLMs / GenAI (general),0.0
+hn,2018-03,750,LLMs / GenAI (general),0.0
+hn,2018-04,740,LLMs / GenAI (general),0.0
+hn,2018-05,858,LLMs / GenAI (general),0.0
+hn,2018-06,668,LLMs / GenAI (general),0.0
+hn,2018-07,657,LLMs / GenAI (general),0.0
+hn,2018-08,767,LLMs / GenAI (general),0.0
+hn,2018-09,594,LLMs / GenAI (general),0.0
+hn,2018-10,785,LLMs / GenAI (general),0.0
+hn,2018-11,757,LLMs / GenAI (general),0.0
+hn,2018-12,659,LLMs / GenAI (general),0.0
+hn,2019-01,668,LLMs / GenAI (general),0.0
+hn,2019-02,611,LLMs / GenAI (general),0.0
+hn,2019-03,653,LLMs / GenAI (general),0.0
+hn,2019-04,652,LLMs / GenAI (general),0.0
+hn,2019-05,713,LLMs / GenAI (general),0.0
+hn,2019-06,576,LLMs / GenAI (general),0.0
+hn,2019-07,664,LLMs / GenAI (general),0.0
+hn,2019-08,648,LLMs / GenAI (general),0.0
+hn,2019-09,535,LLMs / GenAI (general),0.0
+hn,2019-10,631,LLMs / GenAI (general),0.0
+hn,2019-11,538,LLMs / GenAI (general),0.0
+hn,2019-12,490,LLMs / GenAI (general),0.0
+hn,2020-01,490,LLMs / GenAI (general),0.0
+hn,2020-02,493,LLMs / GenAI (general),0.0
+hn,2020-03,553,LLMs / GenAI (general),0.0
+hn,2020-04,391,LLMs / GenAI (general),0.0
+hn,2020-05,422,LLMs / GenAI (general),0.0
+hn,2020-06,430,LLMs / GenAI (general),0.0
+hn,2020-07,456,LLMs / GenAI (general),0.0
+hn,2020-08,552,LLMs / GenAI (general),0.0
+hn,2020-09,519,LLMs / GenAI (general),0.0
+hn,2020-10,622,LLMs / GenAI (general),0.0016
+hn,2020-11,593,LLMs / GenAI (general),0.0
+hn,2020-12,601,LLMs / GenAI (general),0.0
+hn,2021-01,619,LLMs / GenAI (general),0.0
+hn,2021-02,815,LLMs / GenAI (general),0.0
+hn,2021-03,780,LLMs / GenAI (general),0.0
+hn,2021-04,762,LLMs / GenAI (general),0.0
+hn,2021-05,730,LLMs / GenAI (general),0.0
+hn,2021-06,819,LLMs / GenAI (general),0.0
+hn,2021-07,739,LLMs / GenAI (general),0.0
+hn,2021-08,716,LLMs / GenAI (general),0.0
+hn,2021-09,748,LLMs / GenAI (general),0.0
+hn,2021-10,641,LLMs / GenAI (general),0.0031
+hn,2021-11,818,LLMs / GenAI (general),0.0
+hn,2021-12,632,LLMs / GenAI (general),0.0016
+hn,2022-01,566,LLMs / GenAI (general),0.0
+hn,2022-02,673,LLMs / GenAI (general),0.003
+hn,2022-03,683,LLMs / GenAI (general),0.0015
+hn,2022-04,631,LLMs / GenAI (general),0.0016
+hn,2022-05,647,LLMs / GenAI (general),0.0031
+hn,2022-06,600,LLMs / GenAI (general),0.0017
+hn,2022-07,420,LLMs / GenAI (general),0.0
+hn,2022-08,538,LLMs / GenAI (general),0.0
+hn,2022-09,432,LLMs / GenAI (general),0.0
+hn,2022-10,381,LLMs / GenAI (general),0.0105
+hn,2022-11,451,LLMs / GenAI (general),0.0133
+hn,2022-12,396,LLMs / GenAI (general),0.0101
+hn,2023-01,303,LLMs / GenAI (general),0.0132
+hn,2023-02,369,LLMs / GenAI (general),0.0271
+hn,2023-03,349,LLMs / GenAI (general),0.0401
+hn,2023-04,307,LLMs / GenAI (general),0.0456
+hn,2023-05,294,LLMs / GenAI (general),0.0578
+hn,2023-06,286,LLMs / GenAI (general),0.0629
+hn,2023-07,257,LLMs / GenAI (general),0.0856
+hn,2023-08,291,LLMs / GenAI (general),0.0756
+hn,2023-09,246,LLMs / GenAI (general),0.0813
+hn,2023-10,277,LLMs / GenAI (general),0.0975
+hn,2023-11,316,LLMs / GenAI (general),0.1044
+hn,2023-12,277,LLMs / GenAI (general),0.0975
+hn,2024-01,243,LLMs / GenAI (general),0.0988
+hn,2024-02,297,LLMs / GenAI (general),0.0875
+hn,2024-03,259,LLMs / GenAI (general),0.0849
+hn,2024-04,244,LLMs / GenAI (general),0.127
+hn,2024-05,338,LLMs / GenAI (general),0.1213
+hn,2024-06,303,LLMs / GenAI (general),0.1188
+hn,2024-07,342,LLMs / GenAI (general),0.1257
+hn,2024-08,289,LLMs / GenAI (general),0.1626
+hn,2024-09,275,LLMs / GenAI (general),0.1527
+hn,2024-10,295,LLMs / GenAI (general),0.1051
+hn,2024-11,283,LLMs / GenAI (general),0.1449
+hn,2024-12,286,LLMs / GenAI (general),0.1469
+hn,2025-01,249,LLMs / GenAI (general),0.1285
+hn,2025-02,360,LLMs / GenAI (general),0.1167
+hn,2025-03,318,LLMs / GenAI (general),0.1384
+hn,2025-04,277,LLMs / GenAI (general),0.1625
+hn,2025-05,268,LLMs / GenAI (general),0.1455
+hn,2025-06,325,LLMs / GenAI (general),0.1692
+hn,2025-07,301,LLMs / GenAI (general),0.1927
+hn,2025-08,271,LLMs / GenAI (general),0.1661
+hn,2025-09,269,LLMs / GenAI (general),0.1599
+hn,2025-10,311,LLMs / GenAI (general),0.1704
+hn,2025-11,363,LLMs / GenAI (general),0.1763
+hn,2025-12,341,LLMs / GenAI (general),0.1408
+hn,2026-01,233,LLMs / GenAI (general),0.1888
+hn,2026-02,371,LLMs / GenAI (general),0.1644
+hn,2026-03,289,LLMs / GenAI (general),0.128
+hn,2026-04,301,LLMs / GenAI (general),0.1728
+hn,2026-05,284,LLMs / GenAI (general),0.1725
+hn,2026-06,284,LLMs / GenAI (general),0.1725
+hn,2026-07,234,LLMs / GenAI (general),0.1496
+hn,2026-08,207,LLMs / GenAI (general),0.1787
+hn,2026-09,222,LLMs / GenAI (general),0.1802
+hn,2026-10,226,LLMs / GenAI (general),0.1549
+hn,2026-11,216,LLMs / GenAI (general),0.1389
 hn,2013-01,150,AI agents / agentic workflows,0.0
 hn,2013-02,165,AI agents / agentic workflows,0.0
 hn,2013-03,240,AI agents / agentic workflows,0.0
@@ -2207,173 +2205,6 @@ hn,2026-08,207,Docker,0.1014
 hn,2026-09,222,Docker,0.1081
 hn,2026-10,226,Docker,0.0398
 hn,2026-11,216,Docker,0.0694
-hn,2013-01,150,Financial services / banking domain,0.0267
-hn,2013-02,165,Financial services / banking domain,0.0303
-hn,2013-03,240,Financial services / banking domain,0.0083
-hn,2013-04,285,Financial services / banking domain,0.007
-hn,2013-05,250,Financial services / banking domain,0.012
-hn,2013-06,210,Financial services / banking domain,0.0048
-hn,2013-07,235,Financial services / banking domain,0.0213
-hn,2013-08,235,Financial services / banking domain,0.0255
-hn,2013-09,181,Financial services / banking domain,0.0166
-hn,2013-10,321,Financial services / banking domain,0.0187
-hn,2013-11,223,Financial services / banking domain,0.0269
-hn,2013-12,207,Financial services / banking domain,0.0145
-hn,2014-01,169,Financial services / banking domain,0.0
-hn,2014-02,257,Financial services / banking domain,0.0195
-hn,2014-03,248,Financial services / banking domain,0.0121
-hn,2014-04,267,Financial services / banking domain,0.0075
-hn,2014-05,322,Financial services / banking domain,0.0155
-hn,2014-06,262,Financial services / banking domain,0.0191
-hn,2014-07,316,Financial services / banking domain,0.0063
-hn,2014-08,387,Financial services / banking domain,0.0207
-hn,2014-09,208,Financial services / banking domain,0.0
-hn,2014-10,290,Financial services / banking domain,0.0379
-hn,2014-11,277,Financial services / banking domain,0.0072
-hn,2014-12,382,Financial services / banking domain,0.0131
-hn,2015-01,230,Financial services / banking domain,0.013
-hn,2015-02,422,Financial services / banking domain,0.0213
-hn,2015-03,437,Financial services / banking domain,0.0137
-hn,2015-04,641,Financial services / banking domain,0.0187
-hn,2015-05,571,Financial services / banking domain,0.0193
-hn,2015-06,497,Financial services / banking domain,0.0101
-hn,2015-07,694,Financial services / banking domain,0.0173
-hn,2015-08,655,Financial services / banking domain,0.0229
-hn,2015-09,587,Financial services / banking domain,0.0239
-hn,2015-10,513,Financial services / banking domain,0.0312
-hn,2015-11,569,Financial services / banking domain,0.0176
-hn,2015-12,289,Financial services / banking domain,0.0208
-hn,2016-01,308,Financial services / banking domain,0.0227
-hn,2016-02,539,Financial services / banking domain,0.0204
-hn,2016-03,528,Financial services / banking domain,0.0208
-hn,2016-04,485,Financial services / banking domain,0.0227
-hn,2016-05,542,Financial services / banking domain,0.0166
-hn,2016-06,605,Financial services / banking domain,0.0231
-hn,2016-07,534,Financial services / banking domain,0.0187
-hn,2016-08,600,Financial services / banking domain,0.035
-hn,2016-09,527,Financial services / banking domain,0.0266
-hn,2016-10,636,Financial services / banking domain,0.022
-hn,2016-11,689,Financial services / banking domain,0.029
-hn,2016-12,540,Financial services / banking domain,0.0426
-hn,2017-01,536,Financial services / banking domain,0.0429
-hn,2017-02,811,Financial services / banking domain,0.0345
-hn,2017-03,709,Financial services / banking domain,0.0339
-hn,2017-04,636,Financial services / banking domain,0.0377
-hn,2017-05,722,Financial services / banking domain,0.0526
-hn,2017-06,650,Financial services / banking domain,0.0385
-hn,2017-07,663,Financial services / banking domain,0.0287
-hn,2017-08,635,Financial services / banking domain,0.0331
-hn,2017-09,687,Financial services / banking domain,0.0335
-hn,2017-10,788,Financial services / banking domain,0.0305
-hn,2017-11,786,Financial services / banking domain,0.042
-hn,2017-12,683,Financial services / banking domain,0.0439
-hn,2018-01,572,Financial services / banking domain,0.0559
-hn,2018-02,685,Financial services / banking domain,0.038
-hn,2018-03,750,Financial services / banking domain,0.0347
-hn,2018-04,740,Financial services / banking domain,0.0486
-hn,2018-05,858,Financial services / banking domain,0.0455
-hn,2018-06,668,Financial services / banking domain,0.0629
-hn,2018-07,657,Financial services / banking domain,0.0472
-hn,2018-08,767,Financial services / banking domain,0.0365
-hn,2018-09,594,Financial services / banking domain,0.0623
-hn,2018-10,785,Financial services / banking domain,0.0471
-hn,2018-11,757,Financial services / banking domain,0.0396
-hn,2018-12,659,Financial services / banking domain,0.0455
-hn,2019-01,668,Financial services / banking domain,0.0389
-hn,2019-02,611,Financial services / banking domain,0.0491
-hn,2019-03,653,Financial services / banking domain,0.0383
-hn,2019-04,652,Financial services / banking domain,0.0445
-hn,2019-05,713,Financial services / banking domain,0.0407
-hn,2019-06,576,Financial services / banking domain,0.033
-hn,2019-07,664,Financial services / banking domain,0.0497
-hn,2019-08,648,Financial services / banking domain,0.0478
-hn,2019-09,535,Financial services / banking domain,0.0411
-hn,2019-10,631,Financial services / banking domain,0.0475
-hn,2019-11,538,Financial services / banking domain,0.0428
-hn,2019-12,490,Financial services / banking domain,0.0469
-hn,2020-01,490,Financial services / banking domain,0.0388
-hn,2020-02,493,Financial services / banking domain,0.0406
-hn,2020-03,553,Financial services / banking domain,0.047
-hn,2020-04,391,Financial services / banking domain,0.0435
-hn,2020-05,422,Financial services / banking domain,0.0379
-hn,2020-06,430,Financial services / banking domain,0.0349
-hn,2020-07,456,Financial services / banking domain,0.0439
-hn,2020-08,552,Financial services / banking domain,0.0308
-hn,2020-09,519,Financial services / banking domain,0.0501
-hn,2020-10,622,Financial services / banking domain,0.0402
-hn,2020-11,593,Financial services / banking domain,0.0607
-hn,2020-12,601,Financial services / banking domain,0.0466
-hn,2021-01,619,Financial services / banking domain,0.0533
-hn,2021-02,815,Financial services / banking domain,0.0491
-hn,2021-03,780,Financial services / banking domain,0.0346
-hn,2021-04,762,Financial services / banking domain,0.063
-hn,2021-05,730,Financial services / banking domain,0.0397
-hn,2021-06,819,Financial services / banking domain,0.0562
-hn,2021-07,739,Financial services / banking domain,0.0419
-hn,2021-08,716,Financial services / banking domain,0.0475
-hn,2021-09,748,Financial services / banking domain,0.0521
-hn,2021-10,641,Financial services / banking domain,0.0452
-hn,2021-11,818,Financial services / banking domain,0.0599
-hn,2021-12,632,Financial services / banking domain,0.0506
-hn,2022-01,566,Financial services / banking domain,0.0601
-hn,2022-02,673,Financial services / banking domain,0.0669
-hn,2022-03,683,Financial services / banking domain,0.0512
-hn,2022-04,631,Financial services / banking domain,0.0571
-hn,2022-05,647,Financial services / banking domain,0.0541
-hn,2022-06,600,Financial services / banking domain,0.055
-hn,2022-07,420,Financial services / banking domain,0.0429
-hn,2022-08,538,Financial services / banking domain,0.0446
-hn,2022-09,432,Financial services / banking domain,0.0486
-hn,2022-10,381,Financial services / banking domain,0.0446
-hn,2022-11,451,Financial services / banking domain,0.0443
-hn,2022-12,396,Financial services / banking domain,0.053
-hn,2023-01,303,Financial services / banking domain,0.0297
-hn,2023-02,369,Financial services / banking domain,0.0379
-hn,2023-03,349,Financial services / banking domain,0.0315
-hn,2023-04,307,Financial services / banking domain,0.0489
-hn,2023-05,294,Financial services / banking domain,0.0374
-hn,2023-06,286,Financial services / banking domain,0.0175
-hn,2023-07,257,Financial services / banking domain,0.0233
-hn,2023-08,291,Financial services / banking domain,0.0344
-hn,2023-09,246,Financial services / banking domain,0.0528
-hn,2023-10,277,Financial services / banking domain,0.0397
-hn,2023-11,316,Financial services / banking domain,0.0475
-hn,2023-12,277,Financial services / banking domain,0.0325
-hn,2024-01,243,Financial services / banking domain,0.0288
-hn,2024-02,297,Financial services / banking domain,0.0337
-hn,2024-03,259,Financial services / banking domain,0.0386
-hn,2024-04,244,Financial services / banking domain,0.041
-hn,2024-05,338,Financial services / banking domain,0.0473
-hn,2024-06,303,Financial services / banking domain,0.0297
-hn,2024-07,342,Financial services / banking domain,0.0556
-hn,2024-08,289,Financial services / banking domain,0.0277
-hn,2024-09,275,Financial services / banking domain,0.0691
-hn,2024-10,295,Financial services / banking domain,0.0508
-hn,2024-11,283,Financial services / banking domain,0.0459
-hn,2024-12,286,Financial services / banking domain,0.028
-hn,2025-01,249,Financial services / banking domain,0.0482
-hn,2025-02,360,Financial services / banking domain,0.0611
-hn,2025-03,318,Financial services / banking domain,0.0597
-hn,2025-04,277,Financial services / banking domain,0.0578
-hn,2025-05,268,Financial services / banking domain,0.0522
-hn,2025-06,325,Financial services / banking domain,0.0708
-hn,2025-07,301,Financial services / banking domain,0.0631
-hn,2025-08,271,Financial services / banking domain,0.0443
-hn,2025-09,269,Financial services / banking domain,0.0483
-hn,2025-10,311,Financial services / banking domain,0.0418
-hn,2025-11,363,Financial services / banking domain,0.0606
-hn,2025-12,341,Financial services / banking domain,0.0557
-hn,2026-01,233,Financial services / banking domain,0.0472
-hn,2026-02,371,Financial services / banking domain,0.0485
-hn,2026-03,289,Financial services / banking domain,0.0692
-hn,2026-04,301,Financial services / banking domain,0.0532
-hn,2026-05,284,Financial services / banking domain,0.0528
-hn,2026-06,284,Financial services / banking domain,0.0634
-hn,2026-07,234,Financial services / banking domain,0.0513
-hn,2026-08,207,Financial services / banking domain,0.0725
-hn,2026-09,222,Financial services / banking domain,0.0586
-hn,2026-10,226,Financial services / banking domain,0.0664
-hn,2026-11,216,Financial services / banking domain,0.0694
 hn,2013-01,150,Azure,0.0
 hn,2013-02,165,Azure,0.0061
 hn,2013-03,240,Azure,0.0
@@ -2541,6 +2372,173 @@ hn,2026-08,207,Azure,0.0338
 hn,2026-09,222,Azure,0.0315
 hn,2026-10,226,Azure,0.0221
 hn,2026-11,216,Azure,0.0278
+hn,2013-01,150,Financial services / banking domain,0.0267
+hn,2013-02,165,Financial services / banking domain,0.0303
+hn,2013-03,240,Financial services / banking domain,0.0083
+hn,2013-04,285,Financial services / banking domain,0.007
+hn,2013-05,250,Financial services / banking domain,0.012
+hn,2013-06,210,Financial services / banking domain,0.0048
+hn,2013-07,235,Financial services / banking domain,0.0213
+hn,2013-08,235,Financial services / banking domain,0.0255
+hn,2013-09,181,Financial services / banking domain,0.0166
+hn,2013-10,321,Financial services / banking domain,0.0187
+hn,2013-11,223,Financial services / banking domain,0.0269
+hn,2013-12,207,Financial services / banking domain,0.0145
+hn,2014-01,169,Financial services / banking domain,0.0
+hn,2014-02,257,Financial services / banking domain,0.0195
+hn,2014-03,248,Financial services / banking domain,0.0121
+hn,2014-04,267,Financial services / banking domain,0.0075
+hn,2014-05,322,Financial services / banking domain,0.0155
+hn,2014-06,262,Financial services / banking domain,0.0191
+hn,2014-07,316,Financial services / banking domain,0.0063
+hn,2014-08,387,Financial services / banking domain,0.0207
+hn,2014-09,208,Financial services / banking domain,0.0
+hn,2014-10,290,Financial services / banking domain,0.0379
+hn,2014-11,277,Financial services / banking domain,0.0072
+hn,2014-12,382,Financial services / banking domain,0.0131
+hn,2015-01,230,Financial services / banking domain,0.013
+hn,2015-02,422,Financial services / banking domain,0.0213
+hn,2015-03,437,Financial services / banking domain,0.0137
+hn,2015-04,641,Financial services / banking domain,0.0187
+hn,2015-05,571,Financial services / banking domain,0.0193
+hn,2015-06,497,Financial services / banking domain,0.0101
+hn,2015-07,694,Financial services / banking domain,0.0173
+hn,2015-08,655,Financial services / banking domain,0.0229
+hn,2015-09,587,Financial services / banking domain,0.0239
+hn,2015-10,513,Financial services / banking domain,0.0312
+hn,2015-11,569,Financial services / banking domain,0.0176
+hn,2015-12,289,Financial services / banking domain,0.0208
+hn,2016-01,308,Financial services / banking domain,0.0227
+hn,2016-02,539,Financial services / banking domain,0.0204
+hn,2016-03,528,Financial services / banking domain,0.0208
+hn,2016-04,485,Financial services / banking domain,0.0227
+hn,2016-05,542,Financial services / banking domain,0.0166
+hn,2016-06,605,Financial services / banking domain,0.0231
+hn,2016-07,534,Financial services / banking domain,0.0187
+hn,2016-08,600,Financial services / banking domain,0.035
+hn,2016-09,527,Financial services / banking domain,0.0266
+hn,2016-10,636,Financial services / banking domain,0.022
+hn,2016-11,689,Financial services / banking domain,0.029
+hn,2016-12,540,Financial services / banking domain,0.0426
+hn,2017-01,536,Financial services / banking domain,0.0429
+hn,2017-02,811,Financial services / banking domain,0.0345
+hn,2017-03,709,Financial services / banking domain,0.0339
+hn,2017-04,636,Financial services / banking domain,0.0377
+hn,2017-05,722,Financial services / banking domain,0.0526
+hn,2017-06,650,Financial services / banking domain,0.0385
+hn,2017-07,663,Financial services / banking domain,0.0287
+hn,2017-08,635,Financial services / banking domain,0.0331
+hn,2017-09,687,Financial services / banking domain,0.0335
+hn,2017-10,788,Financial services / banking domain,0.0305
+hn,2017-11,786,Financial services / banking domain,0.042
+hn,2017-12,683,Financial services / banking domain,0.0439
+hn,2018-01,572,Financial services / banking domain,0.0559
+hn,2018-02,685,Financial services / banking domain,0.038
+hn,2018-03,750,Financial services / banking domain,0.0347
+hn,2018-04,740,Financial services / banking domain,0.0486
+hn,2018-05,858,Financial services / banking domain,0.0455
+hn,2018-06,668,Financial services / banking domain,0.0629
+hn,2018-07,657,Financial services / banking domain,0.0472
+hn,2018-08,767,Financial services / banking domain,0.0365
+hn,2018-09,594,Financial services / banking domain,0.0623
+hn,2018-10,785,Financial services / banking domain,0.0471
+hn,2018-11,757,Financial services / banking domain,0.0396
+hn,2018-12,659,Financial services / banking domain,0.0455
+hn,2019-01,668,Financial services / banking domain,0.0389
+hn,2019-02,611,Financial services / banking domain,0.0491
+hn,2019-03,653,Financial services / banking domain,0.0383
+hn,2019-04,652,Financial services / banking domain,0.0445
+hn,2019-05,713,Financial services / banking domain,0.0407
+hn,2019-06,576,Financial services / banking domain,0.033
+hn,2019-07,664,Financial services / banking domain,0.0497
+hn,2019-08,648,Financial services / banking domain,0.0478
+hn,2019-09,535,Financial services / banking domain,0.0411
+hn,2019-10,631,Financial services / banking domain,0.0475
+hn,2019-11,538,Financial services / banking domain,0.0428
+hn,2019-12,490,Financial services / banking domain,0.0469
+hn,2020-01,490,Financial services / banking domain,0.0388
+hn,2020-02,493,Financial services / banking domain,0.0406
+hn,2020-03,553,Financial services / banking domain,0.047
+hn,2020-04,391,Financial services / banking domain,0.0435
+hn,2020-05,422,Financial services / banking domain,0.0379
+hn,2020-06,430,Financial services / banking domain,0.0349
+hn,2020-07,456,Financial services / banking domain,0.0439
+hn,2020-08,552,Financial services / banking domain,0.0308
+hn,2020-09,519,Financial services / banking domain,0.0501
+hn,2020-10,622,Financial services / banking domain,0.0402
+hn,2020-11,593,Financial services / banking domain,0.0607
+hn,2020-12,601,Financial services / banking domain,0.0466
+hn,2021-01,619,Financial services / banking domain,0.0533
+hn,2021-02,815,Financial services / banking domain,0.0491
+hn,2021-03,780,Financial services / banking domain,0.0346
+hn,2021-04,762,Financial services / banking domain,0.063
+hn,2021-05,730,Financial services / banking domain,0.0397
+hn,2021-06,819,Financial services / banking domain,0.0562
+hn,2021-07,739,Financial services / banking domain,0.0419
+hn,2021-08,716,Financial services / banking domain,0.0475
+hn,2021-09,748,Financial services / banking domain,0.0521
+hn,2021-10,641,Financial services / banking domain,0.0452
+hn,2021-11,818,Financial services / banking domain,0.0599
+hn,2021-12,632,Financial services / banking domain,0.0506
+hn,2022-01,566,Financial services / banking domain,0.0601
+hn,2022-02,673,Financial services / banking domain,0.0669
+hn,2022-03,683,Financial services / banking domain,0.0512
+hn,2022-04,631,Financial services / banking domain,0.0571
+hn,2022-05,647,Financial services / banking domain,0.0541
+hn,2022-06,600,Financial services / banking domain,0.055
+hn,2022-07,420,Financial services / banking domain,0.0429
+hn,2022-08,538,Financial services / banking domain,0.0446
+hn,2022-09,432,Financial services / banking domain,0.0486
+hn,2022-10,381,Financial services / banking domain,0.0446
+hn,2022-11,451,Financial services / banking domain,0.0443
+hn,2022-12,396,Financial services / banking domain,0.053
+hn,2023-01,303,Financial services / banking domain,0.0297
+hn,2023-02,369,Financial services / banking domain,0.0379
+hn,2023-03,349,Financial services / banking domain,0.0315
+hn,2023-04,307,Financial services / banking domain,0.0489
+hn,2023-05,294,Financial services / banking domain,0.0374
+hn,2023-06,286,Financial services / banking domain,0.0175
+hn,2023-07,257,Financial services / banking domain,0.0233
+hn,2023-08,291,Financial services / banking domain,0.0344
+hn,2023-09,246,Financial services / banking domain,0.0528
+hn,2023-10,277,Financial services / banking domain,0.0397
+hn,2023-11,316,Financial services / banking domain,0.0475
+hn,2023-12,277,Financial services / banking domain,0.0325
+hn,2024-01,243,Financial services / banking domain,0.0288
+hn,2024-02,297,Financial services / banking domain,0.0337
+hn,2024-03,259,Financial services / banking domain,0.0386
+hn,2024-04,244,Financial services / banking domain,0.041
+hn,2024-05,338,Financial services / banking domain,0.0473
+hn,2024-06,303,Financial services / banking domain,0.0297
+hn,2024-07,342,Financial services / banking domain,0.0556
+hn,2024-08,289,Financial services / banking domain,0.0277
+hn,2024-09,275,Financial services / banking domain,0.0691
+hn,2024-10,295,Financial services / banking domain,0.0508
+hn,2024-11,283,Financial services / banking domain,0.0459
+hn,2024-12,286,Financial services / banking domain,0.028
+hn,2025-01,249,Financial services / banking domain,0.0482
+hn,2025-02,360,Financial services / banking domain,0.0611
+hn,2025-03,318,Financial services / banking domain,0.0597
+hn,2025-04,277,Financial services / banking domain,0.0578
+hn,2025-05,268,Financial services / banking domain,0.0522
+hn,2025-06,325,Financial services / banking domain,0.0708
+hn,2025-07,301,Financial services / banking domain,0.0631
+hn,2025-08,271,Financial services / banking domain,0.0443
+hn,2025-09,269,Financial services / banking domain,0.0483
+hn,2025-10,311,Financial services / banking domain,0.0418
+hn,2025-11,363,Financial services / banking domain,0.0606
+hn,2025-12,341,Financial services / banking domain,0.0557
+hn,2026-01,233,Financial services / banking domain,0.0472
+hn,2026-02,371,Financial services / banking domain,0.0485
+hn,2026-03,289,Financial services / banking domain,0.0692
+hn,2026-04,301,Financial services / banking domain,0.0532
+hn,2026-05,284,Financial services / banking domain,0.0528
+hn,2026-06,284,Financial services / banking domain,0.0634
+hn,2026-07,234,Financial services / banking domain,0.0513
+hn,2026-08,207,Financial services / banking domain,0.0725
+hn,2026-09,222,Financial services / banking domain,0.0586
+hn,2026-10,226,Financial services / banking domain,0.0664
+hn,2026-11,216,Financial services / banking domain,0.0694
 hn,2013-01,150,System design / architecture,0.0067
 hn,2013-02,165,System design / architecture,0.0121
 hn,2013-03,240,System design / architecture,0.0083
@@ -2875,173 +2873,6 @@ hn,2026-08,207,GCP,0.0531
 hn,2026-09,222,GCP,0.0586
 hn,2026-10,226,GCP,0.0398
 hn,2026-11,216,GCP,0.0648
-hn,2013-01,150,C++,0.0533
-hn,2013-02,165,C++,0.0545
-hn,2013-03,240,C++,0.05
-hn,2013-04,285,C++,0.0421
-hn,2013-05,250,C++,0.06
-hn,2013-06,210,C++,0.0667
-hn,2013-07,235,C++,0.0638
-hn,2013-08,235,C++,0.0638
-hn,2013-09,181,C++,0.0608
-hn,2013-10,321,C++,0.0374
-hn,2013-11,223,C++,0.0583
-hn,2013-12,207,C++,0.0725
-hn,2014-01,169,C++,0.0651
-hn,2014-02,257,C++,0.0506
-hn,2014-03,248,C++,0.0524
-hn,2014-04,267,C++,0.0712
-hn,2014-05,322,C++,0.0404
-hn,2014-06,262,C++,0.0649
-hn,2014-07,316,C++,0.0791
-hn,2014-08,387,C++,0.1008
-hn,2014-09,208,C++,0.0721
-hn,2014-10,290,C++,0.069
-hn,2014-11,277,C++,0.0794
-hn,2014-12,382,C++,0.0628
-hn,2015-01,230,C++,0.0652
-hn,2015-02,422,C++,0.0616
-hn,2015-03,437,C++,0.0481
-hn,2015-04,641,C++,0.053
-hn,2015-05,571,C++,0.0578
-hn,2015-06,497,C++,0.0684
-hn,2015-07,694,C++,0.0576
-hn,2015-08,655,C++,0.055
-hn,2015-09,587,C++,0.0647
-hn,2015-10,513,C++,0.0507
-hn,2015-11,569,C++,0.0439
-hn,2015-12,289,C++,0.0727
-hn,2016-01,308,C++,0.0487
-hn,2016-02,539,C++,0.0594
-hn,2016-03,528,C++,0.0568
-hn,2016-04,485,C++,0.0536
-hn,2016-05,542,C++,0.0535
-hn,2016-06,605,C++,0.0661
-hn,2016-07,534,C++,0.0618
-hn,2016-08,600,C++,0.055
-hn,2016-09,527,C++,0.0626
-hn,2016-10,636,C++,0.0613
-hn,2016-11,689,C++,0.074
-hn,2016-12,540,C++,0.0741
-hn,2017-01,536,C++,0.069
-hn,2017-02,811,C++,0.0604
-hn,2017-03,709,C++,0.0578
-hn,2017-04,636,C++,0.0519
-hn,2017-05,722,C++,0.0693
-hn,2017-06,650,C++,0.0708
-hn,2017-07,663,C++,0.0603
-hn,2017-08,635,C++,0.0724
-hn,2017-09,687,C++,0.0757
-hn,2017-10,788,C++,0.0723
-hn,2017-11,786,C++,0.0687
-hn,2017-12,683,C++,0.0747
-hn,2018-01,572,C++,0.0787
-hn,2018-02,685,C++,0.0686
-hn,2018-03,750,C++,0.0667
-hn,2018-04,740,C++,0.0595
-hn,2018-05,858,C++,0.0594
-hn,2018-06,668,C++,0.0644
-hn,2018-07,657,C++,0.0594
-hn,2018-08,767,C++,0.0834
-hn,2018-09,594,C++,0.0976
-hn,2018-10,785,C++,0.0777
-hn,2018-11,757,C++,0.0713
-hn,2018-12,659,C++,0.0653
-hn,2019-01,668,C++,0.0719
-hn,2019-02,611,C++,0.0736
-hn,2019-03,653,C++,0.072
-hn,2019-04,652,C++,0.069
-hn,2019-05,713,C++,0.0659
-hn,2019-06,576,C++,0.0712
-hn,2019-07,664,C++,0.0678
-hn,2019-08,648,C++,0.0756
-hn,2019-09,535,C++,0.0561
-hn,2019-10,631,C++,0.0666
-hn,2019-11,538,C++,0.0651
-hn,2019-12,490,C++,0.0735
-hn,2020-01,490,C++,0.0653
-hn,2020-02,493,C++,0.0507
-hn,2020-03,553,C++,0.0597
-hn,2020-04,391,C++,0.0409
-hn,2020-05,422,C++,0.0592
-hn,2020-06,430,C++,0.0535
-hn,2020-07,456,C++,0.0461
-hn,2020-08,552,C++,0.0471
-hn,2020-09,519,C++,0.0424
-hn,2020-10,622,C++,0.0547
-hn,2020-11,593,C++,0.0556
-hn,2020-12,601,C++,0.0499
-hn,2021-01,619,C++,0.0517
-hn,2021-02,815,C++,0.0515
-hn,2021-03,780,C++,0.0615
-hn,2021-04,762,C++,0.0512
-hn,2021-05,730,C++,0.0479
-hn,2021-06,819,C++,0.0537
-hn,2021-07,739,C++,0.069
-hn,2021-08,716,C++,0.0587
-hn,2021-09,748,C++,0.0615
-hn,2021-10,641,C++,0.0546
-hn,2021-11,818,C++,0.055
-hn,2021-12,632,C++,0.0665
-hn,2022-01,566,C++,0.0512
-hn,2022-02,673,C++,0.055
-hn,2022-03,683,C++,0.0586
-hn,2022-04,631,C++,0.065
-hn,2022-05,647,C++,0.0649
-hn,2022-06,600,C++,0.05
-hn,2022-07,420,C++,0.05
-hn,2022-08,538,C++,0.0706
-hn,2022-09,432,C++,0.0648
-hn,2022-10,381,C++,0.0761
-hn,2022-11,451,C++,0.0643
-hn,2022-12,396,C++,0.0404
-hn,2023-01,303,C++,0.0693
-hn,2023-02,369,C++,0.0813
-hn,2023-03,349,C++,0.0831
-hn,2023-04,307,C++,0.0619
-hn,2023-05,294,C++,0.051
-hn,2023-06,286,C++,0.0664
-hn,2023-07,257,C++,0.0661
-hn,2023-08,291,C++,0.055
-hn,2023-09,246,C++,0.0528
-hn,2023-10,277,C++,0.0614
-hn,2023-11,316,C++,0.057
-hn,2023-12,277,C++,0.0469
-hn,2024-01,243,C++,0.0412
-hn,2024-02,297,C++,0.0707
-hn,2024-03,259,C++,0.0811
-hn,2024-04,244,C++,0.0615
-hn,2024-05,338,C++,0.0385
-hn,2024-06,303,C++,0.0429
-hn,2024-07,342,C++,0.038
-hn,2024-08,289,C++,0.0519
-hn,2024-09,275,C++,0.0473
-hn,2024-10,295,C++,0.0576
-hn,2024-11,283,C++,0.0459
-hn,2024-12,286,C++,0.042
-hn,2025-01,249,C++,0.0321
-hn,2025-02,360,C++,0.0361
-hn,2025-03,318,C++,0.0377
-hn,2025-04,277,C++,0.0397
-hn,2025-05,268,C++,0.0336
-hn,2025-06,325,C++,0.0431
-hn,2025-07,301,C++,0.0399
-hn,2025-08,271,C++,0.0369
-hn,2025-09,269,C++,0.052
-hn,2025-10,311,C++,0.0482
-hn,2025-11,363,C++,0.0248
-hn,2025-12,341,C++,0.0323
-hn,2026-01,233,C++,0.0558
-hn,2026-02,371,C++,0.0377
-hn,2026-03,289,C++,0.0519
-hn,2026-04,301,C++,0.0399
-hn,2026-05,284,C++,0.0423
-hn,2026-06,284,C++,0.0387
-hn,2026-07,234,C++,0.047
-hn,2026-08,207,C++,0.058
-hn,2026-09,222,C++,0.045
-hn,2026-10,226,C++,0.0531
-hn,2026-11,216,C++,0.0602
 hn,2013-01,150,REST APIs,0.04
 hn,2013-02,165,REST APIs,0.0364
 hn,2013-03,240,REST APIs,0.0375
@@ -3209,340 +3040,173 @@ hn,2026-08,207,REST APIs,0.029
 hn,2026-09,222,REST APIs,0.0315
 hn,2026-10,226,REST APIs,0.0487
 hn,2026-11,216,REST APIs,0.037
-hn,2013-01,150,Go,0.0133
-hn,2013-02,165,Go,0.0061
-hn,2013-03,240,Go,0.0042
-hn,2013-04,285,Go,0.007
-hn,2013-05,250,Go,0.016
-hn,2013-06,210,Go,0.0286
-hn,2013-07,235,Go,0.0
-hn,2013-08,235,Go,0.0255
-hn,2013-09,181,Go,0.0166
-hn,2013-10,321,Go,0.0312
-hn,2013-11,223,Go,0.0269
-hn,2013-12,207,Go,0.0193
-hn,2014-01,169,Go,0.0178
-hn,2014-02,257,Go,0.0233
-hn,2014-03,248,Go,0.0403
-hn,2014-04,267,Go,0.0524
-hn,2014-05,322,Go,0.0528
-hn,2014-06,262,Go,0.0496
-hn,2014-07,316,Go,0.0538
-hn,2014-08,387,Go,0.062
-hn,2014-09,208,Go,0.0625
-hn,2014-10,290,Go,0.0517
-hn,2014-11,277,Go,0.0542
-hn,2014-12,382,Go,0.0524
-hn,2015-01,230,Go,0.0609
-hn,2015-02,422,Go,0.0711
-hn,2015-03,437,Go,0.0549
-hn,2015-04,641,Go,0.0577
-hn,2015-05,571,Go,0.0665
-hn,2015-06,497,Go,0.0443
-hn,2015-07,694,Go,0.062
-hn,2015-08,655,Go,0.0595
-hn,2015-09,587,Go,0.0767
-hn,2015-10,513,Go,0.0858
-hn,2015-11,569,Go,0.065
-hn,2015-12,289,Go,0.0934
-hn,2016-01,308,Go,0.1006
-hn,2016-02,539,Go,0.0779
-hn,2016-03,528,Go,0.0701
-hn,2016-04,485,Go,0.0784
-hn,2016-05,542,Go,0.1052
-hn,2016-06,605,Go,0.1041
-hn,2016-07,534,Go,0.0805
-hn,2016-08,600,Go,0.1017
-hn,2016-09,527,Go,0.1101
-hn,2016-10,636,Go,0.1006
-hn,2016-11,689,Go,0.1045
-hn,2016-12,540,Go,0.113
-hn,2017-01,536,Go,0.0877
-hn,2017-02,811,Go,0.0826
-hn,2017-03,709,Go,0.086
-hn,2017-04,636,Go,0.0975
-hn,2017-05,722,Go,0.097
-hn,2017-06,650,Go,0.0877
-hn,2017-07,663,Go,0.0935
-hn,2017-08,635,Go,0.1055
-hn,2017-09,687,Go,0.0917
-hn,2017-10,788,Go,0.0964
-hn,2017-11,786,Go,0.0891
-hn,2017-12,683,Go,0.0966
-hn,2018-01,572,Go,0.0944
-hn,2018-02,685,Go,0.0978
-hn,2018-03,750,Go,0.1093
-hn,2018-04,740,Go,0.1176
-hn,2018-05,858,Go,0.1014
-hn,2018-06,668,Go,0.1033
-hn,2018-07,657,Go,0.1065
-hn,2018-08,767,Go,0.1317
-hn,2018-09,594,Go,0.1279
-hn,2018-10,785,Go,0.1172
-hn,2018-11,757,Go,0.1255
-hn,2018-12,659,Go,0.1032
-hn,2019-01,668,Go,0.1093
-hn,2019-02,611,Go,0.1162
-hn,2019-03,653,Go,0.1087
-hn,2019-04,652,Go,0.1181
-hn,2019-05,713,Go,0.108
-hn,2019-06,576,Go,0.1076
-hn,2019-07,664,Go,0.1265
-hn,2019-08,648,Go,0.1049
-hn,2019-09,535,Go,0.1159
-hn,2019-10,631,Go,0.122
-hn,2019-11,538,Go,0.1004
-hn,2019-12,490,Go,0.1082
-hn,2020-01,490,Go,0.1061
-hn,2020-02,493,Go,0.0892
-hn,2020-03,553,Go,0.0778
-hn,2020-04,391,Go,0.0793
-hn,2020-05,422,Go,0.0972
-hn,2020-06,430,Go,0.0907
-hn,2020-07,456,Go,0.0833
-hn,2020-08,552,Go,0.1214
-hn,2020-09,519,Go,0.1002
-hn,2020-10,622,Go,0.0997
-hn,2020-11,593,Go,0.1079
-hn,2020-12,601,Go,0.1148
-hn,2021-01,619,Go,0.0969
-hn,2021-02,815,Go,0.1006
-hn,2021-03,780,Go,0.1115
-hn,2021-04,762,Go,0.1129
-hn,2021-05,730,Go,0.1123
-hn,2021-06,819,Go,0.0916
-hn,2021-07,739,Go,0.1015
-hn,2021-08,716,Go,0.1006
-hn,2021-09,748,Go,0.0842
-hn,2021-10,641,Go,0.1045
-hn,2021-11,818,Go,0.1064
-hn,2021-12,632,Go,0.1013
-hn,2022-01,566,Go,0.1078
-hn,2022-02,673,Go,0.11
-hn,2022-03,683,Go,0.1245
-hn,2022-04,631,Go,0.1014
-hn,2022-05,647,Go,0.1113
-hn,2022-06,600,Go,0.1083
-hn,2022-07,420,Go,0.1048
-hn,2022-08,538,Go,0.0911
-hn,2022-09,432,Go,0.0856
-hn,2022-10,381,Go,0.105
-hn,2022-11,451,Go,0.1175
-hn,2022-12,396,Go,0.1061
-hn,2023-01,303,Go,0.0792
-hn,2023-02,369,Go,0.0921
-hn,2023-03,349,Go,0.0946
-hn,2023-04,307,Go,0.0977
-hn,2023-05,294,Go,0.1156
-hn,2023-06,286,Go,0.1049
-hn,2023-07,257,Go,0.0934
-hn,2023-08,291,Go,0.0893
-hn,2023-09,246,Go,0.0813
-hn,2023-10,277,Go,0.0722
-hn,2023-11,316,Go,0.0759
-hn,2023-12,277,Go,0.0722
-hn,2024-01,243,Go,0.07
-hn,2024-02,297,Go,0.0572
-hn,2024-03,259,Go,0.0811
-hn,2024-04,244,Go,0.0943
-hn,2024-05,338,Go,0.0799
-hn,2024-06,303,Go,0.1023
-hn,2024-07,342,Go,0.0673
-hn,2024-08,289,Go,0.0727
-hn,2024-09,275,Go,0.08
-hn,2024-10,295,Go,0.0881
-hn,2024-11,283,Go,0.0601
-hn,2024-12,286,Go,0.0839
-hn,2025-01,249,Go,0.0442
-hn,2025-02,360,Go,0.0778
-hn,2025-03,318,Go,0.0849
-hn,2025-04,277,Go,0.083
-hn,2025-05,268,Go,0.0933
-hn,2025-06,325,Go,0.08
-hn,2025-07,301,Go,0.093
-hn,2025-08,271,Go,0.0886
-hn,2025-09,269,Go,0.0781
-hn,2025-10,311,Go,0.0611
-hn,2025-11,363,Go,0.0937
-hn,2025-12,341,Go,0.0762
-hn,2026-01,233,Go,0.0687
-hn,2026-02,371,Go,0.0755
-hn,2026-03,289,Go,0.0761
-hn,2026-04,301,Go,0.0731
-hn,2026-05,284,Go,0.0739
-hn,2026-06,284,Go,0.0951
-hn,2026-07,234,Go,0.047
-hn,2026-08,207,Go,0.0725
-hn,2026-09,222,Go,0.0586
-hn,2026-10,226,Go,0.0664
-hn,2026-11,216,Go,0.0741
-hn,2013-01,150,Linux,0.1133
-hn,2013-02,165,Linux,0.1091
-hn,2013-03,240,Linux,0.0833
-hn,2013-04,285,Linux,0.0842
-hn,2013-05,250,Linux,0.144
-hn,2013-06,210,Linux,0.1143
-hn,2013-07,235,Linux,0.1319
-hn,2013-08,235,Linux,0.1702
-hn,2013-09,181,Linux,0.1271
-hn,2013-10,321,Linux,0.1059
-hn,2013-11,223,Linux,0.1121
-hn,2013-12,207,Linux,0.0773
-hn,2014-01,169,Linux,0.1124
-hn,2014-02,257,Linux,0.1206
-hn,2014-03,248,Linux,0.1048
-hn,2014-04,267,Linux,0.1199
-hn,2014-05,322,Linux,0.1025
-hn,2014-06,262,Linux,0.1107
-hn,2014-07,316,Linux,0.1076
-hn,2014-08,387,Linux,0.155
-hn,2014-09,208,Linux,0.1731
-hn,2014-10,290,Linux,0.1724
-hn,2014-11,277,Linux,0.1372
-hn,2014-12,382,Linux,0.1387
-hn,2015-01,230,Linux,0.1304
-hn,2015-02,422,Linux,0.1161
-hn,2015-03,437,Linux,0.0938
-hn,2015-04,641,Linux,0.0655
-hn,2015-05,571,Linux,0.0893
-hn,2015-06,497,Linux,0.0905
-hn,2015-07,694,Linux,0.0893
-hn,2015-08,655,Linux,0.0916
-hn,2015-09,587,Linux,0.0869
-hn,2015-10,513,Linux,0.0858
-hn,2015-11,569,Linux,0.0668
-hn,2015-12,289,Linux,0.0761
-hn,2016-01,308,Linux,0.0844
-hn,2016-02,539,Linux,0.0761
-hn,2016-03,528,Linux,0.0644
-hn,2016-04,485,Linux,0.0722
-hn,2016-05,542,Linux,0.0756
-hn,2016-06,605,Linux,0.0711
-hn,2016-07,534,Linux,0.0599
-hn,2016-08,600,Linux,0.0567
-hn,2016-09,527,Linux,0.0816
-hn,2016-10,636,Linux,0.0849
-hn,2016-11,689,Linux,0.0813
-hn,2016-12,540,Linux,0.0926
-hn,2017-01,536,Linux,0.0858
-hn,2017-02,811,Linux,0.0851
-hn,2017-03,709,Linux,0.079
-hn,2017-04,636,Linux,0.066
-hn,2017-05,722,Linux,0.0706
-hn,2017-06,650,Linux,0.0723
-hn,2017-07,663,Linux,0.0679
-hn,2017-08,635,Linux,0.0756
-hn,2017-09,687,Linux,0.0684
-hn,2017-10,788,Linux,0.0799
-hn,2017-11,786,Linux,0.0674
-hn,2017-12,683,Linux,0.0717
-hn,2018-01,572,Linux,0.0559
-hn,2018-02,685,Linux,0.0672
-hn,2018-03,750,Linux,0.0667
-hn,2018-04,740,Linux,0.0689
-hn,2018-05,858,Linux,0.0641
-hn,2018-06,668,Linux,0.0539
-hn,2018-07,657,Linux,0.0624
-hn,2018-08,767,Linux,0.0652
-hn,2018-09,594,Linux,0.0758
-hn,2018-10,785,Linux,0.0701
-hn,2018-11,757,Linux,0.0476
-hn,2018-12,659,Linux,0.0531
-hn,2019-01,668,Linux,0.0659
-hn,2019-02,611,Linux,0.0589
-hn,2019-03,653,Linux,0.075
-hn,2019-04,652,Linux,0.0598
-hn,2019-05,713,Linux,0.0645
-hn,2019-06,576,Linux,0.0538
-hn,2019-07,664,Linux,0.0542
-hn,2019-08,648,Linux,0.0633
-hn,2019-09,535,Linux,0.0467
-hn,2019-10,631,Linux,0.0602
-hn,2019-11,538,Linux,0.0558
-hn,2019-12,490,Linux,0.0653
-hn,2020-01,490,Linux,0.0714
-hn,2020-02,493,Linux,0.0426
-hn,2020-03,553,Linux,0.0615
-hn,2020-04,391,Linux,0.0639
-hn,2020-05,422,Linux,0.0474
-hn,2020-06,430,Linux,0.0581
-hn,2020-07,456,Linux,0.0504
-hn,2020-08,552,Linux,0.0634
-hn,2020-09,519,Linux,0.0751
-hn,2020-10,622,Linux,0.0691
-hn,2020-11,593,Linux,0.059
-hn,2020-12,601,Linux,0.0715
-hn,2021-01,619,Linux,0.0533
-hn,2021-02,815,Linux,0.054
-hn,2021-03,780,Linux,0.059
-hn,2021-04,762,Linux,0.063
-hn,2021-05,730,Linux,0.0671
-hn,2021-06,819,Linux,0.0574
-hn,2021-07,739,Linux,0.0528
-hn,2021-08,716,Linux,0.0559
-hn,2021-09,748,Linux,0.0468
-hn,2021-10,641,Linux,0.0515
-hn,2021-11,818,Linux,0.0477
-hn,2021-12,632,Linux,0.0554
-hn,2022-01,566,Linux,0.0618
-hn,2022-02,673,Linux,0.052
-hn,2022-03,683,Linux,0.0498
-hn,2022-04,631,Linux,0.0539
-hn,2022-05,647,Linux,0.051
-hn,2022-06,600,Linux,0.0533
-hn,2022-07,420,Linux,0.069
-hn,2022-08,538,Linux,0.0595
-hn,2022-09,432,Linux,0.0602
-hn,2022-10,381,Linux,0.0604
-hn,2022-11,451,Linux,0.0466
-hn,2022-12,396,Linux,0.0429
-hn,2023-01,303,Linux,0.0495
-hn,2023-02,369,Linux,0.0569
-hn,2023-03,349,Linux,0.063
-hn,2023-04,307,Linux,0.0261
-hn,2023-05,294,Linux,0.0476
-hn,2023-06,286,Linux,0.0629
-hn,2023-07,257,Linux,0.0661
-hn,2023-08,291,Linux,0.0722
-hn,2023-09,246,Linux,0.0407
-hn,2023-10,277,Linux,0.0433
-hn,2023-11,316,Linux,0.0316
-hn,2023-12,277,Linux,0.0433
-hn,2024-01,243,Linux,0.0453
-hn,2024-02,297,Linux,0.0505
-hn,2024-03,259,Linux,0.0463
-hn,2024-04,244,Linux,0.0492
-hn,2024-05,338,Linux,0.0503
-hn,2024-06,303,Linux,0.0264
-hn,2024-07,342,Linux,0.038
-hn,2024-08,289,Linux,0.0311
-hn,2024-09,275,Linux,0.0436
-hn,2024-10,295,Linux,0.0373
-hn,2024-11,283,Linux,0.0389
-hn,2024-12,286,Linux,0.0315
-hn,2025-01,249,Linux,0.0361
-hn,2025-02,360,Linux,0.0361
-hn,2025-03,318,Linux,0.0409
-hn,2025-04,277,Linux,0.0397
-hn,2025-05,268,Linux,0.056
-hn,2025-06,325,Linux,0.0431
-hn,2025-07,301,Linux,0.0399
-hn,2025-08,271,Linux,0.0332
-hn,2025-09,269,Linux,0.0372
-hn,2025-10,311,Linux,0.045
-hn,2025-11,363,Linux,0.0358
-hn,2025-12,341,Linux,0.0557
-hn,2026-01,233,Linux,0.0429
-hn,2026-02,371,Linux,0.0377
-hn,2026-03,289,Linux,0.0554
-hn,2026-04,301,Linux,0.0432
-hn,2026-05,284,Linux,0.0563
-hn,2026-06,284,Linux,0.0493
-hn,2026-07,234,Linux,0.0342
-hn,2026-08,207,Linux,0.0531
-hn,2026-09,222,Linux,0.0541
-hn,2026-10,226,Linux,0.0531
-hn,2026-11,216,Linux,0.0694
+hn,2013-01,150,C++,0.0533
+hn,2013-02,165,C++,0.0545
+hn,2013-03,240,C++,0.05
+hn,2013-04,285,C++,0.0421
+hn,2013-05,250,C++,0.06
+hn,2013-06,210,C++,0.0667
+hn,2013-07,235,C++,0.0638
+hn,2013-08,235,C++,0.0638
+hn,2013-09,181,C++,0.0608
+hn,2013-10,321,C++,0.0374
+hn,2013-11,223,C++,0.0583
+hn,2013-12,207,C++,0.0725
+hn,2014-01,169,C++,0.0651
+hn,2014-02,257,C++,0.0506
+hn,2014-03,248,C++,0.0524
+hn,2014-04,267,C++,0.0712
+hn,2014-05,322,C++,0.0404
+hn,2014-06,262,C++,0.0649
+hn,2014-07,316,C++,0.0791
+hn,2014-08,387,C++,0.1008
+hn,2014-09,208,C++,0.0721
+hn,2014-10,290,C++,0.069
+hn,2014-11,277,C++,0.0794
+hn,2014-12,382,C++,0.0628
+hn,2015-01,230,C++,0.0652
+hn,2015-02,422,C++,0.0616
+hn,2015-03,437,C++,0.0481
+hn,2015-04,641,C++,0.053
+hn,2015-05,571,C++,0.0578
+hn,2015-06,497,C++,0.0684
+hn,2015-07,694,C++,0.0576
+hn,2015-08,655,C++,0.055
+hn,2015-09,587,C++,0.0647
+hn,2015-10,513,C++,0.0507
+hn,2015-11,569,C++,0.0439
+hn,2015-12,289,C++,0.0727
+hn,2016-01,308,C++,0.0487
+hn,2016-02,539,C++,0.0594
+hn,2016-03,528,C++,0.0568
+hn,2016-04,485,C++,0.0536
+hn,2016-05,542,C++,0.0535
+hn,2016-06,605,C++,0.0661
+hn,2016-07,534,C++,0.0618
+hn,2016-08,600,C++,0.055
+hn,2016-09,527,C++,0.0626
+hn,2016-10,636,C++,0.0613
+hn,2016-11,689,C++,0.074
+hn,2016-12,540,C++,0.0741
+hn,2017-01,536,C++,0.069
+hn,2017-02,811,C++,0.0604
+hn,2017-03,709,C++,0.0578
+hn,2017-04,636,C++,0.0519
+hn,2017-05,722,C++,0.0693
+hn,2017-06,650,C++,0.0708
+hn,2017-07,663,C++,0.0603
+hn,2017-08,635,C++,0.0724
+hn,2017-09,687,C++,0.0757
+hn,2017-10,788,C++,0.0723
+hn,2017-11,786,C++,0.0687
+hn,2017-12,683,C++,0.0747
+hn,2018-01,572,C++,0.0787
+hn,2018-02,685,C++,0.0686
+hn,2018-03,750,C++,0.0667
+hn,2018-04,740,C++,0.0595
+hn,2018-05,858,C++,0.0594
+hn,2018-06,668,C++,0.0644
+hn,2018-07,657,C++,0.0594
+hn,2018-08,767,C++,0.0834
+hn,2018-09,594,C++,0.0976
+hn,2018-10,785,C++,0.0777
+hn,2018-11,757,C++,0.0713
+hn,2018-12,659,C++,0.0653
+hn,2019-01,668,C++,0.0719
+hn,2019-02,611,C++,0.0736
+hn,2019-03,653,C++,0.072
+hn,2019-04,652,C++,0.069
+hn,2019-05,713,C++,0.0659
+hn,2019-06,576,C++,0.0712
+hn,2019-07,664,C++,0.0678
+hn,2019-08,648,C++,0.0756
+hn,2019-09,535,C++,0.0561
+hn,2019-10,631,C++,0.0666
+hn,2019-11,538,C++,0.0651
+hn,2019-12,490,C++,0.0735
+hn,2020-01,490,C++,0.0653
+hn,2020-02,493,C++,0.0507
+hn,2020-03,553,C++,0.0597
+hn,2020-04,391,C++,0.0409
+hn,2020-05,422,C++,0.0592
+hn,2020-06,430,C++,0.0535
+hn,2020-07,456,C++,0.0461
+hn,2020-08,552,C++,0.0471
+hn,2020-09,519,C++,0.0424
+hn,2020-10,622,C++,0.0547
+hn,2020-11,593,C++,0.0556
+hn,2020-12,601,C++,0.0499
+hn,2021-01,619,C++,0.0517
+hn,2021-02,815,C++,0.0515
+hn,2021-03,780,C++,0.0615
+hn,2021-04,762,C++,0.0512
+hn,2021-05,730,C++,0.0479
+hn,2021-06,819,C++,0.0537
+hn,2021-07,739,C++,0.069
+hn,2021-08,716,C++,0.0587
+hn,2021-09,748,C++,0.0615
+hn,2021-10,641,C++,0.0546
+hn,2021-11,818,C++,0.055
+hn,2021-12,632,C++,0.0665
+hn,2022-01,566,C++,0.0512
+hn,2022-02,673,C++,0.055
+hn,2022-03,683,C++,0.0586
+hn,2022-04,631,C++,0.065
+hn,2022-05,647,C++,0.0649
+hn,2022-06,600,C++,0.05
+hn,2022-07,420,C++,0.05
+hn,2022-08,538,C++,0.0706
+hn,2022-09,432,C++,0.0648
+hn,2022-10,381,C++,0.0761
+hn,2022-11,451,C++,0.0643
+hn,2022-12,396,C++,0.0404
+hn,2023-01,303,C++,0.0693
+hn,2023-02,369,C++,0.0813
+hn,2023-03,349,C++,0.0831
+hn,2023-04,307,C++,0.0619
+hn,2023-05,294,C++,0.051
+hn,2023-06,286,C++,0.0664
+hn,2023-07,257,C++,0.0661
+hn,2023-08,291,C++,0.055
+hn,2023-09,246,C++,0.0528
+hn,2023-10,277,C++,0.0614
+hn,2023-11,316,C++,0.057
+hn,2023-12,277,C++,0.0469
+hn,2024-01,243,C++,0.0412
+hn,2024-02,297,C++,0.0707
+hn,2024-03,259,C++,0.0811
+hn,2024-04,244,C++,0.0615
+hn,2024-05,338,C++,0.0385
+hn,2024-06,303,C++,0.0429
+hn,2024-07,342,C++,0.038
+hn,2024-08,289,C++,0.0519
+hn,2024-09,275,C++,0.0473
+hn,2024-10,295,C++,0.0576
+hn,2024-11,283,C++,0.0459
+hn,2024-12,286,C++,0.042
+hn,2025-01,249,C++,0.0321
+hn,2025-02,360,C++,0.0361
+hn,2025-03,318,C++,0.0377
+hn,2025-04,277,C++,0.0397
+hn,2025-05,268,C++,0.0336
+hn,2025-06,325,C++,0.0431
+hn,2025-07,301,C++,0.0399
+hn,2025-08,271,C++,0.0369
+hn,2025-09,269,C++,0.052
+hn,2025-10,311,C++,0.0482
+hn,2025-11,363,C++,0.0248
+hn,2025-12,341,C++,0.0323
+hn,2026-01,233,C++,0.0558
+hn,2026-02,371,C++,0.0377
+hn,2026-03,289,C++,0.0519
+hn,2026-04,301,C++,0.0399
+hn,2026-05,284,C++,0.0423
+hn,2026-06,284,C++,0.0387
+hn,2026-07,234,C++,0.047
+hn,2026-08,207,C++,0.058
+hn,2026-09,222,C++,0.045
+hn,2026-10,226,C++,0.0531
+hn,2026-11,216,C++,0.0602
 hn,2013-01,150,Frontend (general),0.24
 hn,2013-02,165,Frontend (general),0.2242
 hn,2013-03,240,Frontend (general),0.2917
@@ -3710,6 +3374,173 @@ hn,2026-08,207,Frontend (general),0.1353
 hn,2026-09,222,Frontend (general),0.0766
 hn,2026-10,226,Frontend (general),0.0619
 hn,2026-11,216,Frontend (general),0.0926
+hn,2013-01,150,Linux,0.1133
+hn,2013-02,165,Linux,0.1091
+hn,2013-03,240,Linux,0.0833
+hn,2013-04,285,Linux,0.0842
+hn,2013-05,250,Linux,0.144
+hn,2013-06,210,Linux,0.1143
+hn,2013-07,235,Linux,0.1319
+hn,2013-08,235,Linux,0.1702
+hn,2013-09,181,Linux,0.1271
+hn,2013-10,321,Linux,0.1059
+hn,2013-11,223,Linux,0.1121
+hn,2013-12,207,Linux,0.0773
+hn,2014-01,169,Linux,0.1124
+hn,2014-02,257,Linux,0.1206
+hn,2014-03,248,Linux,0.1048
+hn,2014-04,267,Linux,0.1199
+hn,2014-05,322,Linux,0.1025
+hn,2014-06,262,Linux,0.1107
+hn,2014-07,316,Linux,0.1076
+hn,2014-08,387,Linux,0.155
+hn,2014-09,208,Linux,0.1731
+hn,2014-10,290,Linux,0.1724
+hn,2014-11,277,Linux,0.1372
+hn,2014-12,382,Linux,0.1387
+hn,2015-01,230,Linux,0.1304
+hn,2015-02,422,Linux,0.1161
+hn,2015-03,437,Linux,0.0938
+hn,2015-04,641,Linux,0.0655
+hn,2015-05,571,Linux,0.0893
+hn,2015-06,497,Linux,0.0905
+hn,2015-07,694,Linux,0.0893
+hn,2015-08,655,Linux,0.0916
+hn,2015-09,587,Linux,0.0869
+hn,2015-10,513,Linux,0.0858
+hn,2015-11,569,Linux,0.0668
+hn,2015-12,289,Linux,0.0761
+hn,2016-01,308,Linux,0.0844
+hn,2016-02,539,Linux,0.0761
+hn,2016-03,528,Linux,0.0644
+hn,2016-04,485,Linux,0.0722
+hn,2016-05,542,Linux,0.0756
+hn,2016-06,605,Linux,0.0711
+hn,2016-07,534,Linux,0.0599
+hn,2016-08,600,Linux,0.0567
+hn,2016-09,527,Linux,0.0816
+hn,2016-10,636,Linux,0.0849
+hn,2016-11,689,Linux,0.0813
+hn,2016-12,540,Linux,0.0926
+hn,2017-01,536,Linux,0.0858
+hn,2017-02,811,Linux,0.0851
+hn,2017-03,709,Linux,0.079
+hn,2017-04,636,Linux,0.066
+hn,2017-05,722,Linux,0.0706
+hn,2017-06,650,Linux,0.0723
+hn,2017-07,663,Linux,0.0679
+hn,2017-08,635,Linux,0.0756
+hn,2017-09,687,Linux,0.0684
+hn,2017-10,788,Linux,0.0799
+hn,2017-11,786,Linux,0.0674
+hn,2017-12,683,Linux,0.0717
+hn,2018-01,572,Linux,0.0559
+hn,2018-02,685,Linux,0.0672
+hn,2018-03,750,Linux,0.0667
+hn,2018-04,740,Linux,0.0689
+hn,2018-05,858,Linux,0.0641
+hn,2018-06,668,Linux,0.0539
+hn,2018-07,657,Linux,0.0624
+hn,2018-08,767,Linux,0.0652
+hn,2018-09,594,Linux,0.0758
+hn,2018-10,785,Linux,0.0701
+hn,2018-11,757,Linux,0.0476
+hn,2018-12,659,Linux,0.0531
+hn,2019-01,668,Linux,0.0659
+hn,2019-02,611,Linux,0.0589
+hn,2019-03,653,Linux,0.075
+hn,2019-04,652,Linux,0.0598
+hn,2019-05,713,Linux,0.0645
+hn,2019-06,576,Linux,0.0538
+hn,2019-07,664,Linux,0.0542
+hn,2019-08,648,Linux,0.0633
+hn,2019-09,535,Linux,0.0467
+hn,2019-10,631,Linux,0.0602
+hn,2019-11,538,Linux,0.0558
+hn,2019-12,490,Linux,0.0653
+hn,2020-01,490,Linux,0.0714
+hn,2020-02,493,Linux,0.0426
+hn,2020-03,553,Linux,0.0615
+hn,2020-04,391,Linux,0.0639
+hn,2020-05,422,Linux,0.0474
+hn,2020-06,430,Linux,0.0581
+hn,2020-07,456,Linux,0.0504
+hn,2020-08,552,Linux,0.0634
+hn,2020-09,519,Linux,0.0751
+hn,2020-10,622,Linux,0.0691
+hn,2020-11,593,Linux,0.059
+hn,2020-12,601,Linux,0.0715
+hn,2021-01,619,Linux,0.0533
+hn,2021-02,815,Linux,0.054
+hn,2021-03,780,Linux,0.059
+hn,2021-04,762,Linux,0.063
+hn,2021-05,730,Linux,0.0671
+hn,2021-06,819,Linux,0.0574
+hn,2021-07,739,Linux,0.0528
+hn,2021-08,716,Linux,0.0559
+hn,2021-09,748,Linux,0.0468
+hn,2021-10,641,Linux,0.0515
+hn,2021-11,818,Linux,0.0477
+hn,2021-12,632,Linux,0.0554
+hn,2022-01,566,Linux,0.0618
+hn,2022-02,673,Linux,0.052
+hn,2022-03,683,Linux,0.0498
+hn,2022-04,631,Linux,0.0539
+hn,2022-05,647,Linux,0.051
+hn,2022-06,600,Linux,0.0533
+hn,2022-07,420,Linux,0.069
+hn,2022-08,538,Linux,0.0595
+hn,2022-09,432,Linux,0.0602
+hn,2022-10,381,Linux,0.0604
+hn,2022-11,451,Linux,0.0466
+hn,2022-12,396,Linux,0.0429
+hn,2023-01,303,Linux,0.0495
+hn,2023-02,369,Linux,0.0569
+hn,2023-03,349,Linux,0.063
+hn,2023-04,307,Linux,0.0261
+hn,2023-05,294,Linux,0.0476
+hn,2023-06,286,Linux,0.0629
+hn,2023-07,257,Linux,0.0661
+hn,2023-08,291,Linux,0.0722
+hn,2023-09,246,Linux,0.0407
+hn,2023-10,277,Linux,0.0433
+hn,2023-11,316,Linux,0.0316
+hn,2023-12,277,Linux,0.0433
+hn,2024-01,243,Linux,0.0453
+hn,2024-02,297,Linux,0.0505
+hn,2024-03,259,Linux,0.0463
+hn,2024-04,244,Linux,0.0492
+hn,2024-05,338,Linux,0.0503
+hn,2024-06,303,Linux,0.0264
+hn,2024-07,342,Linux,0.038
+hn,2024-08,289,Linux,0.0311
+hn,2024-09,275,Linux,0.0436
+hn,2024-10,295,Linux,0.0373
+hn,2024-11,283,Linux,0.0389
+hn,2024-12,286,Linux,0.0315
+hn,2025-01,249,Linux,0.0361
+hn,2025-02,360,Linux,0.0361
+hn,2025-03,318,Linux,0.0409
+hn,2025-04,277,Linux,0.0397
+hn,2025-05,268,Linux,0.056
+hn,2025-06,325,Linux,0.0431
+hn,2025-07,301,Linux,0.0399
+hn,2025-08,271,Linux,0.0332
+hn,2025-09,269,Linux,0.0372
+hn,2025-10,311,Linux,0.045
+hn,2025-11,363,Linux,0.0358
+hn,2025-12,341,Linux,0.0557
+hn,2026-01,233,Linux,0.0429
+hn,2026-02,371,Linux,0.0377
+hn,2026-03,289,Linux,0.0554
+hn,2026-04,301,Linux,0.0432
+hn,2026-05,284,Linux,0.0563
+hn,2026-06,284,Linux,0.0493
+hn,2026-07,234,Linux,0.0342
+hn,2026-08,207,Linux,0.0531
+hn,2026-09,222,Linux,0.0541
+hn,2026-10,226,Linux,0.0531
+hn,2026-11,216,Linux,0.0694
 hn,2013-01,150,TypeScript,0.0
 hn,2013-02,165,TypeScript,0.0
 hn,2013-03,240,TypeScript,0.0
@@ -3877,6 +3708,173 @@ hn,2026-08,207,TypeScript,0.2464
 hn,2026-09,222,TypeScript,0.2117
 hn,2026-10,226,TypeScript,0.2478
 hn,2026-11,216,TypeScript,0.2222
+hn,2013-01,150,Go,0.0133
+hn,2013-02,165,Go,0.0061
+hn,2013-03,240,Go,0.0042
+hn,2013-04,285,Go,0.007
+hn,2013-05,250,Go,0.016
+hn,2013-06,210,Go,0.0286
+hn,2013-07,235,Go,0.0
+hn,2013-08,235,Go,0.0255
+hn,2013-09,181,Go,0.0166
+hn,2013-10,321,Go,0.0312
+hn,2013-11,223,Go,0.0269
+hn,2013-12,207,Go,0.0193
+hn,2014-01,169,Go,0.0178
+hn,2014-02,257,Go,0.0233
+hn,2014-03,248,Go,0.0403
+hn,2014-04,267,Go,0.0524
+hn,2014-05,322,Go,0.0528
+hn,2014-06,262,Go,0.0496
+hn,2014-07,316,Go,0.0538
+hn,2014-08,387,Go,0.062
+hn,2014-09,208,Go,0.0625
+hn,2014-10,290,Go,0.0517
+hn,2014-11,277,Go,0.0542
+hn,2014-12,382,Go,0.0524
+hn,2015-01,230,Go,0.0609
+hn,2015-02,422,Go,0.0711
+hn,2015-03,437,Go,0.0549
+hn,2015-04,641,Go,0.0577
+hn,2015-05,571,Go,0.0665
+hn,2015-06,497,Go,0.0443
+hn,2015-07,694,Go,0.062
+hn,2015-08,655,Go,0.0595
+hn,2015-09,587,Go,0.0767
+hn,2015-10,513,Go,0.0858
+hn,2015-11,569,Go,0.065
+hn,2015-12,289,Go,0.0934
+hn,2016-01,308,Go,0.1006
+hn,2016-02,539,Go,0.0779
+hn,2016-03,528,Go,0.0701
+hn,2016-04,485,Go,0.0784
+hn,2016-05,542,Go,0.1052
+hn,2016-06,605,Go,0.1041
+hn,2016-07,534,Go,0.0805
+hn,2016-08,600,Go,0.1017
+hn,2016-09,527,Go,0.1101
+hn,2016-10,636,Go,0.1006
+hn,2016-11,689,Go,0.1045
+hn,2016-12,540,Go,0.113
+hn,2017-01,536,Go,0.0877
+hn,2017-02,811,Go,0.0826
+hn,2017-03,709,Go,0.086
+hn,2017-04,636,Go,0.0975
+hn,2017-05,722,Go,0.097
+hn,2017-06,650,Go,0.0877
+hn,2017-07,663,Go,0.0935
+hn,2017-08,635,Go,0.1055
+hn,2017-09,687,Go,0.0917
+hn,2017-10,788,Go,0.0964
+hn,2017-11,786,Go,0.0891
+hn,2017-12,683,Go,0.0966
+hn,2018-01,572,Go,0.0944
+hn,2018-02,685,Go,0.0978
+hn,2018-03,750,Go,0.1093
+hn,2018-04,740,Go,0.1176
+hn,2018-05,858,Go,0.1014
+hn,2018-06,668,Go,0.1033
+hn,2018-07,657,Go,0.1065
+hn,2018-08,767,Go,0.1317
+hn,2018-09,594,Go,0.1279
+hn,2018-10,785,Go,0.1172
+hn,2018-11,757,Go,0.1255
+hn,2018-12,659,Go,0.1032
+hn,2019-01,668,Go,0.1093
+hn,2019-02,611,Go,0.1162
+hn,2019-03,653,Go,0.1087
+hn,2019-04,652,Go,0.1181
+hn,2019-05,713,Go,0.108
+hn,2019-06,576,Go,0.1076
+hn,2019-07,664,Go,0.1265
+hn,2019-08,648,Go,0.1049
+hn,2019-09,535,Go,0.1159
+hn,2019-10,631,Go,0.122
+hn,2019-11,538,Go,0.1004
+hn,2019-12,490,Go,0.1082
+hn,2020-01,490,Go,0.1061
+hn,2020-02,493,Go,0.0892
+hn,2020-03,553,Go,0.0778
+hn,2020-04,391,Go,0.0793
+hn,2020-05,422,Go,0.0972
+hn,2020-06,430,Go,0.0907
+hn,2020-07,456,Go,0.0833
+hn,2020-08,552,Go,0.1214
+hn,2020-09,519,Go,0.1002
+hn,2020-10,622,Go,0.0997
+hn,2020-11,593,Go,0.1079
+hn,2020-12,601,Go,0.1148
+hn,2021-01,619,Go,0.0969
+hn,2021-02,815,Go,0.1006
+hn,2021-03,780,Go,0.1115
+hn,2021-04,762,Go,0.1129
+hn,2021-05,730,Go,0.1123
+hn,2021-06,819,Go,0.0916
+hn,2021-07,739,Go,0.1015
+hn,2021-08,716,Go,0.1006
+hn,2021-09,748,Go,0.0842
+hn,2021-10,641,Go,0.1045
+hn,2021-11,818,Go,0.1064
+hn,2021-12,632,Go,0.1013
+hn,2022-01,566,Go,0.1078
+hn,2022-02,673,Go,0.11
+hn,2022-03,683,Go,0.1245
+hn,2022-04,631,Go,0.1014
+hn,2022-05,647,Go,0.1113
+hn,2022-06,600,Go,0.1083
+hn,2022-07,420,Go,0.1048
+hn,2022-08,538,Go,0.0911
+hn,2022-09,432,Go,0.0856
+hn,2022-10,381,Go,0.105
+hn,2022-11,451,Go,0.1175
+hn,2022-12,396,Go,0.1061
+hn,2023-01,303,Go,0.0792
+hn,2023-02,369,Go,0.0921
+hn,2023-03,349,Go,0.0946
+hn,2023-04,307,Go,0.0977
+hn,2023-05,294,Go,0.1156
+hn,2023-06,286,Go,0.1049
+hn,2023-07,257,Go,0.0934
+hn,2023-08,291,Go,0.0893
+hn,2023-09,246,Go,0.0813
+hn,2023-10,277,Go,0.0722
+hn,2023-11,316,Go,0.0759
+hn,2023-12,277,Go,0.0722
+hn,2024-01,243,Go,0.07
+hn,2024-02,297,Go,0.0572
+hn,2024-03,259,Go,0.0811
+hn,2024-04,244,Go,0.0943
+hn,2024-05,338,Go,0.0799
+hn,2024-06,303,Go,0.1023
+hn,2024-07,342,Go,0.0673
+hn,2024-08,289,Go,0.0727
+hn,2024-09,275,Go,0.08
+hn,2024-10,295,Go,0.0881
+hn,2024-11,283,Go,0.0601
+hn,2024-12,286,Go,0.0839
+hn,2025-01,249,Go,0.0442
+hn,2025-02,360,Go,0.0778
+hn,2025-03,318,Go,0.0849
+hn,2025-04,277,Go,0.083
+hn,2025-05,268,Go,0.0933
+hn,2025-06,325,Go,0.08
+hn,2025-07,301,Go,0.093
+hn,2025-08,271,Go,0.0886
+hn,2025-09,269,Go,0.0781
+hn,2025-10,311,Go,0.0611
+hn,2025-11,363,Go,0.0937
+hn,2025-12,341,Go,0.0762
+hn,2026-01,233,Go,0.0687
+hn,2026-02,371,Go,0.0755
+hn,2026-03,289,Go,0.0761
+hn,2026-04,301,Go,0.0731
+hn,2026-05,284,Go,0.0739
+hn,2026-06,284,Go,0.0951
+hn,2026-07,234,Go,0.047
+hn,2026-08,207,Go,0.0725
+hn,2026-09,222,Go,0.0586
+hn,2026-10,226,Go,0.0664
+hn,2026-11,216,Go,0.0741
 hn,2013-01,150,Data pipelines / ETL,0.0067
 hn,2013-02,165,Data pipelines / ETL,0.0061
 hn,2013-03,240,Data pipelines / ETL,0.0042
@@ -4545,173 +4543,6 @@ hn,2026-08,207,Incident response / on-call,0.0145
 hn,2026-09,222,Incident response / on-call,0.018
 hn,2026-10,226,Incident response / on-call,0.0177
 hn,2026-11,216,Incident response / on-call,0.0139
-hn,2013-01,150,Data structures & algorithms,0.0333
-hn,2013-02,165,Data structures & algorithms,0.0182
-hn,2013-03,240,Data structures & algorithms,0.0333
-hn,2013-04,285,Data structures & algorithms,0.0386
-hn,2013-05,250,Data structures & algorithms,0.036
-hn,2013-06,210,Data structures & algorithms,0.0619
-hn,2013-07,235,Data structures & algorithms,0.0553
-hn,2013-08,235,Data structures & algorithms,0.0681
-hn,2013-09,181,Data structures & algorithms,0.0829
-hn,2013-10,321,Data structures & algorithms,0.0436
-hn,2013-11,223,Data structures & algorithms,0.0583
-hn,2013-12,207,Data structures & algorithms,0.0483
-hn,2014-01,169,Data structures & algorithms,0.0296
-hn,2014-02,257,Data structures & algorithms,0.0389
-hn,2014-03,248,Data structures & algorithms,0.0605
-hn,2014-04,267,Data structures & algorithms,0.0562
-hn,2014-05,322,Data structures & algorithms,0.0528
-hn,2014-06,262,Data structures & algorithms,0.0573
-hn,2014-07,316,Data structures & algorithms,0.0696
-hn,2014-08,387,Data structures & algorithms,0.0439
-hn,2014-09,208,Data structures & algorithms,0.0673
-hn,2014-10,290,Data structures & algorithms,0.0586
-hn,2014-11,277,Data structures & algorithms,0.065
-hn,2014-12,382,Data structures & algorithms,0.055
-hn,2015-01,230,Data structures & algorithms,0.0652
-hn,2015-02,422,Data structures & algorithms,0.0664
-hn,2015-03,437,Data structures & algorithms,0.0435
-hn,2015-04,641,Data structures & algorithms,0.0374
-hn,2015-05,571,Data structures & algorithms,0.0455
-hn,2015-06,497,Data structures & algorithms,0.0443
-hn,2015-07,694,Data structures & algorithms,0.0533
-hn,2015-08,655,Data structures & algorithms,0.0458
-hn,2015-09,587,Data structures & algorithms,0.0375
-hn,2015-10,513,Data structures & algorithms,0.0351
-hn,2015-11,569,Data structures & algorithms,0.0369
-hn,2015-12,289,Data structures & algorithms,0.0554
-hn,2016-01,308,Data structures & algorithms,0.0519
-hn,2016-02,539,Data structures & algorithms,0.0482
-hn,2016-03,528,Data structures & algorithms,0.0492
-hn,2016-04,485,Data structures & algorithms,0.0289
-hn,2016-05,542,Data structures & algorithms,0.048
-hn,2016-06,605,Data structures & algorithms,0.0496
-hn,2016-07,534,Data structures & algorithms,0.0412
-hn,2016-08,600,Data structures & algorithms,0.055
-hn,2016-09,527,Data structures & algorithms,0.0512
-hn,2016-10,636,Data structures & algorithms,0.0456
-hn,2016-11,689,Data structures & algorithms,0.0493
-hn,2016-12,540,Data structures & algorithms,0.0519
-hn,2017-01,536,Data structures & algorithms,0.0485
-hn,2017-02,811,Data structures & algorithms,0.0345
-hn,2017-03,709,Data structures & algorithms,0.0395
-hn,2017-04,636,Data structures & algorithms,0.0519
-hn,2017-05,722,Data structures & algorithms,0.0499
-hn,2017-06,650,Data structures & algorithms,0.0354
-hn,2017-07,663,Data structures & algorithms,0.0483
-hn,2017-08,635,Data structures & algorithms,0.0472
-hn,2017-09,687,Data structures & algorithms,0.0364
-hn,2017-10,788,Data structures & algorithms,0.047
-hn,2017-11,786,Data structures & algorithms,0.0369
-hn,2017-12,683,Data structures & algorithms,0.0381
-hn,2018-01,572,Data structures & algorithms,0.0385
-hn,2018-02,685,Data structures & algorithms,0.0365
-hn,2018-03,750,Data structures & algorithms,0.0467
-hn,2018-04,740,Data structures & algorithms,0.0473
-hn,2018-05,858,Data structures & algorithms,0.0373
-hn,2018-06,668,Data structures & algorithms,0.0449
-hn,2018-07,657,Data structures & algorithms,0.0335
-hn,2018-08,767,Data structures & algorithms,0.0391
-hn,2018-09,594,Data structures & algorithms,0.0438
-hn,2018-10,785,Data structures & algorithms,0.0408
-hn,2018-11,757,Data structures & algorithms,0.0357
-hn,2018-12,659,Data structures & algorithms,0.0425
-hn,2019-01,668,Data structures & algorithms,0.0449
-hn,2019-02,611,Data structures & algorithms,0.0409
-hn,2019-03,653,Data structures & algorithms,0.0352
-hn,2019-04,652,Data structures & algorithms,0.0429
-hn,2019-05,713,Data structures & algorithms,0.0407
-hn,2019-06,576,Data structures & algorithms,0.0365
-hn,2019-07,664,Data structures & algorithms,0.0361
-hn,2019-08,648,Data structures & algorithms,0.037
-hn,2019-09,535,Data structures & algorithms,0.0411
-hn,2019-10,631,Data structures & algorithms,0.0349
-hn,2019-11,538,Data structures & algorithms,0.039
-hn,2019-12,490,Data structures & algorithms,0.0429
-hn,2020-01,490,Data structures & algorithms,0.0286
-hn,2020-02,493,Data structures & algorithms,0.0284
-hn,2020-03,553,Data structures & algorithms,0.0325
-hn,2020-04,391,Data structures & algorithms,0.0435
-hn,2020-05,422,Data structures & algorithms,0.0355
-hn,2020-06,430,Data structures & algorithms,0.0256
-hn,2020-07,456,Data structures & algorithms,0.0329
-hn,2020-08,552,Data structures & algorithms,0.0272
-hn,2020-09,519,Data structures & algorithms,0.025
-hn,2020-10,622,Data structures & algorithms,0.0193
-hn,2020-11,593,Data structures & algorithms,0.0253
-hn,2020-12,601,Data structures & algorithms,0.02
-hn,2021-01,619,Data structures & algorithms,0.021
-hn,2021-02,815,Data structures & algorithms,0.0221
-hn,2021-03,780,Data structures & algorithms,0.0192
-hn,2021-04,762,Data structures & algorithms,0.0315
-hn,2021-05,730,Data structures & algorithms,0.0219
-hn,2021-06,819,Data structures & algorithms,0.0159
-hn,2021-07,739,Data structures & algorithms,0.0284
-hn,2021-08,716,Data structures & algorithms,0.0223
-hn,2021-09,748,Data structures & algorithms,0.0374
-hn,2021-10,641,Data structures & algorithms,0.0296
-hn,2021-11,818,Data structures & algorithms,0.0208
-hn,2021-12,632,Data structures & algorithms,0.0206
-hn,2022-01,566,Data structures & algorithms,0.0247
-hn,2022-02,673,Data structures & algorithms,0.0208
-hn,2022-03,683,Data structures & algorithms,0.0307
-hn,2022-04,631,Data structures & algorithms,0.0317
-hn,2022-05,647,Data structures & algorithms,0.0294
-hn,2022-06,600,Data structures & algorithms,0.03
-hn,2022-07,420,Data structures & algorithms,0.0357
-hn,2022-08,538,Data structures & algorithms,0.0223
-hn,2022-09,432,Data structures & algorithms,0.037
-hn,2022-10,381,Data structures & algorithms,0.0499
-hn,2022-11,451,Data structures & algorithms,0.0288
-hn,2022-12,396,Data structures & algorithms,0.0227
-hn,2023-01,303,Data structures & algorithms,0.0495
-hn,2023-02,369,Data structures & algorithms,0.0461
-hn,2023-03,349,Data structures & algorithms,0.0315
-hn,2023-04,307,Data structures & algorithms,0.0326
-hn,2023-05,294,Data structures & algorithms,0.0408
-hn,2023-06,286,Data structures & algorithms,0.0385
-hn,2023-07,257,Data structures & algorithms,0.0311
-hn,2023-08,291,Data structures & algorithms,0.0412
-hn,2023-09,246,Data structures & algorithms,0.0366
-hn,2023-10,277,Data structures & algorithms,0.0289
-hn,2023-11,316,Data structures & algorithms,0.0285
-hn,2023-12,277,Data structures & algorithms,0.0144
-hn,2024-01,243,Data structures & algorithms,0.0206
-hn,2024-02,297,Data structures & algorithms,0.0471
-hn,2024-03,259,Data structures & algorithms,0.027
-hn,2024-04,244,Data structures & algorithms,0.0205
-hn,2024-05,338,Data structures & algorithms,0.0385
-hn,2024-06,303,Data structures & algorithms,0.0396
-hn,2024-07,342,Data structures & algorithms,0.0292
-hn,2024-08,289,Data structures & algorithms,0.0311
-hn,2024-09,275,Data structures & algorithms,0.04
-hn,2024-10,295,Data structures & algorithms,0.0407
-hn,2024-11,283,Data structures & algorithms,0.0212
-hn,2024-12,286,Data structures & algorithms,0.0245
-hn,2025-01,249,Data structures & algorithms,0.0161
-hn,2025-02,360,Data structures & algorithms,0.0222
-hn,2025-03,318,Data structures & algorithms,0.0252
-hn,2025-04,277,Data structures & algorithms,0.0397
-hn,2025-05,268,Data structures & algorithms,0.0299
-hn,2025-06,325,Data structures & algorithms,0.0338
-hn,2025-07,301,Data structures & algorithms,0.0432
-hn,2025-08,271,Data structures & algorithms,0.0369
-hn,2025-09,269,Data structures & algorithms,0.0297
-hn,2025-10,311,Data structures & algorithms,0.0354
-hn,2025-11,363,Data structures & algorithms,0.022
-hn,2025-12,341,Data structures & algorithms,0.0293
-hn,2026-01,233,Data structures & algorithms,0.0258
-hn,2026-02,371,Data structures & algorithms,0.0243
-hn,2026-03,289,Data structures & algorithms,0.0173
-hn,2026-04,301,Data structures & algorithms,0.0332
-hn,2026-05,284,Data structures & algorithms,0.0246
-hn,2026-06,284,Data structures & algorithms,0.0211
-hn,2026-07,234,Data structures & algorithms,0.0214
-hn,2026-08,207,Data structures & algorithms,0.0338
-hn,2026-09,222,Data structures & algorithms,0.0405
-hn,2026-10,226,Data structures & algorithms,0.0398
-hn,2026-11,216,Data structures & algorithms,0.0185
 hn,2013-01,150,React,0.0
 hn,2013-02,165,React,0.0
 hn,2013-03,240,React,0.0
@@ -4879,173 +4710,340 @@ hn,2026-08,207,React,0.2174
 hn,2026-09,222,React,0.1847
 hn,2026-10,226,React,0.2389
 hn,2026-11,216,React,0.213
-hn,2013-01,150,OOP / design patterns,0.0333
-hn,2013-02,165,OOP / design patterns,0.0242
-hn,2013-03,240,OOP / design patterns,0.0167
-hn,2013-04,285,OOP / design patterns,0.0175
-hn,2013-05,250,OOP / design patterns,0.056
-hn,2013-06,210,OOP / design patterns,0.0429
-hn,2013-07,235,OOP / design patterns,0.034
-hn,2013-08,235,OOP / design patterns,0.034
-hn,2013-09,181,OOP / design patterns,0.0055
-hn,2013-10,321,OOP / design patterns,0.0374
-hn,2013-11,223,OOP / design patterns,0.0359
-hn,2013-12,207,OOP / design patterns,0.029
-hn,2014-01,169,OOP / design patterns,0.0355
-hn,2014-02,257,OOP / design patterns,0.035
-hn,2014-03,248,OOP / design patterns,0.0403
-hn,2014-04,267,OOP / design patterns,0.0487
-hn,2014-05,322,OOP / design patterns,0.0528
-hn,2014-06,262,OOP / design patterns,0.042
-hn,2014-07,316,OOP / design patterns,0.0253
-hn,2014-08,387,OOP / design patterns,0.0362
-hn,2014-09,208,OOP / design patterns,0.0288
-hn,2014-10,290,OOP / design patterns,0.0414
-hn,2014-11,277,OOP / design patterns,0.0217
-hn,2014-12,382,OOP / design patterns,0.0497
-hn,2015-01,230,OOP / design patterns,0.0391
-hn,2015-02,422,OOP / design patterns,0.0474
-hn,2015-03,437,OOP / design patterns,0.0297
-hn,2015-04,641,OOP / design patterns,0.0406
-hn,2015-05,571,OOP / design patterns,0.035
-hn,2015-06,497,OOP / design patterns,0.0342
-hn,2015-07,694,OOP / design patterns,0.0216
-hn,2015-08,655,OOP / design patterns,0.0351
-hn,2015-09,587,OOP / design patterns,0.029
-hn,2015-10,513,OOP / design patterns,0.0136
-hn,2015-11,569,OOP / design patterns,0.0193
-hn,2015-12,289,OOP / design patterns,0.0069
-hn,2016-01,308,OOP / design patterns,0.0227
-hn,2016-02,539,OOP / design patterns,0.0241
-hn,2016-03,528,OOP / design patterns,0.036
-hn,2016-04,485,OOP / design patterns,0.0144
-hn,2016-05,542,OOP / design patterns,0.024
-hn,2016-06,605,OOP / design patterns,0.0231
-hn,2016-07,534,OOP / design patterns,0.0225
-hn,2016-08,600,OOP / design patterns,0.025
-hn,2016-09,527,OOP / design patterns,0.038
-hn,2016-10,636,OOP / design patterns,0.0283
-hn,2016-11,689,OOP / design patterns,0.0348
-hn,2016-12,540,OOP / design patterns,0.0296
-hn,2017-01,536,OOP / design patterns,0.041
-hn,2017-02,811,OOP / design patterns,0.0333
-hn,2017-03,709,OOP / design patterns,0.0282
-hn,2017-04,636,OOP / design patterns,0.0267
-hn,2017-05,722,OOP / design patterns,0.0332
-hn,2017-06,650,OOP / design patterns,0.0215
-hn,2017-07,663,OOP / design patterns,0.0287
-hn,2017-08,635,OOP / design patterns,0.0378
-hn,2017-09,687,OOP / design patterns,0.0291
-hn,2017-10,788,OOP / design patterns,0.0254
-hn,2017-11,786,OOP / design patterns,0.0216
-hn,2017-12,683,OOP / design patterns,0.0205
-hn,2018-01,572,OOP / design patterns,0.0175
-hn,2018-02,685,OOP / design patterns,0.0204
-hn,2018-03,750,OOP / design patterns,0.0227
-hn,2018-04,740,OOP / design patterns,0.0284
-hn,2018-05,858,OOP / design patterns,0.0245
-hn,2018-06,668,OOP / design patterns,0.024
-hn,2018-07,657,OOP / design patterns,0.0259
-hn,2018-08,767,OOP / design patterns,0.0222
-hn,2018-09,594,OOP / design patterns,0.0152
-hn,2018-10,785,OOP / design patterns,0.0115
-hn,2018-11,757,OOP / design patterns,0.0159
-hn,2018-12,659,OOP / design patterns,0.0182
-hn,2019-01,668,OOP / design patterns,0.018
-hn,2019-02,611,OOP / design patterns,0.0164
-hn,2019-03,653,OOP / design patterns,0.026
-hn,2019-04,652,OOP / design patterns,0.0153
-hn,2019-05,713,OOP / design patterns,0.0196
-hn,2019-06,576,OOP / design patterns,0.0312
-hn,2019-07,664,OOP / design patterns,0.0226
-hn,2019-08,648,OOP / design patterns,0.0262
-hn,2019-09,535,OOP / design patterns,0.0206
-hn,2019-10,631,OOP / design patterns,0.0222
-hn,2019-11,538,OOP / design patterns,0.0242
-hn,2019-12,490,OOP / design patterns,0.0265
-hn,2020-01,490,OOP / design patterns,0.0286
-hn,2020-02,493,OOP / design patterns,0.0284
-hn,2020-03,553,OOP / design patterns,0.0145
-hn,2020-04,391,OOP / design patterns,0.0102
-hn,2020-05,422,OOP / design patterns,0.0261
-hn,2020-06,430,OOP / design patterns,0.0233
-hn,2020-07,456,OOP / design patterns,0.0154
-hn,2020-08,552,OOP / design patterns,0.0145
-hn,2020-09,519,OOP / design patterns,0.0212
-hn,2020-10,622,OOP / design patterns,0.0241
-hn,2020-11,593,OOP / design patterns,0.0219
-hn,2020-12,601,OOP / design patterns,0.0183
-hn,2021-01,619,OOP / design patterns,0.0113
-hn,2021-02,815,OOP / design patterns,0.0184
-hn,2021-03,780,OOP / design patterns,0.0218
-hn,2021-04,762,OOP / design patterns,0.0197
-hn,2021-05,730,OOP / design patterns,0.0137
-hn,2021-06,819,OOP / design patterns,0.011
-hn,2021-07,739,OOP / design patterns,0.0162
-hn,2021-08,716,OOP / design patterns,0.0196
-hn,2021-09,748,OOP / design patterns,0.016
-hn,2021-10,641,OOP / design patterns,0.0172
-hn,2021-11,818,OOP / design patterns,0.0147
-hn,2021-12,632,OOP / design patterns,0.0142
-hn,2022-01,566,OOP / design patterns,0.0194
-hn,2022-02,673,OOP / design patterns,0.0119
-hn,2022-03,683,OOP / design patterns,0.0088
-hn,2022-04,631,OOP / design patterns,0.0174
-hn,2022-05,647,OOP / design patterns,0.0232
-hn,2022-06,600,OOP / design patterns,0.0183
-hn,2022-07,420,OOP / design patterns,0.0214
-hn,2022-08,538,OOP / design patterns,0.0186
-hn,2022-09,432,OOP / design patterns,0.0208
-hn,2022-10,381,OOP / design patterns,0.0157
-hn,2022-11,451,OOP / design patterns,0.0111
-hn,2022-12,396,OOP / design patterns,0.0051
-hn,2023-01,303,OOP / design patterns,0.0165
-hn,2023-02,369,OOP / design patterns,0.0163
-hn,2023-03,349,OOP / design patterns,0.0143
-hn,2023-04,307,OOP / design patterns,0.0228
-hn,2023-05,294,OOP / design patterns,0.0272
-hn,2023-06,286,OOP / design patterns,0.0105
-hn,2023-07,257,OOP / design patterns,0.0233
-hn,2023-08,291,OOP / design patterns,0.0137
-hn,2023-09,246,OOP / design patterns,0.0081
-hn,2023-10,277,OOP / design patterns,0.0144
-hn,2023-11,316,OOP / design patterns,0.0095
-hn,2023-12,277,OOP / design patterns,0.0108
-hn,2024-01,243,OOP / design patterns,0.0165
-hn,2024-02,297,OOP / design patterns,0.0303
-hn,2024-03,259,OOP / design patterns,0.0193
-hn,2024-04,244,OOP / design patterns,0.0287
-hn,2024-05,338,OOP / design patterns,0.0059
-hn,2024-06,303,OOP / design patterns,0.0165
-hn,2024-07,342,OOP / design patterns,0.0088
-hn,2024-08,289,OOP / design patterns,0.0104
-hn,2024-09,275,OOP / design patterns,0.0145
-hn,2024-10,295,OOP / design patterns,0.0102
-hn,2024-11,283,OOP / design patterns,0.0177
-hn,2024-12,286,OOP / design patterns,0.0105
-hn,2025-01,249,OOP / design patterns,0.008
-hn,2025-02,360,OOP / design patterns,0.0083
-hn,2025-03,318,OOP / design patterns,0.0126
-hn,2025-04,277,OOP / design patterns,0.0181
-hn,2025-05,268,OOP / design patterns,0.0149
-hn,2025-06,325,OOP / design patterns,0.0185
-hn,2025-07,301,OOP / design patterns,0.0133
-hn,2025-08,271,OOP / design patterns,0.0221
-hn,2025-09,269,OOP / design patterns,0.0186
-hn,2025-10,311,OOP / design patterns,0.0064
-hn,2025-11,363,OOP / design patterns,0.0083
-hn,2025-12,341,OOP / design patterns,0.0147
-hn,2026-01,233,OOP / design patterns,0.0086
-hn,2026-02,371,OOP / design patterns,0.0108
-hn,2026-03,289,OOP / design patterns,0.0173
-hn,2026-04,301,OOP / design patterns,0.0133
-hn,2026-05,284,OOP / design patterns,0.0141
-hn,2026-06,284,OOP / design patterns,0.0141
-hn,2026-07,234,OOP / design patterns,0.0128
-hn,2026-08,207,OOP / design patterns,0.0048
-hn,2026-09,222,OOP / design patterns,0.009
-hn,2026-10,226,OOP / design patterns,0.0177
-hn,2026-11,216,OOP / design patterns,0.0139
+hn,2013-01,150,JavaScript,0.32
+hn,2013-02,165,JavaScript,0.2485
+hn,2013-03,240,JavaScript,0.2625
+hn,2013-04,285,JavaScript,0.2456
+hn,2013-05,250,JavaScript,0.304
+hn,2013-06,210,JavaScript,0.3238
+hn,2013-07,235,JavaScript,0.2979
+hn,2013-08,235,JavaScript,0.3447
+hn,2013-09,181,JavaScript,0.2486
+hn,2013-10,321,JavaScript,0.2741
+hn,2013-11,223,JavaScript,0.287
+hn,2013-12,207,JavaScript,0.2319
+hn,2014-01,169,JavaScript,0.3373
+hn,2014-02,257,JavaScript,0.3113
+hn,2014-03,248,JavaScript,0.2903
+hn,2014-04,267,JavaScript,0.2921
+hn,2014-05,322,JavaScript,0.2516
+hn,2014-06,262,JavaScript,0.2672
+hn,2014-07,316,JavaScript,0.2753
+hn,2014-08,387,JavaScript,0.2997
+hn,2014-09,208,JavaScript,0.399
+hn,2014-10,290,JavaScript,0.2931
+hn,2014-11,277,JavaScript,0.3321
+hn,2014-12,382,JavaScript,0.3115
+hn,2015-01,230,JavaScript,0.3087
+hn,2015-02,422,JavaScript,0.2512
+hn,2015-03,437,JavaScript,0.2265
+hn,2015-04,641,JavaScript,0.2324
+hn,2015-05,571,JavaScript,0.2382
+hn,2015-06,497,JavaScript,0.2414
+hn,2015-07,694,JavaScript,0.232
+hn,2015-08,655,JavaScript,0.2122
+hn,2015-09,587,JavaScript,0.2112
+hn,2015-10,513,JavaScript,0.2164
+hn,2015-11,569,JavaScript,0.2179
+hn,2015-12,289,JavaScript,0.218
+hn,2016-01,308,JavaScript,0.2435
+hn,2016-02,539,JavaScript,0.2096
+hn,2016-03,528,JavaScript,0.233
+hn,2016-04,485,JavaScript,0.2082
+hn,2016-05,542,JavaScript,0.2214
+hn,2016-06,605,JavaScript,0.1868
+hn,2016-07,534,JavaScript,0.2191
+hn,2016-08,600,JavaScript,0.2167
+hn,2016-09,527,JavaScript,0.2182
+hn,2016-10,636,JavaScript,0.2107
+hn,2016-11,689,JavaScript,0.2206
+hn,2016-12,540,JavaScript,0.187
+hn,2017-01,536,JavaScript,0.1922
+hn,2017-02,811,JavaScript,0.1973
+hn,2017-03,709,JavaScript,0.1946
+hn,2017-04,636,JavaScript,0.1903
+hn,2017-05,722,JavaScript,0.205
+hn,2017-06,650,JavaScript,0.1892
+hn,2017-07,663,JavaScript,0.1885
+hn,2017-08,635,JavaScript,0.1874
+hn,2017-09,687,JavaScript,0.2067
+hn,2017-10,788,JavaScript,0.2081
+hn,2017-11,786,JavaScript,0.2087
+hn,2017-12,683,JavaScript,0.1947
+hn,2018-01,572,JavaScript,0.2115
+hn,2018-02,685,JavaScript,0.2073
+hn,2018-03,750,JavaScript,0.1667
+hn,2018-04,740,JavaScript,0.1811
+hn,2018-05,858,JavaScript,0.1632
+hn,2018-06,668,JavaScript,0.1976
+hn,2018-07,657,JavaScript,0.1689
+hn,2018-08,767,JavaScript,0.1656
+hn,2018-09,594,JavaScript,0.1717
+hn,2018-10,785,JavaScript,0.1936
+hn,2018-11,757,JavaScript,0.1532
+hn,2018-12,659,JavaScript,0.1624
+hn,2019-01,668,JavaScript,0.1707
+hn,2019-02,611,JavaScript,0.1637
+hn,2019-03,653,JavaScript,0.1776
+hn,2019-04,652,JavaScript,0.158
+hn,2019-05,713,JavaScript,0.1515
+hn,2019-06,576,JavaScript,0.1615
+hn,2019-07,664,JavaScript,0.1506
+hn,2019-08,648,JavaScript,0.1836
+hn,2019-09,535,JavaScript,0.1626
+hn,2019-10,631,JavaScript,0.1775
+hn,2019-11,538,JavaScript,0.1952
+hn,2019-12,490,JavaScript,0.1429
+hn,2020-01,490,JavaScript,0.1653
+hn,2020-02,493,JavaScript,0.14
+hn,2020-03,553,JavaScript,0.1646
+hn,2020-04,391,JavaScript,0.1355
+hn,2020-05,422,JavaScript,0.1445
+hn,2020-06,430,JavaScript,0.1581
+hn,2020-07,456,JavaScript,0.1513
+hn,2020-08,552,JavaScript,0.1268
+hn,2020-09,519,JavaScript,0.1368
+hn,2020-10,622,JavaScript,0.1093
+hn,2020-11,593,JavaScript,0.1282
+hn,2020-12,601,JavaScript,0.1547
+hn,2021-01,619,JavaScript,0.126
+hn,2021-02,815,JavaScript,0.1387
+hn,2021-03,780,JavaScript,0.141
+hn,2021-04,762,JavaScript,0.1247
+hn,2021-05,730,JavaScript,0.1274
+hn,2021-06,819,JavaScript,0.1111
+hn,2021-07,739,JavaScript,0.1231
+hn,2021-08,716,JavaScript,0.1285
+hn,2021-09,748,JavaScript,0.115
+hn,2021-10,641,JavaScript,0.1342
+hn,2021-11,818,JavaScript,0.1222
+hn,2021-12,632,JavaScript,0.1187
+hn,2022-01,566,JavaScript,0.1078
+hn,2022-02,673,JavaScript,0.1248
+hn,2022-03,683,JavaScript,0.1186
+hn,2022-04,631,JavaScript,0.1157
+hn,2022-05,647,JavaScript,0.1082
+hn,2022-06,600,JavaScript,0.1267
+hn,2022-07,420,JavaScript,0.119
+hn,2022-08,538,JavaScript,0.1059
+hn,2022-09,432,JavaScript,0.1551
+hn,2022-10,381,JavaScript,0.1024
+hn,2022-11,451,JavaScript,0.1131
+hn,2022-12,396,JavaScript,0.0934
+hn,2023-01,303,JavaScript,0.1023
+hn,2023-02,369,JavaScript,0.0813
+hn,2023-03,349,JavaScript,0.086
+hn,2023-04,307,JavaScript,0.0782
+hn,2023-05,294,JavaScript,0.0816
+hn,2023-06,286,JavaScript,0.0909
+hn,2023-07,257,JavaScript,0.07
+hn,2023-08,291,JavaScript,0.079
+hn,2023-09,246,JavaScript,0.0976
+hn,2023-10,277,JavaScript,0.0975
+hn,2023-11,316,JavaScript,0.0601
+hn,2023-12,277,JavaScript,0.0794
+hn,2024-01,243,JavaScript,0.0864
+hn,2024-02,297,JavaScript,0.0909
+hn,2024-03,259,JavaScript,0.112
+hn,2024-04,244,JavaScript,0.0697
+hn,2024-05,338,JavaScript,0.068
+hn,2024-06,303,JavaScript,0.0924
+hn,2024-07,342,JavaScript,0.0643
+hn,2024-08,289,JavaScript,0.0692
+hn,2024-09,275,JavaScript,0.0691
+hn,2024-10,295,JavaScript,0.0542
+hn,2024-11,283,JavaScript,0.0389
+hn,2024-12,286,JavaScript,0.0629
+hn,2025-01,249,JavaScript,0.0522
+hn,2025-02,360,JavaScript,0.0444
+hn,2025-03,318,JavaScript,0.0597
+hn,2025-04,277,JavaScript,0.0686
+hn,2025-05,268,JavaScript,0.0821
+hn,2025-06,325,JavaScript,0.0431
+hn,2025-07,301,JavaScript,0.0498
+hn,2025-08,271,JavaScript,0.059
+hn,2025-09,269,JavaScript,0.0372
+hn,2025-10,311,JavaScript,0.0482
+hn,2025-11,363,JavaScript,0.0468
+hn,2025-12,341,JavaScript,0.0381
+hn,2026-01,233,JavaScript,0.0472
+hn,2026-02,371,JavaScript,0.035
+hn,2026-03,289,JavaScript,0.0484
+hn,2026-04,301,JavaScript,0.0465
+hn,2026-05,284,JavaScript,0.0458
+hn,2026-06,284,JavaScript,0.0317
+hn,2026-07,234,JavaScript,0.0385
+hn,2026-08,207,JavaScript,0.0338
+hn,2026-09,222,JavaScript,0.0495
+hn,2026-10,226,JavaScript,0.0398
+hn,2026-11,216,JavaScript,0.0417
+hn,2013-01,150,DevOps,0.0733
+hn,2013-02,165,DevOps,0.0909
+hn,2013-03,240,DevOps,0.0708
+hn,2013-04,285,DevOps,0.1018
+hn,2013-05,250,DevOps,0.084
+hn,2013-06,210,DevOps,0.0429
+hn,2013-07,235,DevOps,0.0511
+hn,2013-08,235,DevOps,0.0936
+hn,2013-09,181,DevOps,0.0718
+hn,2013-10,321,DevOps,0.0654
+hn,2013-11,223,DevOps,0.0673
+hn,2013-12,207,DevOps,0.058
+hn,2014-01,169,DevOps,0.1006
+hn,2014-02,257,DevOps,0.0661
+hn,2014-03,248,DevOps,0.0726
+hn,2014-04,267,DevOps,0.0861
+hn,2014-05,322,DevOps,0.0807
+hn,2014-06,262,DevOps,0.0992
+hn,2014-07,316,DevOps,0.1234
+hn,2014-08,387,DevOps,0.0956
+hn,2014-09,208,DevOps,0.0817
+hn,2014-10,290,DevOps,0.1069
+hn,2014-11,277,DevOps,0.0722
+hn,2014-12,382,DevOps,0.0942
+hn,2015-01,230,DevOps,0.0783
+hn,2015-02,422,DevOps,0.09
+hn,2015-03,437,DevOps,0.0961
+hn,2015-04,641,DevOps,0.1139
+hn,2015-05,571,DevOps,0.1191
+hn,2015-06,497,DevOps,0.1308
+hn,2015-07,694,DevOps,0.1369
+hn,2015-08,655,DevOps,0.1115
+hn,2015-09,587,DevOps,0.1124
+hn,2015-10,513,DevOps,0.1072
+hn,2015-11,569,DevOps,0.0931
+hn,2015-12,289,DevOps,0.1003
+hn,2016-01,308,DevOps,0.0779
+hn,2016-02,539,DevOps,0.0983
+hn,2016-03,528,DevOps,0.0985
+hn,2016-04,485,DevOps,0.1278
+hn,2016-05,542,DevOps,0.1292
+hn,2016-06,605,DevOps,0.1207
+hn,2016-07,534,DevOps,0.1404
+hn,2016-08,600,DevOps,0.1067
+hn,2016-09,527,DevOps,0.1101
+hn,2016-10,636,DevOps,0.1164
+hn,2016-11,689,DevOps,0.1364
+hn,2016-12,540,DevOps,0.1167
+hn,2017-01,536,DevOps,0.1213
+hn,2017-02,811,DevOps,0.1208
+hn,2017-03,709,DevOps,0.1199
+hn,2017-04,636,DevOps,0.1258
+hn,2017-05,722,DevOps,0.1039
+hn,2017-06,650,DevOps,0.1123
+hn,2017-07,663,DevOps,0.1041
+hn,2017-08,635,DevOps,0.1087
+hn,2017-09,687,DevOps,0.099
+hn,2017-10,788,DevOps,0.1015
+hn,2017-11,786,DevOps,0.1069
+hn,2017-12,683,DevOps,0.1274
+hn,2018-01,572,DevOps,0.1031
+hn,2018-02,685,DevOps,0.1036
+hn,2018-03,750,DevOps,0.1293
+hn,2018-04,740,DevOps,0.1189
+hn,2018-05,858,DevOps,0.1189
+hn,2018-06,668,DevOps,0.1123
+hn,2018-07,657,DevOps,0.1065
+hn,2018-08,767,DevOps,0.1173
+hn,2018-09,594,DevOps,0.1212
+hn,2018-10,785,DevOps,0.1197
+hn,2018-11,757,DevOps,0.1162
+hn,2018-12,659,DevOps,0.1351
+hn,2019-01,668,DevOps,0.1108
+hn,2019-02,611,DevOps,0.1309
+hn,2019-03,653,DevOps,0.147
+hn,2019-04,652,DevOps,0.1227
+hn,2019-05,713,DevOps,0.136
+hn,2019-06,576,DevOps,0.1007
+hn,2019-07,664,DevOps,0.1069
+hn,2019-08,648,DevOps,0.1034
+hn,2019-09,535,DevOps,0.1551
+hn,2019-10,631,DevOps,0.1236
+hn,2019-11,538,DevOps,0.1227
+hn,2019-12,490,DevOps,0.1
+hn,2020-01,490,DevOps,0.1143
+hn,2020-02,493,DevOps,0.0953
+hn,2020-03,553,DevOps,0.1103
+hn,2020-04,391,DevOps,0.1125
+hn,2020-05,422,DevOps,0.1137
+hn,2020-06,430,DevOps,0.1
+hn,2020-07,456,DevOps,0.1118
+hn,2020-08,552,DevOps,0.1014
+hn,2020-09,519,DevOps,0.1291
+hn,2020-10,622,DevOps,0.119
+hn,2020-11,593,DevOps,0.1062
+hn,2020-12,601,DevOps,0.1381
+hn,2021-01,619,DevOps,0.1357
+hn,2021-02,815,DevOps,0.1202
+hn,2021-03,780,DevOps,0.1154
+hn,2021-04,762,DevOps,0.1063
+hn,2021-05,730,DevOps,0.1014
+hn,2021-06,819,DevOps,0.1074
+hn,2021-07,739,DevOps,0.111
+hn,2021-08,716,DevOps,0.102
+hn,2021-09,748,DevOps,0.111
+hn,2021-10,641,DevOps,0.0842
+hn,2021-11,818,DevOps,0.1002
+hn,2021-12,632,DevOps,0.1139
+hn,2022-01,566,DevOps,0.1095
+hn,2022-02,673,DevOps,0.1114
+hn,2022-03,683,DevOps,0.1215
+hn,2022-04,631,DevOps,0.1046
+hn,2022-05,647,DevOps,0.1082
+hn,2022-06,600,DevOps,0.0967
+hn,2022-07,420,DevOps,0.1
+hn,2022-08,538,DevOps,0.1022
+hn,2022-09,432,DevOps,0.1019
+hn,2022-10,381,DevOps,0.1181
+hn,2022-11,451,DevOps,0.0953
+hn,2022-12,396,DevOps,0.096
+hn,2023-01,303,DevOps,0.0858
+hn,2023-02,369,DevOps,0.0949
+hn,2023-03,349,DevOps,0.0974
+hn,2023-04,307,DevOps,0.0847
+hn,2023-05,294,DevOps,0.1054
+hn,2023-06,286,DevOps,0.0944
+hn,2023-07,257,DevOps,0.0739
+hn,2023-08,291,DevOps,0.0962
+hn,2023-09,246,DevOps,0.0772
+hn,2023-10,277,DevOps,0.0866
+hn,2023-11,316,DevOps,0.0633
+hn,2023-12,277,DevOps,0.0686
+hn,2024-01,243,DevOps,0.0658
+hn,2024-02,297,DevOps,0.0808
+hn,2024-03,259,DevOps,0.0888
+hn,2024-04,244,DevOps,0.0492
+hn,2024-05,338,DevOps,0.074
+hn,2024-06,303,DevOps,0.0693
+hn,2024-07,342,DevOps,0.076
+hn,2024-08,289,DevOps,0.0484
+hn,2024-09,275,DevOps,0.0655
+hn,2024-10,295,DevOps,0.0678
+hn,2024-11,283,DevOps,0.0636
+hn,2024-12,286,DevOps,0.0664
+hn,2025-01,249,DevOps,0.0763
+hn,2025-02,360,DevOps,0.0722
+hn,2025-03,318,DevOps,0.0597
+hn,2025-04,277,DevOps,0.0469
+hn,2025-05,268,DevOps,0.056
+hn,2025-06,325,DevOps,0.0677
+hn,2025-07,301,DevOps,0.0764
+hn,2025-08,271,DevOps,0.0664
+hn,2025-09,269,DevOps,0.0632
+hn,2025-10,311,DevOps,0.0547
+hn,2025-11,363,DevOps,0.0606
+hn,2025-12,341,DevOps,0.0645
+hn,2026-01,233,DevOps,0.073
+hn,2026-02,371,DevOps,0.0593
+hn,2026-03,289,DevOps,0.083
+hn,2026-04,301,DevOps,0.0598
+hn,2026-05,284,DevOps,0.0704
+hn,2026-06,284,DevOps,0.0669
+hn,2026-07,234,DevOps,0.0641
+hn,2026-08,207,DevOps,0.0531
+hn,2026-09,222,DevOps,0.0541
+hn,2026-10,226,DevOps,0.0398
+hn,2026-11,216,DevOps,0.0787
 hn,2013-01,150,PostgreSQL,0.08
 hn,2013-02,165,PostgreSQL,0.0606
 hn,2013-03,240,PostgreSQL,0.0458
@@ -5881,337 +5879,3 @@ hn,2026-08,207,Terraform,0.0773
 hn,2026-09,222,Terraform,0.0676
 hn,2026-10,226,Terraform,0.0664
 hn,2026-11,216,Terraform,0.0648
-hn,2013-01,150,DevOps,0.0733
-hn,2013-02,165,DevOps,0.0909
-hn,2013-03,240,DevOps,0.0708
-hn,2013-04,285,DevOps,0.1018
-hn,2013-05,250,DevOps,0.084
-hn,2013-06,210,DevOps,0.0429
-hn,2013-07,235,DevOps,0.0511
-hn,2013-08,235,DevOps,0.0936
-hn,2013-09,181,DevOps,0.0718
-hn,2013-10,321,DevOps,0.0654
-hn,2013-11,223,DevOps,0.0673
-hn,2013-12,207,DevOps,0.058
-hn,2014-01,169,DevOps,0.1006
-hn,2014-02,257,DevOps,0.0661
-hn,2014-03,248,DevOps,0.0726
-hn,2014-04,267,DevOps,0.0861
-hn,2014-05,322,DevOps,0.0807
-hn,2014-06,262,DevOps,0.0992
-hn,2014-07,316,DevOps,0.1234
-hn,2014-08,387,DevOps,0.0956
-hn,2014-09,208,DevOps,0.0817
-hn,2014-10,290,DevOps,0.1069
-hn,2014-11,277,DevOps,0.0722
-hn,2014-12,382,DevOps,0.0942
-hn,2015-01,230,DevOps,0.0783
-hn,2015-02,422,DevOps,0.09
-hn,2015-03,437,DevOps,0.0961
-hn,2015-04,641,DevOps,0.1139
-hn,2015-05,571,DevOps,0.1191
-hn,2015-06,497,DevOps,0.1308
-hn,2015-07,694,DevOps,0.1369
-hn,2015-08,655,DevOps,0.1115
-hn,2015-09,587,DevOps,0.1124
-hn,2015-10,513,DevOps,0.1072
-hn,2015-11,569,DevOps,0.0931
-hn,2015-12,289,DevOps,0.1003
-hn,2016-01,308,DevOps,0.0779
-hn,2016-02,539,DevOps,0.0983
-hn,2016-03,528,DevOps,0.0985
-hn,2016-04,485,DevOps,0.1278
-hn,2016-05,542,DevOps,0.1292
-hn,2016-06,605,DevOps,0.1207
-hn,2016-07,534,DevOps,0.1404
-hn,2016-08,600,DevOps,0.1067
-hn,2016-09,527,DevOps,0.1101
-hn,2016-10,636,DevOps,0.1164
-hn,2016-11,689,DevOps,0.1364
-hn,2016-12,540,DevOps,0.1167
-hn,2017-01,536,DevOps,0.1213
-hn,2017-02,811,DevOps,0.1208
-hn,2017-03,709,DevOps,0.1199
-hn,2017-04,636,DevOps,0.1258
-hn,2017-05,722,DevOps,0.1039
-hn,2017-06,650,DevOps,0.1123
-hn,2017-07,663,DevOps,0.1041
-hn,2017-08,635,DevOps,0.1087
-hn,2017-09,687,DevOps,0.099
-hn,2017-10,788,DevOps,0.1015
-hn,2017-11,786,DevOps,0.1069
-hn,2017-12,683,DevOps,0.1274
-hn,2018-01,572,DevOps,0.1031
-hn,2018-02,685,DevOps,0.1036
-hn,2018-03,750,DevOps,0.1293
-hn,2018-04,740,DevOps,0.1189
-hn,2018-05,858,DevOps,0.1189
-hn,2018-06,668,DevOps,0.1123
-hn,2018-07,657,DevOps,0.1065
-hn,2018-08,767,DevOps,0.1173
-hn,2018-09,594,DevOps,0.1212
-hn,2018-10,785,DevOps,0.1197
-hn,2018-11,757,DevOps,0.1162
-hn,2018-12,659,DevOps,0.1351
-hn,2019-01,668,DevOps,0.1108
-hn,2019-02,611,DevOps,0.1309
-hn,2019-03,653,DevOps,0.147
-hn,2019-04,652,DevOps,0.1227
-hn,2019-05,713,DevOps,0.136
-hn,2019-06,576,DevOps,0.1007
-hn,2019-07,664,DevOps,0.1069
-hn,2019-08,648,DevOps,0.1034
-hn,2019-09,535,DevOps,0.1551
-hn,2019-10,631,DevOps,0.1236
-hn,2019-11,538,DevOps,0.1227
-hn,2019-12,490,DevOps,0.1
-hn,2020-01,490,DevOps,0.1143
-hn,2020-02,493,DevOps,0.0953
-hn,2020-03,553,DevOps,0.1103
-hn,2020-04,391,DevOps,0.1125
-hn,2020-05,422,DevOps,0.1137
-hn,2020-06,430,DevOps,0.1
-hn,2020-07,456,DevOps,0.1118
-hn,2020-08,552,DevOps,0.1014
-hn,2020-09,519,DevOps,0.1291
-hn,2020-10,622,DevOps,0.119
-hn,2020-11,593,DevOps,0.1062
-hn,2020-12,601,DevOps,0.1381
-hn,2021-01,619,DevOps,0.1357
-hn,2021-02,815,DevOps,0.1202
-hn,2021-03,780,DevOps,0.1154
-hn,2021-04,762,DevOps,0.1063
-hn,2021-05,730,DevOps,0.1014
-hn,2021-06,819,DevOps,0.1074
-hn,2021-07,739,DevOps,0.111
-hn,2021-08,716,DevOps,0.102
-hn,2021-09,748,DevOps,0.111
-hn,2021-10,641,DevOps,0.0842
-hn,2021-11,818,DevOps,0.1002
-hn,2021-12,632,DevOps,0.1139
-hn,2022-01,566,DevOps,0.1095
-hn,2022-02,673,DevOps,0.1114
-hn,2022-03,683,DevOps,0.1215
-hn,2022-04,631,DevOps,0.1046
-hn,2022-05,647,DevOps,0.1082
-hn,2022-06,600,DevOps,0.0967
-hn,2022-07,420,DevOps,0.1
-hn,2022-08,538,DevOps,0.1022
-hn,2022-09,432,DevOps,0.1019
-hn,2022-10,381,DevOps,0.1181
-hn,2022-11,451,DevOps,0.0953
-hn,2022-12,396,DevOps,0.096
-hn,2023-01,303,DevOps,0.0858
-hn,2023-02,369,DevOps,0.0949
-hn,2023-03,349,DevOps,0.0974
-hn,2023-04,307,DevOps,0.0847
-hn,2023-05,294,DevOps,0.1054
-hn,2023-06,286,DevOps,0.0944
-hn,2023-07,257,DevOps,0.0739
-hn,2023-08,291,DevOps,0.0962
-hn,2023-09,246,DevOps,0.0772
-hn,2023-10,277,DevOps,0.0866
-hn,2023-11,316,DevOps,0.0633
-hn,2023-12,277,DevOps,0.0686
-hn,2024-01,243,DevOps,0.0658
-hn,2024-02,297,DevOps,0.0808
-hn,2024-03,259,DevOps,0.0888
-hn,2024-04,244,DevOps,0.0492
-hn,2024-05,338,DevOps,0.074
-hn,2024-06,303,DevOps,0.0693
-hn,2024-07,342,DevOps,0.076
-hn,2024-08,289,DevOps,0.0484
-hn,2024-09,275,DevOps,0.0655
-hn,2024-10,295,DevOps,0.0678
-hn,2024-11,283,DevOps,0.0636
-hn,2024-12,286,DevOps,0.0664
-hn,2025-01,249,DevOps,0.0763
-hn,2025-02,360,DevOps,0.0722
-hn,2025-03,318,DevOps,0.0597
-hn,2025-04,277,DevOps,0.0469
-hn,2025-05,268,DevOps,0.056
-hn,2025-06,325,DevOps,0.0677
-hn,2025-07,301,DevOps,0.0764
-hn,2025-08,271,DevOps,0.0664
-hn,2025-09,269,DevOps,0.0632
-hn,2025-10,311,DevOps,0.0547
-hn,2025-11,363,DevOps,0.0606
-hn,2025-12,341,DevOps,0.0645
-hn,2026-01,233,DevOps,0.073
-hn,2026-02,371,DevOps,0.0593
-hn,2026-03,289,DevOps,0.083
-hn,2026-04,301,DevOps,0.0598
-hn,2026-05,284,DevOps,0.0704
-hn,2026-06,284,DevOps,0.0669
-hn,2026-07,234,DevOps,0.0641
-hn,2026-08,207,DevOps,0.0531
-hn,2026-09,222,DevOps,0.0541
-hn,2026-10,226,DevOps,0.0398
-hn,2026-11,216,DevOps,0.0787
-hn,2013-01,150,JavaScript,0.32
-hn,2013-02,165,JavaScript,0.2485
-hn,2013-03,240,JavaScript,0.2625
-hn,2013-04,285,JavaScript,0.2456
-hn,2013-05,250,JavaScript,0.304
-hn,2013-06,210,JavaScript,0.3238
-hn,2013-07,235,JavaScript,0.2979
-hn,2013-08,235,JavaScript,0.3447
-hn,2013-09,181,JavaScript,0.2486
-hn,2013-10,321,JavaScript,0.2741
-hn,2013-11,223,JavaScript,0.287
-hn,2013-12,207,JavaScript,0.2319
-hn,2014-01,169,JavaScript,0.3373
-hn,2014-02,257,JavaScript,0.3113
-hn,2014-03,248,JavaScript,0.2903
-hn,2014-04,267,JavaScript,0.2921
-hn,2014-05,322,JavaScript,0.2516
-hn,2014-06,262,JavaScript,0.2672
-hn,2014-07,316,JavaScript,0.2753
-hn,2014-08,387,JavaScript,0.2997
-hn,2014-09,208,JavaScript,0.399
-hn,2014-10,290,JavaScript,0.2931
-hn,2014-11,277,JavaScript,0.3321
-hn,2014-12,382,JavaScript,0.3115
-hn,2015-01,230,JavaScript,0.3087
-hn,2015-02,422,JavaScript,0.2512
-hn,2015-03,437,JavaScript,0.2265
-hn,2015-04,641,JavaScript,0.2324
-hn,2015-05,571,JavaScript,0.2382
-hn,2015-06,497,JavaScript,0.2414
-hn,2015-07,694,JavaScript,0.232
-hn,2015-08,655,JavaScript,0.2122
-hn,2015-09,587,JavaScript,0.2112
-hn,2015-10,513,JavaScript,0.2164
-hn,2015-11,569,JavaScript,0.2179
-hn,2015-12,289,JavaScript,0.218
-hn,2016-01,308,JavaScript,0.2435
-hn,2016-02,539,JavaScript,0.2096
-hn,2016-03,528,JavaScript,0.233
-hn,2016-04,485,JavaScript,0.2082
-hn,2016-05,542,JavaScript,0.2214
-hn,2016-06,605,JavaScript,0.1868
-hn,2016-07,534,JavaScript,0.2191
-hn,2016-08,600,JavaScript,0.2167
-hn,2016-09,527,JavaScript,0.2182
-hn,2016-10,636,JavaScript,0.2107
-hn,2016-11,689,JavaScript,0.2206
-hn,2016-12,540,JavaScript,0.187
-hn,2017-01,536,JavaScript,0.1922
-hn,2017-02,811,JavaScript,0.1973
-hn,2017-03,709,JavaScript,0.1946
-hn,2017-04,636,JavaScript,0.1903
-hn,2017-05,722,JavaScript,0.205
-hn,2017-06,650,JavaScript,0.1892
-hn,2017-07,663,JavaScript,0.1885
-hn,2017-08,635,JavaScript,0.1874
-hn,2017-09,687,JavaScript,0.2067
-hn,2017-10,788,JavaScript,0.2081
-hn,2017-11,786,JavaScript,0.2087
-hn,2017-12,683,JavaScript,0.1947
-hn,2018-01,572,JavaScript,0.2115
-hn,2018-02,685,JavaScript,0.2073
-hn,2018-03,750,JavaScript,0.1667
-hn,2018-04,740,JavaScript,0.1811
-hn,2018-05,858,JavaScript,0.1632
-hn,2018-06,668,JavaScript,0.1976
-hn,2018-07,657,JavaScript,0.1689
-hn,2018-08,767,JavaScript,0.1656
-hn,2018-09,594,JavaScript,0.1717
-hn,2018-10,785,JavaScript,0.1936
-hn,2018-11,757,JavaScript,0.1532
-hn,2018-12,659,JavaScript,0.1624
-hn,2019-01,668,JavaScript,0.1707
-hn,2019-02,611,JavaScript,0.1637
-hn,2019-03,653,JavaScript,0.1776
-hn,2019-04,652,JavaScript,0.158
-hn,2019-05,713,JavaScript,0.1515
-hn,2019-06,576,JavaScript,0.1615
-hn,2019-07,664,JavaScript,0.1506
-hn,2019-08,648,JavaScript,0.1836
-hn,2019-09,535,JavaScript,0.1626
-hn,2019-10,631,JavaScript,0.1775
-hn,2019-11,538,JavaScript,0.1952
-hn,2019-12,490,JavaScript,0.1429
-hn,2020-01,490,JavaScript,0.1653
-hn,2020-02,493,JavaScript,0.14
-hn,2020-03,553,JavaScript,0.1646
-hn,2020-04,391,JavaScript,0.1355
-hn,2020-05,422,JavaScript,0.1445
-hn,2020-06,430,JavaScript,0.1581
-hn,2020-07,456,JavaScript,0.1513
-hn,2020-08,552,JavaScript,0.1268
-hn,2020-09,519,JavaScript,0.1368
-hn,2020-10,622,JavaScript,0.1093
-hn,2020-11,593,JavaScript,0.1282
-hn,2020-12,601,JavaScript,0.1547
-hn,2021-01,619,JavaScript,0.126
-hn,2021-02,815,JavaScript,0.1387
-hn,2021-03,780,JavaScript,0.141
-hn,2021-04,762,JavaScript,0.1247
-hn,2021-05,730,JavaScript,0.1274
-hn,2021-06,819,JavaScript,0.1111
-hn,2021-07,739,JavaScript,0.1231
-hn,2021-08,716,JavaScript,0.1285
-hn,2021-09,748,JavaScript,0.115
-hn,2021-10,641,JavaScript,0.1342
-hn,2021-11,818,JavaScript,0.1222
-hn,2021-12,632,JavaScript,0.1187
-hn,2022-01,566,JavaScript,0.1078
-hn,2022-02,673,JavaScript,0.1248
-hn,2022-03,683,JavaScript,0.1186
-hn,2022-04,631,JavaScript,0.1157
-hn,2022-05,647,JavaScript,0.1082
-hn,2022-06,600,JavaScript,0.1267
-hn,2022-07,420,JavaScript,0.119
-hn,2022-08,538,JavaScript,0.1059
-hn,2022-09,432,JavaScript,0.1551
-hn,2022-10,381,JavaScript,0.1024
-hn,2022-11,451,JavaScript,0.1131
-hn,2022-12,396,JavaScript,0.0934
-hn,2023-01,303,JavaScript,0.1023
-hn,2023-02,369,JavaScript,0.0813
-hn,2023-03,349,JavaScript,0.086
-hn,2023-04,307,JavaScript,0.0782
-hn,2023-05,294,JavaScript,0.0816
-hn,2023-06,286,JavaScript,0.0909
-hn,2023-07,257,JavaScript,0.07
-hn,2023-08,291,JavaScript,0.079
-hn,2023-09,246,JavaScript,0.0976
-hn,2023-10,277,JavaScript,0.0975
-hn,2023-11,316,JavaScript,0.0601
-hn,2023-12,277,JavaScript,0.0794
-hn,2024-01,243,JavaScript,0.0864
-hn,2024-02,297,JavaScript,0.0909
-hn,2024-03,259,JavaScript,0.112
-hn,2024-04,244,JavaScript,0.0697
-hn,2024-05,338,JavaScript,0.068
-hn,2024-06,303,JavaScript,0.0924
-hn,2024-07,342,JavaScript,0.0643
-hn,2024-08,289,JavaScript,0.0692
-hn,2024-09,275,JavaScript,0.0691
-hn,2024-10,295,JavaScript,0.0542
-hn,2024-11,283,JavaScript,0.0389
-hn,2024-12,286,JavaScript,0.0629
-hn,2025-01,249,JavaScript,0.0522
-hn,2025-02,360,JavaScript,0.0444
-hn,2025-03,318,JavaScript,0.0597
-hn,2025-04,277,JavaScript,0.0686
-hn,2025-05,268,JavaScript,0.0821
-hn,2025-06,325,JavaScript,0.0431
-hn,2025-07,301,JavaScript,0.0498
-hn,2025-08,271,JavaScript,0.059
-hn,2025-09,269,JavaScript,0.0372
-hn,2025-10,311,JavaScript,0.0482
-hn,2025-11,363,JavaScript,0.0468
-hn,2025-12,341,JavaScript,0.0381
-hn,2026-01,233,JavaScript,0.0472
-hn,2026-02,371,JavaScript,0.035
-hn,2026-03,289,JavaScript,0.0484
-hn,2026-04,301,JavaScript,0.0465
-hn,2026-05,284,JavaScript,0.0458
-hn,2026-06,284,JavaScript,0.0317
-hn,2026-07,234,JavaScript,0.0385
-hn,2026-08,207,JavaScript,0.0338
-hn,2026-09,222,JavaScript,0.0495
-hn,2026-10,226,JavaScript,0.0398
-hn,2026-11,216,JavaScript,0.0417
